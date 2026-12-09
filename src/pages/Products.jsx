@@ -125,9 +125,9 @@ export default function Products({ embedded = false }) {
             {activeCategoryObj ? activeCategoryObj.name : 'PRODUCTION'}
           </h1>
 
-          {/* Yellow Angled Breadcrumb / Category Badge */}
+          {/* Red Angled Breadcrumb / Category Badge */}
           <div className="mt-4 inline-flex items-center justify-center max-w-full">
-            <div className="relative inline-block bg-[#F5B800] text-[#1E2227] px-3 sm:px-6 py-1 sm:py-1.5 text-[11px] sm:text-xs font-mono font-bold uppercase tracking-wider shadow-md transform-none sm:-skew-x-12 border border-amber-400 max-w-full">
+            <div className="relative inline-block bg-[#DC2626] text-white px-3 sm:px-6 py-1 sm:py-1.5 text-[11px] sm:text-xs font-mono font-bold uppercase tracking-wider shadow-md transform-none sm:-skew-x-12 border border-red-700 max-w-full">
               <span className="transform-none sm:skew-x-12 inline-flex items-center justify-center gap-1.5 font-black flex-wrap">
                 {!embedded ? (
                   <>
@@ -138,7 +138,7 @@ export default function Products({ embedded = false }) {
                     {activeCategoryObj && (
                       <>
                         <span>/</span>
-                        <span className="text-black font-black">{activeCategoryObj.name}</span>
+                        <span className="text-white font-black">{activeCategoryObj.name}</span>
                       </>
                     )}
                   </>
@@ -157,13 +157,13 @@ export default function Products({ embedded = false }) {
         </div>
       </div>
 
-      {/* 2. AUTHENTIC CATEGORY TECHNICAL HIGHLIGHT BANNER (From User Input Images 1-4) */}
+      {/* 2. AUTHENTIC CATEGORY TECHNICAL HIGHLIGHT BANNER */}
       {activeCategoryObj && (
-        <div className="bg-[#FFFDF5] border-b border-amber-200 py-6 px-4 sm:px-6 lg:px-8">
+        <div className="bg-[#EFF6FF] border-b border-blue-200 py-6 px-4 sm:px-6 lg:px-8">
           <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
             <div className="space-y-1">
-              <div className="inline-flex items-center gap-2 text-xs font-mono font-bold text-[#D97706] uppercase tracking-wider">
-                <Sparkles className="w-3.5 h-3.5" />
+              <div className="inline-flex items-center gap-2 text-xs font-mono font-bold text-[#1D4ED8] uppercase tracking-wider">
+                <Sparkles className="w-3.5 h-3.5 text-[#DC2626]" />
                 <span>Technical Capabilities &bull; {activeCategoryObj.name}</span>
               </div>
               <p className="text-xs sm:text-sm text-gray-700 font-medium max-w-3xl leading-relaxed">
@@ -173,9 +173,9 @@ export default function Products({ embedded = false }) {
 
             <button
               onClick={() => openQuoteModal({ category: activeCategoryObj.name })}
-              className="bg-[#1E2227] hover:bg-black text-white font-bold text-xs px-4 py-2 rounded-md shadow-sm shrink-0 flex items-center gap-1.5 transition-all"
+              className="bg-[#1E3A8A] hover:bg-[#0B192C] text-white font-bold text-xs px-4 py-2 rounded-md shadow-sm shrink-0 flex items-center gap-1.5 transition-all cursor-pointer"
             >
-              <FileText className="w-3.5 h-3.5 text-[#F5B800]" />
+              <FileText className="w-3.5 h-3.5 text-[#F87171]" />
               <span>Inquire for {activeCategoryObj.name}</span>
             </button>
           </div>
@@ -200,11 +200,11 @@ export default function Products({ embedded = false }) {
                     setSearchQuery(e.target.value);
                     setCurrentPage(1);
                   }}
-                  className="w-full bg-[#F9FAFB] border border-gray-200 rounded-l-md px-3 py-2 text-xs text-gray-800 placeholder-gray-400 focus:outline-none focus:border-[#F5B800]"
+                  className="w-full bg-[#F9FAFB] border border-gray-200 rounded-l-md px-3 py-2 text-xs text-gray-800 placeholder-gray-400 focus:outline-none focus:border-[#1D4ED8]"
                 />
                 <button
                   type="submit"
-                  className="bg-[#F5B800] hover:bg-[#E0A800] text-[#1E2227] px-3.5 py-2 rounded-r-md border border-[#F5B800] flex items-center justify-center transition-colors shrink-0"
+                  className="bg-[#1D4ED8] hover:bg-[#1E40AF] text-white px-3.5 py-2 rounded-r-md border border-[#1D4ED8] flex items-center justify-center transition-colors shrink-0"
                   aria-label="Search"
                 >
                   <Search className="w-4 h-4" />
@@ -234,7 +234,7 @@ export default function Products({ embedded = false }) {
                 </strong>{' '}
                 of <strong className="text-gray-900 font-bold">{filteredProducts.length}</strong> results
                 {currentCategorySlug !== 'all' && (
-                  <span className="ml-2 bg-amber-50 text-[#D97706] font-semibold px-2 py-0.5 rounded border border-amber-200">
+                  <span className="ml-2 bg-blue-50 text-[#1D4ED8] font-semibold px-2 py-0.5 rounded border border-blue-200">
                     {activeCategoryObj?.name}
                   </span>
                 )}
@@ -246,7 +246,7 @@ export default function Products({ embedded = false }) {
                 <select
                   value={sortBy}
                   onChange={(e) => setSortBy(e.target.value)}
-                  className="bg-[#F9FAFB] border border-gray-300 rounded px-2.5 py-1.5 text-xs text-gray-800 font-medium focus:outline-none focus:border-[#F5B800] font-['Inter',_sans-serif]"
+                  className="bg-[#F9FAFB] border border-gray-300 rounded px-2.5 py-1.5 text-xs text-gray-800 font-medium focus:outline-none focus:border-[#1D4ED8] font-['Inter',_sans-serif]"
                 >
                   <option value="default">Default sorting</option>
                   <option value="name-asc">Sort by name: A to Z</option>
@@ -269,7 +269,7 @@ export default function Products({ embedded = false }) {
             {/* Zero State */}
             {filteredProducts.length === 0 ? (
               <div className="bg-white border border-[#E5E7EB] rounded-xl p-12 text-center space-y-4">
-                <div className="w-12 h-12 bg-amber-50 rounded-full flex items-center justify-center mx-auto text-[#D97706]">
+                <div className="w-12 h-12 bg-blue-50 rounded-full flex items-center justify-center mx-auto text-[#1D4ED8]">
                   <Search className="w-6 h-6" />
                 </div>
                 <h3 className="text-base font-bold text-gray-900">No cutting tools match your criteria</h3>
@@ -278,7 +278,7 @@ export default function Products({ embedded = false }) {
                 </p>
                 <button
                   onClick={clearAllFilters}
-                  className="bg-[#F5B800] text-[#1E2227] font-bold text-xs px-4 py-2 rounded-md shadow-xs hover:bg-[#E0A800]"
+                  className="bg-[#DC2626] text-white font-bold text-xs px-4 py-2 rounded-md shadow-xs hover:bg-[#B91C1C]"
                 >
                   View All Products
                 </button>
@@ -292,7 +292,7 @@ export default function Products({ embedded = false }) {
               </div>
             )}
 
-            {/* 4. PAGINATION BUTTONS (Yellow & White Scheme from Image 5) */}
+            {/* 4. PAGINATION BUTTONS (Blue & White Scheme) */}
             {totalPages > 1 && (
               <div className="pt-6 border-t border-gray-200 flex items-center justify-center gap-2">
                 {[...Array(totalPages)].map((_, i) => {
@@ -308,8 +308,8 @@ export default function Products({ embedded = false }) {
                       }}
                       className={`w-9 h-9 rounded-md text-xs font-bold transition-all ${
                         isActive
-                          ? 'bg-[#F5B800] text-[#1E2227] shadow-sm font-black'
-                          : 'bg-white border border-gray-200 text-gray-700 hover:border-[#F5B800] hover:text-[#D97706]'
+                          ? 'bg-[#1D4ED8] text-white shadow-sm font-black'
+                          : 'bg-white border border-gray-200 text-gray-700 hover:border-[#1D4ED8] hover:text-[#1D4ED8]'
                       }`}
                     >
                       {pageNum}
@@ -323,7 +323,7 @@ export default function Products({ embedded = false }) {
                       setCurrentPage(currentPage + 1);
                       window.scrollTo({ top: 200, behavior: 'smooth' });
                     }}
-                    className="w-9 h-9 rounded-md bg-white border border-gray-200 text-gray-700 hover:border-[#F5B800] hover:text-[#D97706] text-xs font-bold transition-all flex items-center justify-center"
+                    className="w-9 h-9 rounded-md bg-white border border-gray-200 text-gray-700 hover:border-[#1D4ED8] hover:text-[#1D4ED8] text-xs font-bold transition-all flex items-center justify-center"
                     aria-label="Next Page"
                   >
                     &rsaquo;

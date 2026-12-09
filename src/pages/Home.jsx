@@ -33,7 +33,7 @@ export default function Home() {
   }, []);
 
   return (
-    <div className="bg-white font-sans antialiased text-[#1F2937] selection:bg-[#F5B800] selection:text-[#1E2227]">
+    <div className="bg-white font-sans antialiased text-[#1F2937] selection:bg-[#1D4ED8] selection:text-white">
 
       {/* =========================================================================
           SECTION 1: HOME (3D Arc Interactive Hero, Accordion & Platforms)
@@ -74,13 +74,13 @@ export default function Home() {
       {videoModalOpen && (
         <div className="fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-4">
           <div
-            className="bg-[#1E2227] w-full max-w-3xl rounded-xl overflow-hidden shadow-2xl border border-gray-700 relative text-white"
+            className="bg-[#0B192C] w-full max-w-3xl rounded-xl overflow-hidden shadow-2xl border border-[#1E3A8A] relative text-white"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Modal Header */}
-            <div className="flex items-center justify-between px-6 py-4 border-b border-gray-700">
+            <div className="flex items-center justify-between px-6 py-4 border-b border-[#1E3A8A]">
               <div className="flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-[#F5B800] animate-pulse"></span>
+                <span className="w-2 h-2 rounded-full bg-[#DC2626] animate-pulse"></span>
                 <h3 className="font-bold text-sm">TECHNO MECH TOOLINGS • 5-Axis Precision Manufacturing Video</h3>
               </div>
               <button
@@ -92,10 +92,10 @@ export default function Home() {
             </div>
 
             {/* Video Simulation Canvas / Player */}
-            <div className="aspect-video bg-black flex flex-col items-center justify-center p-8 relative overflow-hidden">
+            <div className="aspect-video bg-[#06101E] flex flex-col items-center justify-center p-8 relative overflow-hidden">
               <HeroVisual className="absolute inset-0 w-full h-full opacity-60" />
               <div className="relative z-10 text-center space-y-3 max-w-md">
-                <div className="w-16 h-16 rounded-full bg-[#F5B800] text-[#1E2227] flex items-center justify-center mx-auto shadow-2xl animate-bounce">
+                <div className="w-16 h-16 rounded-full bg-[#DC2626] text-white flex items-center justify-center mx-auto shadow-2xl animate-bounce">
                   <Play className="w-8 h-8 fill-current ml-1" />
                 </div>
                 <h4 className="text-xl font-extrabold text-white">Advanced CNC Tool Grinding &amp; Metrology</h4>
@@ -108,7 +108,7 @@ export default function Home() {
                       setVideoModalOpen(false);
                       openQuoteModal({ productName: 'Plant Visit & Video Inquiry' });
                     }}
-                    className="bg-[#F5B800] text-[#1E2227] font-bold text-xs px-5 py-2 rounded-full cursor-pointer hover:bg-[#E0A800] transition-colors"
+                    className="bg-[#1D4ED8] text-white font-bold text-xs px-5 py-2 rounded-full cursor-pointer hover:bg-[#1E40AF] transition-colors"
                   >
                     Schedule Plant Audit / Virtual Tour &rarr;
                   </button>

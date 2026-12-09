@@ -149,8 +149,8 @@ export default function Header() {
               to="/"
               className={`whitespace-nowrap px-3 py-2 border-b-2 transition-all cursor-pointer ${
                 location.pathname === '/'
-                  ? 'border-[#F5B800] text-[#D97706] font-bold'
-                  : 'border-transparent text-gray-700 hover:text-[#D97706]'
+                  ? 'border-[#DC2626] text-[#1D4ED8] font-bold'
+                  : 'border-transparent text-gray-700 hover:text-[#DC2626]'
               }`}
             >
               Home
@@ -161,8 +161,8 @@ export default function Header() {
               to="/about"
               className={`whitespace-nowrap px-3 py-2 border-b-2 transition-all cursor-pointer ${
                 location.pathname === '/about'
-                  ? 'border-[#F5B800] text-[#D97706] font-bold'
-                  : 'border-transparent text-gray-700 hover:text-[#D97706]'
+                  ? 'border-[#DC2626] text-[#1D4ED8] font-bold'
+                  : 'border-transparent text-gray-700 hover:text-[#DC2626]'
               }`}
             >
               About
@@ -179,8 +179,8 @@ export default function Header() {
                 to="/products"
                 className={`whitespace-nowrap flex items-center gap-0.5 px-3 py-2 border-b-2 transition-all cursor-pointer ${
                   location.pathname.startsWith('/products')
-                    ? 'border-[#F5B800] text-[#D97706] font-bold'
-                    : 'border-transparent text-gray-700 hover:text-[#D97706]'
+                    ? 'border-[#DC2626] text-[#1D4ED8] font-bold'
+                    : 'border-transparent text-gray-700 hover:text-[#DC2626]'
                 }`}
               >
                 <span>Products</span>
@@ -197,7 +197,7 @@ export default function Header() {
                       key={c.id}
                       to={`/products?category=${c.slug}`}
                       onClick={() => setProductsDropdownOpen(false)}
-                      className="px-3 py-2 text-xs text-gray-700 hover:bg-amber-50 hover:text-[#D97706] flex items-center justify-between cursor-pointer"
+                      className="px-3 py-2 text-xs text-gray-700 hover:bg-blue-50 hover:text-[#1D4ED8] flex items-center justify-between cursor-pointer"
                     >
                       <span>{c.name}</span>
                       <span className="text-[10px] text-gray-400 font-mono">{c.toolCount}</span>
@@ -207,7 +207,7 @@ export default function Header() {
                     <Link
                       to="/products"
                       onClick={() => setProductsDropdownOpen(false)}
-                      className="text-xs text-[#D97706] font-semibold hover:underline cursor-pointer"
+                      className="text-xs text-[#1D4ED8] font-semibold hover:underline cursor-pointer"
                     >
                       View All Products &rarr;
                     </Link>
@@ -221,8 +221,8 @@ export default function Header() {
               to="/services"
               className={`whitespace-nowrap px-3 py-2 border-b-2 transition-all cursor-pointer ${
                 location.pathname === '/services'
-                  ? 'border-[#F5B800] text-[#D97706] font-bold'
-                  : 'border-transparent text-gray-700 hover:text-[#D97706]'
+                  ? 'border-[#DC2626] text-[#1D4ED8] font-bold'
+                  : 'border-transparent text-gray-700 hover:text-[#DC2626]'
               }`}
             >
               Services
@@ -234,8 +234,8 @@ export default function Header() {
               onClick={(e) => scrollToSection(e, 'contact')}
               className={`whitespace-nowrap px-3 py-2 border-b-2 transition-all cursor-pointer ${
                 activeSection === 'contact' || (location.pathname === '/' && location.hash === '#contact')
-                  ? 'border-[#F5B800] text-[#D97706] font-bold'
-                  : 'border-transparent text-gray-700 hover:text-[#D97706]'
+                  ? 'border-[#DC2626] text-[#1D4ED8] font-bold'
+                  : 'border-transparent text-gray-700 hover:text-[#DC2626]'
               }`}
             >
               Contact
@@ -253,11 +253,11 @@ export default function Header() {
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   onFocus={() => searchQuery.trim() && setIsSearchOpen(true)}
-                  className="w-full bg-white border border-gray-300 rounded-l-md py-1.5 pl-3 pr-2 text-xs text-gray-800 placeholder-gray-400 focus:outline-none focus:border-[#F5B800] h-9"
+                  className="w-full bg-white border border-gray-300 rounded-l-md py-1.5 pl-3 pr-2 text-xs text-gray-800 placeholder-gray-400 focus:outline-none focus:border-[#1D4ED8] h-9"
                 />
                 <button
                   type="submit"
-                  className="bg-[#F5B800] hover:bg-[#E0A800] text-[#1E2227] px-3 h-9 rounded-r-md flex items-center justify-center border border-l-0 border-[#F5B800] transition-colors"
+                  className="bg-[#1D4ED8] hover:bg-[#1E40AF] text-white px-3 h-9 rounded-r-md flex items-center justify-center border border-l-0 border-[#1D4ED8] transition-colors"
                   aria-label="Search"
                 >
                   <Search className="w-3.5 h-3.5" />
@@ -280,7 +280,7 @@ export default function Header() {
                       <button
                         key={p.id}
                         onClick={() => handleSelectProduct(p.id)}
-                        className="w-full text-left p-2.5 hover:bg-amber-50 border-b border-gray-100 flex items-center justify-between text-xs transition-colors"
+                        className="w-full text-left p-2.5 hover:bg-blue-50 border-b border-gray-100 flex items-center justify-between text-xs transition-colors"
                       >
                         <div className="truncate pr-2">
                           <div className="font-semibold text-gray-800 truncate">{p.name}</div>
@@ -296,10 +296,10 @@ export default function Header() {
               )}
             </div>
 
-            {/* Yellow "Get a Quote →" Button (Hidden on xs screens to prevent header blowout, available in mobile drawer) */}
+            {/* Crimson Red "Get a Quote →" Button (Hidden on xs screens to prevent header blowout, available in mobile drawer) */}
             <button
               onClick={() => openQuoteModal()}
-              className="hidden sm:flex bg-[#F5B800] hover:bg-[#E0A800] text-[#1E2227] font-bold text-xs px-3.5 py-2 rounded-md shadow-sm transition-all items-center gap-1.5 shrink-0 transform active:scale-95"
+              className="hidden sm:flex bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold text-xs px-3.5 py-2 rounded-md shadow-sm transition-all items-center gap-1.5 shrink-0 transform active:scale-95"
             >
               <span>Get a Quote</span>
               <ArrowRight className="w-3.5 h-3.5" />
@@ -330,7 +330,7 @@ export default function Header() {
               onChange={(e) => setSearchQuery(e.target.value)}
               className="w-full border border-gray-300 rounded-l px-3 py-1.5 text-xs text-gray-800"
             />
-            <button type="submit" className="bg-[#F5B800] px-3 rounded-r text-[#1E2227]">
+            <button type="submit" className="bg-[#1D4ED8] px-3 rounded-r text-white">
               <Search className="w-4 h-4" />
             </button>
           </form>
@@ -340,35 +340,35 @@ export default function Header() {
             <Link
               to="/"
               onClick={() => setMobileMenuOpen(false)}
-              className={`block py-2.5 ${location.pathname === '/' ? 'text-[#D97706] font-bold' : 'hover:text-[#D97706]'}`}
+              className={`block py-2.5 ${location.pathname === '/' ? 'text-[#1D4ED8] font-bold' : 'hover:text-[#DC2626]'}`}
             >
               Home
             </Link>
             <Link
               to="/about"
               onClick={() => setMobileMenuOpen(false)}
-              className={`block py-2.5 ${location.pathname === '/about' ? 'text-[#D97706] font-bold' : 'hover:text-[#D97706]'}`}
+              className={`block py-2.5 ${location.pathname === '/about' ? 'text-[#1D4ED8] font-bold' : 'hover:text-[#DC2626]'}`}
             >
               About
             </Link>
             <Link
               to="/products"
               onClick={() => setMobileMenuOpen(false)}
-              className={`block py-2.5 ${location.pathname.startsWith('/products') ? 'text-[#D97706] font-bold' : 'hover:text-[#D97706]'}`}
+              className={`block py-2.5 ${location.pathname.startsWith('/products') ? 'text-[#1D4ED8] font-bold' : 'hover:text-[#DC2626]'}`}
             >
               Products
             </Link>
             <Link
               to="/services"
               onClick={() => setMobileMenuOpen(false)}
-              className={`block py-2.5 ${location.pathname === '/services' ? 'text-[#D97706] font-bold' : 'hover:text-[#D97706]'}`}
+              className={`block py-2.5 ${location.pathname === '/services' ? 'text-[#1D4ED8] font-bold' : 'hover:text-[#DC2626]'}`}
             >
               Services
             </Link>
             <Link
               to="/#contact"
               onClick={(e) => scrollToSection(e, 'contact')}
-              className={`block py-2.5 ${activeSection === 'contact' ? 'text-[#D97706] font-bold' : 'hover:text-[#D97706]'}`}
+              className={`block py-2.5 ${activeSection === 'contact' ? 'text-[#1D4ED8] font-bold' : 'hover:text-[#DC2626]'}`}
             >
               Contact
             </Link>
@@ -378,7 +378,7 @@ export default function Header() {
           <div className="pt-2">
             <button
               onClick={() => { setMobileMenuOpen(false); openQuoteModal(); }}
-              className="w-full bg-[#F5B800] hover:bg-[#E0A800] text-[#1E2227] font-bold text-xs py-2.5 rounded-md shadow-sm flex items-center justify-center gap-2"
+              className="w-full bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold text-xs py-2.5 rounded-md shadow-sm flex items-center justify-center gap-2"
             >
               <span>Get a Quote</span>
               <ArrowRight className="w-3.5 h-3.5" />

@@ -35,7 +35,7 @@ export default function ProductDetail() {
         <p className="text-sm text-gray-600">The cutting tool identifier &quot;{id}&quot; does not exist in our active catalogue.</p>
         <Link
           to="/products"
-          className="inline-flex items-center gap-1.5 bg-[#1E2227] text-white px-4 py-2 rounded text-xs font-semibold"
+          className="inline-flex items-center gap-1.5 bg-[#0B192C] text-white px-4 py-2 rounded text-xs font-semibold"
         >
           <ArrowLeft className="w-3.5 h-3.5" />
           <span>Return to Tooling Catalogue</span>
@@ -69,7 +69,7 @@ export default function ProductDetail() {
 
           <Link
             to="/products"
-            className="hidden sm:inline-flex items-center gap-1 text-gray-600 hover:text-[#1E2227] font-medium"
+            className="hidden sm:inline-flex items-center gap-1 text-gray-600 hover:text-[#1D4ED8] font-medium"
           >
             <ArrowLeft className="w-3.5 h-3.5" />
             <span>Back to Catalogue</span>
@@ -94,11 +94,11 @@ export default function ProductDetail() {
                 <ToolGraphic categoryId={product.categoryId} className="w-full h-full max-h-56 drop-shadow-md" />
               )}
               <div className="absolute top-3 left-3 flex items-center gap-2">
-                <span className="text-[11px] font-mono uppercase bg-[#1E2227] text-[#F5B800] font-bold px-2 py-0.5 rounded shadow-sm">
+                <span className="text-[11px] font-mono uppercase bg-[#1E3A8A] text-white font-bold px-2 py-0.5 rounded shadow-sm">
                   {product.sku}
                 </span>
                 {product.badge && (
-                  <span className="text-[11px] font-mono uppercase bg-[#F5B800] text-[#1E2227] font-bold px-2 py-0.5 rounded shadow-sm">
+                  <span className="text-[11px] font-mono uppercase bg-[#DC2626] text-white font-bold px-2 py-0.5 rounded shadow-sm">
                     {product.badge}
                   </span>
                 )}
@@ -120,7 +120,7 @@ export default function ProductDetail() {
               <div className="flex items-center gap-2 mb-2">
                 <Link
                   to={`/products?category=${product.categoryId}`}
-                  className="text-xs font-mono font-semibold uppercase text-gray-500 hover:text-[#F5B800]"
+                  className="text-xs font-mono font-semibold uppercase text-[#1D4ED8] hover:text-[#DC2626]"
                 >
                   {product.categoryName}
                 </Link>
@@ -136,13 +136,13 @@ export default function ProductDetail() {
 
               <div className="mt-3 flex flex-wrap items-center gap-3 text-xs">
                 {product.inStock ? (
-                  <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-emerald-50 text-emerald-800 border border-emerald-200 font-medium">
-                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
+                  <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-blue-50 text-blue-800 border border-blue-200 font-medium">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-[#1D4ED8]" />
                     <span>In-Stock for Immediate Dispatch</span>
                   </span>
                 ) : (
-                  <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-amber-50 text-amber-800 border border-amber-200 font-medium">
-                    <Clock className="w-3.5 h-3.5 text-amber-600" />
+                  <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-red-50 text-red-800 border border-red-200 font-medium">
+                    <Clock className="w-3.5 h-3.5 text-[#DC2626]" />
                     <span>Manufactured to Print / 7-10 Days</span>
                   </span>
                 )}
@@ -162,7 +162,7 @@ export default function ProductDetail() {
               <ul className="space-y-1.5 text-xs text-gray-600">
                 {product.features.map((feat, idx) => (
                   <li key={idx} className="flex items-start gap-2">
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#F5B800] shrink-0 mt-1.5"></span>
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#DC2626] shrink-0 mt-1.5"></span>
                     <span>{feat}</span>
                   </li>
                 ))}
@@ -173,7 +173,7 @@ export default function ProductDetail() {
             <div className="pt-2 flex flex-col sm:flex-row items-center gap-3">
               <button
                 onClick={() => openQuoteModal({ productName: product.name, sku: product.sku })}
-                className="w-full sm:w-auto bg-[#F5B800] hover:bg-[#E0A800] text-[#1E2227] font-bold text-sm px-6 py-3 rounded shadow-sm transition-all flex items-center justify-center gap-2"
+                className="w-full sm:w-auto bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold text-sm px-6 py-3 rounded shadow-sm transition-all flex items-center justify-center gap-2 cursor-pointer"
               >
                 <FileText className="w-4 h-4" />
                 <span>Request Quote for this Tool</span>
@@ -181,7 +181,7 @@ export default function ProductDetail() {
 
               <button
                 onClick={() => openQuoteModal({ productName: `Custom Variant of ${product.sku}` })}
-                className="w-full sm:w-auto bg-[#1E2227] hover:bg-[#262B31] text-white font-semibold text-xs px-5 py-3 rounded transition-colors flex items-center justify-center gap-2"
+                className="w-full sm:w-auto bg-[#1D4ED8] hover:bg-[#1E40AF] text-white font-semibold text-xs px-5 py-3 rounded transition-colors flex items-center justify-center gap-2 cursor-pointer"
               >
                 <span>Request Custom Diameter / Step</span>
               </button>
@@ -194,9 +194,9 @@ export default function ProductDetail() {
       {/* 3. STRUCTURED TECHNICAL SPECIFICATIONS TABLE */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="bg-white border border-[#E5E7EB] rounded-lg shadow-sm overflow-hidden">
-          <div className="bg-[#1E2227] px-6 py-4 border-b border-[#2D333B] flex items-center justify-between text-white">
+          <div className="bg-[#0B192C] px-6 py-4 border-b border-[#1E3A8A] flex items-center justify-between text-white">
             <div className="flex items-center gap-2">
-              <Cpu className="w-4 h-4 text-[#F5B800]" />
+              <Cpu className="w-4 h-4 text-[#60A5FA]" />
               <h3 className="font-bold text-sm uppercase tracking-wider font-mono">
                 Technical Specifications & Machining Parameters
               </h3>
@@ -258,7 +258,7 @@ export default function ProductDetail() {
             </h3>
             <Link
               to={`/products?category=${product.categoryId}`}
-              className="text-xs font-semibold text-[#1E2227] hover:text-[#F5B800] flex items-center gap-1"
+              className="text-xs font-semibold text-[#1D4ED8] hover:text-[#DC2626] flex items-center gap-1"
             >
               <span>View all in category</span>
               <ChevronRight className="w-3.5 h-3.5" />

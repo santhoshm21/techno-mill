@@ -155,7 +155,7 @@ export default function HomeKumoHero({ onOpenVideoModal }) {
 
   return (
     <div
-      className="relative w-full min-h-[540px] sm:min-h-[580px] lg:min-h-[660px] xl:min-h-[700px] bg-[#141518] text-white overflow-hidden flex flex-col justify-end sm:justify-center select-none"
+      className="relative w-full min-h-[540px] sm:min-h-[580px] lg:min-h-[660px] xl:min-h-[700px] bg-[#0A1628] text-white overflow-hidden flex flex-col justify-end sm:justify-center select-none"
     >
       {/* =========================================================================
           FULL-SCREEN PRODUCT IMAGE LAYER (No Box, Bleeds Across Entire Right Canvas)
@@ -170,14 +170,14 @@ export default function HomeKumoHero({ onOpenVideoModal }) {
           className="w-full h-full object-cover object-center lg:object-right transition-all duration-700 ease-out filter contrast-105 brightness-95"
         />
 
-        {/* Seamless Left Gradient Fade (Smooth transition from dark background into the photo) */}
-        <div className="absolute inset-y-0 left-0 w-32 sm:w-60 lg:w-96 bg-gradient-to-r from-[#141518] via-[#141518]/80 to-transparent pointer-events-none z-10" />
+        {/* Seamless Left Gradient Fade (Smooth transition from deep navy background into the photo) */}
+        <div className="absolute inset-y-0 left-0 w-32 sm:w-60 lg:w-96 bg-gradient-to-r from-[#0A1628] via-[#0A1628]/80 to-transparent pointer-events-none z-10" />
         
         {/* Top Fade */}
-        <div className="absolute inset-x-0 top-0 h-24 sm:h-32 bg-gradient-to-b from-[#141518] via-[#141518]/50 to-transparent pointer-events-none z-10" />
+        <div className="absolute inset-x-0 top-0 h-24 sm:h-32 bg-gradient-to-b from-[#0A1628] via-[#0A1628]/50 to-transparent pointer-events-none z-10" />
 
         {/* Bottom Fade (Enhanced height on mobile for bottom-aligned text clarity) */}
-        <div className="absolute inset-x-0 bottom-0 h-96 sm:h-36 bg-gradient-to-t from-[#141518] via-[#141518]/90 sm:via-[#141518]/70 to-transparent pointer-events-none z-10" />
+        <div className="absolute inset-x-0 bottom-0 h-96 sm:h-36 bg-gradient-to-t from-[#0A1628] via-[#0A1628]/90 sm:via-[#0A1628]/70 to-transparent pointer-events-none z-10" />
 
       </div>
 
@@ -200,18 +200,18 @@ export default function HomeKumoHero({ onOpenVideoModal }) {
             {slide.description}
           </p>
 
-          {/* CTA Buttons (Solid Bold Brand Yellow Button "SEE DETAILS") */}
+          {/* CTA Buttons (Solid Bold Crimson Red Button "SEE DETAILS") */}
           <div className="pt-2 sm:pt-4 flex flex-col xs:flex-row items-stretch xs:items-center gap-3 sm:gap-4">
             <Link
               to={slide.link}
-              className="bg-[#F5B800] hover:bg-[#E0A800] text-[#111827] font-black text-xs uppercase tracking-[0.15em] px-6 sm:px-8 py-3.5 shadow-[0_10px_25px_rgba(245,184,0,0.35)] transition-all duration-300 transform hover:scale-[1.02] active:scale-95 inline-flex items-center justify-center cursor-pointer rounded-xs text-center"
+              className="bg-[#DC2626] hover:bg-[#B91C1C] text-white font-black text-xs uppercase tracking-[0.15em] px-6 sm:px-8 py-3.5 shadow-[0_10px_25px_rgba(220,38,38,0.4)] transition-all duration-300 transform hover:scale-[1.02] active:scale-95 inline-flex items-center justify-center cursor-pointer rounded-xs text-center"
             >
               <span>SEE DETAILS</span>
             </Link>
 
             <button
               onClick={() => openQuoteModal({ productName: slide.quoteSubject })}
-              className="border border-white/30 hover:border-white text-white hover:bg-white/10 font-bold text-xs uppercase tracking-wider px-5 sm:px-6 py-3.5 transition-all inline-flex items-center justify-center gap-2 cursor-pointer rounded-xs backdrop-blur-xs text-center"
+              className="border border-blue-400/50 hover:border-blue-400 text-white bg-[#1D4ED8]/20 hover:bg-[#1D4ED8]/40 font-bold text-xs uppercase tracking-wider px-5 sm:px-6 py-3.5 transition-all inline-flex items-center justify-center gap-2 cursor-pointer rounded-xs backdrop-blur-xs text-center"
             >
               <span>REQUEST QUOTE</span>
               <ArrowRight className="w-3.5 h-3.5" />
@@ -230,7 +230,7 @@ export default function HomeKumoHero({ onOpenVideoModal }) {
             onClick={() => setCurrentSlide(idx)}
             className={`transition-all duration-300 cursor-pointer ${
               currentSlide === idx
-                ? 'w-6 h-1 bg-white rounded-full'
+                ? 'w-6 h-1 bg-[#DC2626] rounded-full'
                 : 'w-2.5 h-1 bg-white/30 hover:bg-white/70 rounded-full'
             }`}
             aria-label={`Jump to slide 0${idx + 1}`}

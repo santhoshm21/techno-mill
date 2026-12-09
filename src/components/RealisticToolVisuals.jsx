@@ -20,9 +20,9 @@ export function FaceMillVisual({ className = 'w-full h-full' }) {
           <stop offset="100%" stopColor="#1E293B" />
         </radialGradient>
         <linearGradient id="insertGold" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stopColor="#FDE047" />
-          <stop offset="50%" stopColor="#D97706" />
-          <stop offset="100%" stopColor="#78350F" />
+          <stop offset="0%" stopColor="#93C5FD" />
+          <stop offset="50%" stopColor="#1D4ED8" />
+          <stop offset="100%" stopColor="#1E3A8A" />
         </linearGradient>
         <linearGradient id="boreShadow" x1="0%" y1="0%" x2="0%" y2="100%">
           <stop offset="0%" stopColor="#0F172A" />
@@ -43,21 +43,21 @@ export function FaceMillVisual({ className = 'w-full h-full' }) {
         
         {/* Flutes / Pockets around perimeter */}
         {/* Top Pocket & Insert */}
-        <polygon points="110,54 130,54 126,68 114,68" fill="url(#insertGold)" stroke="#78350F" strokeWidth="1" />
+        <polygon points="110,54 130,54 126,68 114,68" fill="url(#insertGold)" stroke="#1E3A8A" strokeWidth="1" />
         {/* Top-Right */}
-        <polygon points="160,65 178,74 168,85 152,78" fill="url(#insertGold)" stroke="#78350F" strokeWidth="1" />
+        <polygon points="160,65 178,74 168,85 152,78" fill="url(#insertGold)" stroke="#1E3A8A" strokeWidth="1" />
         {/* Right */}
-        <polygon points="182,98 196,110 186,122 172,112" fill="url(#insertGold)" stroke="#78350F" strokeWidth="1" />
+        <polygon points="182,98 196,110 186,122 172,112" fill="url(#insertGold)" stroke="#1E3A8A" strokeWidth="1" />
         {/* Bottom-Right */}
-        <polygon points="158,135 170,146 156,155 144,142" fill="url(#insertGold)" stroke="#78350F" strokeWidth="1" />
+        <polygon points="158,135 170,146 156,155 144,142" fill="url(#insertGold)" stroke="#1E3A8A" strokeWidth="1" />
         {/* Bottom */}
-        <polygon points="110,146 130,146 128,158 112,158" fill="url(#insertGold)" stroke="#78350F" strokeWidth="1" />
+        <polygon points="110,146 130,146 128,158 112,158" fill="url(#insertGold)" stroke="#1E3A8A" strokeWidth="1" />
         {/* Bottom-Left */}
-        <polygon points="70,135 84,142 72,155 58,146" fill="url(#insertGold)" stroke="#78350F" strokeWidth="1" />
+        <polygon points="70,135 84,142 72,155 58,146" fill="url(#insertGold)" stroke="#1E3A8A" strokeWidth="1" />
         {/* Left */}
-        <polygon points="44,98 58,112 48,122 34,110" fill="url(#insertGold)" stroke="#78350F" strokeWidth="1" />
+        <polygon points="44,98 58,112 48,122 34,110" fill="url(#insertGold)" stroke="#1E3A8A" strokeWidth="1" />
         {/* Top-Left */}
-        <polygon points="62,65 76,78 62,85 52,74" fill="url(#insertGold)" stroke="#78350F" strokeWidth="1" />
+        <polygon points="62,65 76,78 62,85 52,74" fill="url(#insertGold)" stroke="#1E3A8A" strokeWidth="1" />
 
         {/* Center Pilot Bore Hole */}
         <ellipse cx="120" cy="100" rx="34" ry="22" fill="url(#boreShadow)" stroke="#475569" strokeWidth="1.5" />
@@ -175,7 +175,7 @@ export function TwistDrillVisual({ className = 'w-full h-full' }) {
         <polygon points="205,74 225,90 205,106" fill="url(#drillShank)" stroke="#334155" strokeWidth="1.5" />
         <line x1="205" y1="74" x2="225" y2="90" stroke="#FFFFFF" strokeWidth="2" />
         <line x1="205" y1="106" x2="225" y2="90" stroke="#334155" strokeWidth="2" />
-        <line x1="223" y1="88" x2="225" y2="90" stroke="#F5B800" strokeWidth="3" />
+        <line x1="223" y1="88" x2="225" y2="90" stroke="#DC2626" strokeWidth="3" />
       </g>
     </svg>
   );
@@ -192,9 +192,9 @@ export function TurningInsertVisual({ className = 'w-full h-full' }) {
           <stop offset="100%" stopColor="#1E293B" />
         </linearGradient>
         <radialGradient id="insertGoldFace" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#FDE68A" />
-          <stop offset="60%" stopColor="#D97706" />
-          <stop offset="100%" stopColor="#92400E" />
+          <stop offset="0%" stopColor="#DBEAFE" />
+          <stop offset="60%" stopColor="#1D4ED8" />
+          <stop offset="100%" stopColor="#1E3A8A" />
         </radialGradient>
         <filter id="insShadow" x="-10%" y="-10%" width="120%" height="120%">
           <feDropShadow dx="0" dy="6" stdDeviation="6" floodOpacity="0.25" />
@@ -235,9 +235,9 @@ export function TurningInsertVisual({ className = 'w-full h-full' }) {
         <circle cx="120" cy="102" r="7" fill="#0F172A" />
 
         {/* Corner Radii Highlights (Nose Radius R0.4 / R0.8) */}
-        <circle cx="120" cy="40" r="3" fill="#F5B800" />
-        <circle cx="180" cy="131" r="3" fill="#F5B800" />
-        <circle cx="60" cy="131" r="3" fill="#F5B800" />
+        <circle cx="120" cy="40" r="3" fill="#DC2626" />
+        <circle cx="180" cy="131" r="3" fill="#DC2626" />
+        <circle cx="60" cy="131" r="3" fill="#DC2626" />
       </g>
     </svg>
   );
@@ -272,7 +272,7 @@ export function SpecialToolVisual({ className = 'w-full h-full' }) {
         {/* Stepped Profile Head */}
         <rect x="167" y="80" width="30" height="20" fill="#CBD5E1" stroke="#334155" strokeWidth="1.5" />
         {/* Carbide Pilot Tip */}
-        <polygon points="197,84 212,90 197,96" fill="#F5B800" stroke="#B45309" strokeWidth="1" />
+        <polygon points="197,84 212,90 197,96" fill="#DC2626" stroke="#991B1B" strokeWidth="1" />
         
         {/* Highlights */}
         <line x1="40" y1="78" x2="195" y2="78" stroke="#FFFFFF" strokeWidth="1.2" opacity="0.8" />

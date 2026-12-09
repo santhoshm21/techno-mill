@@ -31,7 +31,7 @@ export default function CategorySidebar({ activeCategory, onSelectCategory }) {
           <h3 className="font-mono text-xs font-black tracking-widest text-gray-900 uppercase">
             Categories
           </h3>
-          <span className="text-[10px] font-mono text-[#D97706] font-bold">
+          <span className="text-[10px] font-mono text-[#1D4ED8] font-bold">
             {categories.length} Lines
           </span>
         </div>
@@ -43,7 +43,7 @@ export default function CategorySidebar({ activeCategory, onSelectCategory }) {
             onClick={() => onSelectCategory && onSelectCategory('all')}
             className={`flex items-center justify-between py-2 px-2.5 rounded-md transition-all ${
               currentCategorySlug === 'all'
-                ? 'bg-[#FEF3C7] text-gray-900 font-bold border-l-4 border-[#F5B800]'
+                ? 'bg-[#EFF6FF] text-[#1E3A8A] font-bold border-l-4 border-[#1D4ED8]'
                 : 'text-gray-600 hover:bg-gray-50 hover:text-black'
             }`}
           >
@@ -65,13 +65,13 @@ export default function CategorySidebar({ activeCategory, onSelectCategory }) {
                 onClick={() => onSelectCategory && onSelectCategory(cat.slug)}
                 className={`flex items-center justify-between py-2 px-2.5 rounded-md transition-all ${
                   isSelected
-                    ? 'bg-[#FEF3C7] text-gray-900 font-bold border-l-4 border-[#F5B800]'
+                    ? 'bg-[#EFF6FF] text-[#1E3A8A] font-bold border-l-4 border-[#1D4ED8]'
                     : 'text-gray-600 hover:bg-gray-50 hover:text-black'
                 }`}
               >
                 <span className="truncate pr-2">{cat.name}</span>
                 <span className={`text-[10px] font-mono px-1.5 py-0.5 rounded ${
-                  isSelected ? 'bg-[#F5B800] text-[#1E2227] font-bold' : 'bg-gray-100 text-gray-500'
+                  isSelected ? 'bg-[#1D4ED8] text-white font-bold' : 'bg-gray-100 text-gray-500'
                 }`}>
                   {count > 0 ? count : cat.toolCount}
                 </span>
@@ -87,7 +87,7 @@ export default function CategorySidebar({ activeCategory, onSelectCategory }) {
           <h3 className="font-mono text-xs font-black tracking-widest text-gray-900 uppercase">
             Featured Tools
           </h3>
-          <Star className="w-3.5 h-3.5 text-[#F5B800] fill-current" />
+          <Star className="w-3.5 h-3.5 text-[#DC2626] fill-current" />
         </div>
 
         <div className="space-y-4">
@@ -95,7 +95,7 @@ export default function CategorySidebar({ activeCategory, onSelectCategory }) {
             <div key={tool.id} className="flex items-center gap-3 group">
               <Link 
                 to={`/products/${tool.id}`}
-                className="w-14 h-14 bg-gray-50 border border-gray-200 rounded p-1 flex items-center justify-center shrink-0 group-hover:border-[#F5B800] transition-colors"
+                className="w-14 h-14 bg-gray-50 border border-gray-200 rounded p-1 flex items-center justify-center shrink-0 group-hover:border-[#2563EB] transition-colors"
               >
                 {tool.image ? (
                   <img src={tool.image} alt={tool.name} className="max-h-full max-w-full object-contain" />
@@ -107,19 +107,19 @@ export default function CategorySidebar({ activeCategory, onSelectCategory }) {
               <div className="min-w-0 flex-1 text-xs">
                 <Link 
                   to={`/products/${tool.id}`}
-                  className="font-bold text-gray-800 hover:text-[#D97706] line-clamp-1 block leading-tight"
+                  className="font-bold text-gray-800 hover:text-[#1D4ED8] line-clamp-1 block leading-tight"
                 >
                   {tool.name}
                 </Link>
-                <div className="flex items-center text-[#F5B800] my-0.5">
+                <div className="flex items-center text-[#DC2626] my-0.5">
                   {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-2.5 h-2.5 fill-current text-[#F5B800]" />
+                    <Star key={i} className="w-2.5 h-2.5 fill-current text-[#DC2626]" />
                   ))}
                 </div>
                 <div className="flex items-center justify-end text-[11px] font-mono">
                   <button
                     onClick={() => openQuoteModal({ productName: tool.name, sku: tool.sku })}
-                    className="text-[#D97706] font-bold hover:underline"
+                    className="text-[#DC2626] font-bold hover:underline"
                   >
                     Quote &rarr;
                   </button>

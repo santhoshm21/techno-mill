@@ -8,17 +8,20 @@ export default {
     extend: {
       colors: {
         tmt: {
-          yellow: '#F5B800',
-          'yellow-hover': '#E0A800',
-          'yellow-light': '#FEF9E7',
-          charcoal: '#1E2227',
-          'charcoal-light': '#262B31',
-          'charcoal-dark': '#15181C',
+          blue: '#1D4ED8',
+          'blue-hover': '#1E40AF',
+          'blue-light': '#EFF6FF',
+          red: '#DC2626',
+          'red-hover': '#B91C1C',
+          'red-light': '#FEF2F2',
+          navy: '#0B192C',
+          'navy-light': '#132642',
+          'navy-dark': '#06101E',
           dark: '#1F2937',
           muted: '#4B5563',
           subtle: '#F7F8FA',
           border: '#E5E7EB',
-          'border-dark': '#374151',
+          'border-dark': '#1E3A8A',
         }
       },
       fontFamily: {

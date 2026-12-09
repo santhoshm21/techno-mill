@@ -21,9 +21,9 @@ export default function CoatingAndSubstrateMatrix() {
     {
       id: 'tin',
       name: 'TiN (Titanium Nitride)',
-      colorHex: '#FFD700',
-      badgeColor: 'bg-amber-400 text-gray-950',
-      gradient: 'from-[#FFD700] to-[#B8860B]',
+      colorHex: '#2563EB',
+      badgeColor: 'bg-[#1D4ED8] text-white',
+      gradient: 'from-[#3B82F6] to-[#1E3A8A]',
       hardness: '2,300 HV',
       maxTemp: '600 °C',
       frictionCoeff: '0.40',
@@ -60,9 +60,9 @@ export default function CoatingAndSubstrateMatrix() {
     {
       id: 'dlc',
       name: 'DLC (Diamond-Like Carbon)',
-      colorHex: '#1E293B',
-      badgeColor: 'bg-gray-900 text-[#F5B800]',
-      gradient: 'from-[#1E293B] to-[#0F172A]',
+      colorHex: '#0B192C',
+      badgeColor: 'bg-[#DC2626] text-white',
+      gradient: 'from-[#1E3A8A] to-[#0B192C]',
       hardness: '5,000+ HV',
       maxTemp: '400 °C',
       frictionCoeff: '0.08',
@@ -112,8 +112,8 @@ export default function CoatingAndSubstrateMatrix() {
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 pb-6 border-b border-gray-200 gap-4">
           <div>
-            <div className="inline-flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-[#D97706] mb-2">
-              <Sparkles className="w-4 h-4 text-[#F5B800]" />
+            <div className="inline-flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-[#1D4ED8] mb-2">
+              <Sparkles className="w-4 h-4 text-[#DC2626]" />
               <span>METALLURGY &amp; SURFACE SCIENCE</span>
             </div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-gray-900 tracking-tight">
@@ -130,22 +130,22 @@ export default function CoatingAndSubstrateMatrix() {
               onClick={() => setActiveTab('coatings')}
               className={`px-4 py-2 text-xs font-bold rounded-md transition-all flex items-center gap-1.5 ${
                 activeTab === 'coatings'
-                  ? 'bg-[#1E2227] text-white shadow-sm'
+                  ? 'bg-[#1D4ED8] text-white shadow-sm'
                   : 'text-gray-600 hover:text-gray-900'
               }`}
             >
-              <Flame className="w-3.5 h-3.5 text-[#F5B800]" />
+              <Flame className="w-3.5 h-3.5 text-[#F87171]" />
               <span>PVD Coatings</span>
             </button>
             <button
               onClick={() => setActiveTab('substrates')}
               className={`px-4 py-2 text-xs font-bold rounded-md transition-all flex items-center gap-1.5 ${
                 activeTab === 'substrates'
-                  ? 'bg-[#1E2227] text-white shadow-sm'
+                  ? 'bg-[#1D4ED8] text-white shadow-sm'
                   : 'text-gray-600 hover:text-gray-900'
               }`}
             >
-              <Layers className="w-3.5 h-3.5 text-[#F5B800]" />
+              <Layers className="w-3.5 h-3.5 text-[#93C5FD]" />
               <span>Carbide Substrates</span>
             </button>
           </div>
@@ -163,7 +163,7 @@ export default function CoatingAndSubstrateMatrix() {
                   onClick={() => setSelectedCoatingId(c.id)}
                   className={`p-4 rounded-xl border transition-all cursor-pointer flex items-center justify-between ${
                     selectedCoatingId === c.id
-                      ? 'bg-white border-[#F5B800] shadow-md ring-2 ring-[#F5B800]/20'
+                      ? 'bg-white border-[#1D4ED8] shadow-md ring-2 ring-[#1D4ED8]/20'
                       : 'bg-white/80 hover:bg-white border-gray-200 hover:border-gray-300 shadow-xs'
                   }`}
                 >
@@ -183,7 +183,7 @@ export default function CoatingAndSubstrateMatrix() {
                   </div>
 
                   <ArrowRight className={`w-4 h-4 transition-transform ${
-                    selectedCoatingId === c.id ? 'text-[#D97706] translate-x-1' : 'text-gray-300'
+                    selectedCoatingId === c.id ? 'text-[#DC2626] translate-x-1' : 'text-gray-300'
                   }`} />
                 </div>
               ))}
@@ -230,8 +230,8 @@ export default function CoatingAndSubstrateMatrix() {
               </div>
 
               {/* Best For Workpiece Application */}
-              <div className="mt-6 p-4 rounded-xl bg-amber-50/60 border border-amber-200 flex items-start gap-3">
-                <ShieldCheck className="w-5 h-5 text-[#D97706] shrink-0 mt-0.5" />
+              <div className="mt-6 p-4 rounded-xl bg-blue-50/70 border border-blue-200 flex items-start gap-3">
+                <ShieldCheck className="w-5 h-5 text-[#1D4ED8] shrink-0 mt-0.5" />
                 <div>
                   <h5 className="text-xs font-bold text-gray-900 uppercase tracking-wide">Target Workpiece Materials &amp; Applications</h5>
                   <p className="text-xs text-gray-700 mt-0.5 leading-relaxed">{currentCoating.bestFor}</p>
@@ -242,10 +242,10 @@ export default function CoatingAndSubstrateMatrix() {
               <div className="mt-6 flex justify-end">
                 <button
                   onClick={() => openQuoteModal({ productName: `Tool Coating Request: ${currentCoating.name}` })}
-                  className="bg-[#1E2227] hover:bg-black text-white text-xs font-bold px-5 py-2.5 rounded-md transition-all flex items-center gap-2"
+                  className="bg-[#DC2626] hover:bg-[#B91C1C] text-white text-xs font-bold px-5 py-2.5 rounded-md transition-all flex items-center gap-2 cursor-pointer"
                 >
                   <span>Request Tools With {currentCoating.name}</span>
-                  <ArrowRight className="w-3.5 h-3.5 text-[#F5B800]" />
+                  <ArrowRight className="w-3.5 h-3.5 text-white" />
                 </button>
               </div>
 
@@ -260,15 +260,15 @@ export default function CoatingAndSubstrateMatrix() {
             {substrates.map((s) => (
               <div
                 key={s.id}
-                className="bg-white border border-gray-200 hover:border-[#F5B800] rounded-2xl p-6 shadow-xs hover:shadow-md transition-all flex flex-col justify-between group"
+                className="bg-white border border-gray-200 hover:border-[#2563EB] rounded-2xl p-6 shadow-xs hover:shadow-md transition-all flex flex-col justify-between group"
               >
                 <div>
                   <div className="flex items-center justify-between mb-3 pb-3 border-b border-gray-100">
-                    <span className="text-[11px] font-mono text-[#D97706] font-bold uppercase">100% Virgin Sintered</span>
-                    <span className="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+                    <span className="text-[11px] font-mono text-[#1D4ED8] font-bold uppercase">100% Virgin Sintered</span>
+                    <span className="w-2.5 h-2.5 rounded-full bg-[#DC2626]"></span>
                   </div>
 
-                  <h3 className="text-base font-black text-gray-900 group-hover:text-[#D97706] transition-colors">
+                  <h3 className="text-base font-black text-gray-900 group-hover:text-[#1D4ED8] transition-colors">
                     {s.grade}
                   </h3>
 
@@ -299,7 +299,7 @@ export default function CoatingAndSubstrateMatrix() {
                 <div className="mt-6 pt-4 border-t border-gray-100">
                   <button
                     onClick={() => openQuoteModal({ productName: `Substrate Grade Inquiry: ${s.grade}` })}
-                    className="w-full text-xs font-bold text-[#1E2227] hover:text-[#D97706] bg-gray-50 hover:bg-amber-50 py-2.5 rounded-md border border-gray-200 transition-colors flex items-center justify-center gap-1.5"
+                    className="w-full text-xs font-bold text-[#1D4ED8] hover:text-[#DC2626] bg-blue-50/50 hover:bg-blue-50 py-2.5 rounded-md border border-blue-200 transition-colors flex items-center justify-center gap-1.5 cursor-pointer"
                   >
                     <span>Consult on Substrate</span>
                     <ArrowRight className="w-3.5 h-3.5" />

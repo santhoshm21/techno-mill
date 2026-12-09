@@ -32,9 +32,9 @@ export default function HeroVisual({ className = 'w-full h-full' }) {
         </linearGradient>
         <radialGradient id="sparkGlow" cx="50%" cy="50%" r="50%">
           <stop offset="0%" stopColor="#FFFFFF" />
-          <stop offset="30%" stopColor="#F5B800" />
-          <stop offset="70%" stopColor="#EA580C" />
-          <stop offset="100%" stopColor="#7C2D12" stopOpacity="0" />
+          <stop offset="30%" stopColor="#60A5FA" />
+          <stop offset="70%" stopColor="#DC2626" />
+          <stop offset="100%" stopColor="#1E3A8A" stopOpacity="0" />
         </radialGradient>
         <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
           <feGaussianBlur stdDeviation="8" result="blur" />
@@ -93,8 +93,8 @@ export default function HeroVisual({ className = 'w-full h-full' }) {
         
         {/* Tool Helical Flutes */}
         <rect x="-12" y="325" width="24" height="55" fill="url(#metalSpindle)" stroke="#0F172A" strokeWidth="1.5" />
-        <path d="M -12 325 Q 0 340 12 355" stroke="#F5B800" strokeWidth="3" fill="none" />
-        <path d="M -12 345 Q 0 360 12 375" stroke="#F5B800" strokeWidth="3" fill="none" />
+        <path d="M -12 325 Q 0 340 12 355" stroke="#3B82F6" strokeWidth="3" fill="none" />
+        <path d="M -12 345 Q 0 360 12 375" stroke="#3B82F6" strokeWidth="3" fill="none" />
       </g>
 
       {/* Cutting Contact Point & High-Energy Sparks Explosion */}
@@ -103,27 +103,27 @@ export default function HeroVisual({ className = 'w-full h-full' }) {
         <circle cx="0" cy="0" r="30" fill="url(#sparkGlow)" filter="url(#glow)" />
         <circle cx="0" cy="0" r="10" fill="#FFFFFF" />
 
-        {/* Dynamic Flying Fiery Sparks */}
-        <line x1="0" y1="0" x2="-45" y2="-30" stroke="#F5B800" strokeWidth="3" strokeLinecap="round" />
-        <line x1="0" y1="0" x2="-75" y2="-15" stroke="#FDE047" strokeWidth="2.5" strokeLinecap="round" />
-        <line x1="0" y1="0" x2="-95" y2="10" stroke="#EA580C" strokeWidth="2" strokeLinecap="round" />
-        <line x1="0" y1="0" x2="-60" y2="35" stroke="#F5B800" strokeWidth="2.5" strokeLinecap="round" />
-        <line x1="0" y1="0" x2="-110" y2="-40" stroke="#FDE047" strokeWidth="1.5" strokeLinecap="round" />
-        <line x1="0" y1="0" x2="-140" y2="-10" stroke="#F5B800" strokeWidth="1.5" strokeLinecap="round" />
+        {/* Dynamic Flying Sparks in Red, Blue & White */}
+        <line x1="0" y1="0" x2="-45" y2="-30" stroke="#DC2626" strokeWidth="3" strokeLinecap="round" />
+        <line x1="0" y1="0" x2="-75" y2="-15" stroke="#93C5FD" strokeWidth="2.5" strokeLinecap="round" />
+        <line x1="0" y1="0" x2="-95" y2="10" stroke="#EF4444" strokeWidth="2" strokeLinecap="round" />
+        <line x1="0" y1="0" x2="-60" y2="35" stroke="#3B82F6" strokeWidth="2.5" strokeLinecap="round" />
+        <line x1="0" y1="0" x2="-110" y2="-40" stroke="#93C5FD" strokeWidth="1.5" strokeLinecap="round" />
+        <line x1="0" y1="0" x2="-140" y2="-10" stroke="#DC2626" strokeWidth="1.5" strokeLinecap="round" />
         <line x1="0" y1="0" x2="-80" y2="-65" stroke="#FFFFFF" strokeWidth="2" strokeLinecap="round" />
         
-        <line x1="0" y1="0" x2="35" y2="-40" stroke="#FDE047" strokeWidth="2" strokeLinecap="round" />
-        <line x1="0" y1="0" x2="65" y2="-20" stroke="#F5B800" strokeWidth="2.5" strokeLinecap="round" />
-        <line x1="0" y1="0" x2="85" y2="15" stroke="#EA580C" strokeWidth="2" strokeLinecap="round" />
+        <line x1="0" y1="0" x2="35" y2="-40" stroke="#93C5FD" strokeWidth="2" strokeLinecap="round" />
+        <line x1="0" y1="0" x2="65" y2="-20" stroke="#DC2626" strokeWidth="2.5" strokeLinecap="round" />
+        <line x1="0" y1="0" x2="85" y2="15" stroke="#3B82F6" strokeWidth="2" strokeLinecap="round" />
         <line x1="0" y1="0" x2="110" y2="-35" stroke="#FFFFFF" strokeWidth="1.5" strokeLinecap="round" />
 
-        {/* Floating Ember Particles */}
+        {/* Floating Particles */}
         <circle cx="-65" cy="-45" r="2.5" fill="#FFFFFF" />
-        <circle cx="-120" cy="-25" r="2" fill="#F5B800" />
-        <circle cx="-150" cy="15" r="1.5" fill="#EA580C" />
-        <circle cx="-90" cy="45" r="2" fill="#FDE047" />
+        <circle cx="-120" cy="-25" r="2" fill="#DC2626" />
+        <circle cx="-150" cy="15" r="1.5" fill="#3B82F6" />
+        <circle cx="-90" cy="45" r="2" fill="#93C5FD" />
         <circle cx="95" cy="-45" r="2.5" fill="#FFFFFF" />
-        <circle cx="130" cy="-15" r="1.5" fill="#F5B800" />
+        <circle cx="130" cy="-15" r="1.5" fill="#DC2626" />
       </g>
 
       {/* Atmospheric Mist & Vignette Overlay */}

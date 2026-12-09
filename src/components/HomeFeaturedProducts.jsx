@@ -37,7 +37,7 @@ export default function HomeFeaturedProducts() {
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 sm:mb-10 gap-4">
           <div>
-            <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-[#111827] tracking-tight">
+            <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-[#0B192C] tracking-tight">
               Featured Industrial Cutting Tools
             </h2>
             <p className="text-xs sm:text-sm text-gray-600 mt-2 max-w-2xl leading-relaxed">
@@ -47,7 +47,7 @@ export default function HomeFeaturedProducts() {
 
           <Link
             to="/products"
-            className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#111827] hover:text-[#D97706] transition-colors self-start md:self-end group shrink-0"
+            className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#1D4ED8] hover:text-[#DC2626] transition-colors self-start md:self-end group shrink-0"
           >
             <span>Explore Complete Tool Catalog (27+)</span>
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -62,8 +62,8 @@ export default function HomeFeaturedProducts() {
               onClick={() => setActiveCategory(cat.id)}
               className={`text-xs font-bold px-4 py-2 rounded-full transition-all shrink-0 cursor-pointer ${
                 activeCategory === cat.id
-                  ? 'bg-[#111827] text-white shadow-sm'
-                  : 'bg-white text-gray-600 hover:text-black border border-gray-200 hover:border-gray-300'
+                  ? 'bg-[#1D4ED8] text-white shadow-sm'
+                  : 'bg-white text-gray-600 hover:text-[#1D4ED8] border border-gray-200 hover:border-blue-300'
               }`}
             >
               {cat.label}
@@ -76,12 +76,12 @@ export default function HomeFeaturedProducts() {
           {filteredProducts.map((product) => (
             <div
               key={product.id}
-              className="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-xs hover:shadow-xl hover:border-amber-400 transition-all duration-300 flex flex-col group relative"
+              className="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-xs hover:shadow-xl hover:border-[#2563EB] transition-all duration-300 flex flex-col group relative"
             >
               {/* High Quality Product Image Container */}
               <Link
                 to={`/products/${product.id}`}
-                className="h-48 sm:h-52 w-full bg-[#FAFAFA] p-6 flex items-center justify-center relative overflow-hidden group-hover:bg-[#FFFDF5] transition-colors"
+                className="h-48 sm:h-52 w-full bg-[#FAFAFA] p-6 flex items-center justify-center relative overflow-hidden group-hover:bg-[#EFF6FF] transition-colors"
               >
                 <img
                   src={product.image}
@@ -93,7 +93,7 @@ export default function HomeFeaturedProducts() {
               {/* Product Info & Specs */}
               <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between border-t border-gray-100 bg-white">
                 <div>
-                  <h3 className="font-bold text-sm text-[#111827] group-hover:text-[#D97706] transition-colors line-clamp-1 mb-1.5">
+                  <h3 className="font-bold text-sm text-[#0B192C] group-hover:text-[#1D4ED8] transition-colors line-clamp-1 mb-1.5">
                     <Link to={`/products/${product.id}`}>{product.name}</Link>
                   </h3>
 
@@ -114,7 +114,7 @@ export default function HomeFeaturedProducts() {
 
                   <button
                     onClick={() => openQuoteModal({ productName: product.name, sku: product.sku })}
-                    className="text-center py-2 px-2 text-xs font-black text-[#1E2227] bg-[#F5B800] hover:bg-[#E0A800] rounded-md transition-all flex items-center justify-center gap-1 shadow-sm transform active:scale-95 cursor-pointer"
+                    className="text-center py-2 px-2 text-xs font-black text-white bg-[#DC2626] hover:bg-[#B91C1C] rounded-md transition-all flex items-center justify-center gap-1 shadow-sm transform active:scale-95 cursor-pointer"
                   >
                     <FileText className="w-3 h-3" />
                     <span>Get Quote</span>
@@ -127,15 +127,15 @@ export default function HomeFeaturedProducts() {
         </div>
 
         {/* Bottom Banner: Custom Blueprint Tooling Consultation */}
-        <div className="mt-12 bg-[#111827] rounded-2xl p-6 sm:p-8 border border-gray-800 text-white flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
+        <div className="mt-12 bg-[#0B192C] rounded-2xl p-6 sm:p-8 border border-[#1E3A8A] text-white flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
           <div className="space-y-1 text-center md:text-left">
-            <div className="text-[11px] font-mono text-[#F5B800] uppercase font-bold tracking-wider">
+            <div className="text-[11px] font-mono text-[#60A5FA] uppercase font-bold tracking-wider">
               Custom Blueprint Engineering
             </div>
             <h3 className="text-lg sm:text-xl font-bold text-white">
               Need a Custom Solid Carbide Tool Manufactured to Your Blueprint?
             </h3>
-            <p className="text-xs sm:text-sm text-gray-400 max-w-xl">
+            <p className="text-xs sm:text-sm text-blue-100/80 max-w-xl">
               Send us your 2D CAD blueprint or 3D STEP file. Our engineering desk designs bespoke profiling form tools, multi-step drills, and special cutters in 24 hours.
             </p>
           </div>
@@ -143,13 +143,13 @@ export default function HomeFeaturedProducts() {
           <div className="flex flex-wrap items-center justify-center gap-3 shrink-0">
             <button
               onClick={() => openQuoteModal({ productName: 'Custom Blueprint Cutting Tool Inquiry' })}
-              className="bg-[#F5B800] hover:bg-[#E0A800] text-[#111827] font-bold text-xs px-6 py-3 rounded-md shadow-md transition-all cursor-pointer"
+              className="bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold text-xs px-6 py-3 rounded-md shadow-md transition-all cursor-pointer"
             >
               Request Custom Blueprint Tool
             </button>
             <Link
               to="/products"
-              className="border border-gray-600 hover:border-white text-gray-300 hover:text-white font-bold text-xs px-6 py-3 rounded-md transition-colors"
+              className="border border-blue-400/50 hover:border-white text-blue-100 hover:text-white font-bold text-xs px-6 py-3 rounded-md transition-colors"
             >
               Browse All Products
             </Link>

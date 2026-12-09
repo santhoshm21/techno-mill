@@ -26,16 +26,16 @@ export default function Services({ embedded = false }) {
 
           {!embedded && (
             <div className="flex items-center gap-1.5 text-xs text-gray-500 mb-3 font-medium font-['Inter',_sans-serif]">
-              <Link to="/" className="hover:text-[#D97706] transition-colors font-['Inter',_sans-serif]">Home</Link>
+              <Link to="/" className="hover:text-[#1D4ED8] transition-colors font-['Inter',_sans-serif]">Home</Link>
               <ChevronRight className="w-3.5 h-3.5 text-gray-400" />
-              <span className="text-gray-900 font-semibold font-['Inter',_sans-serif]">Services</span>
+              <span className="text-[#0B192C] font-semibold font-['Inter',_sans-serif]">Services</span>
             </div>
           )}
 
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 font-['Inter',_sans-serif]">
             <div className="font-['Inter',_sans-serif]">
               {/* Services Header */}
-              <h1 className="text-2xl sm:text-3xl font-black text-[#1E2227] tracking-tight font-['Inter',_sans-serif]">
+              <h1 className="text-2xl sm:text-3xl font-black text-[#0B192C] tracking-tight font-['Inter',_sans-serif]">
                 Services
               </h1>
 
@@ -48,9 +48,9 @@ export default function Services({ embedded = false }) {
             {/* Quick Action Button */}
             <button
               onClick={() => openQuoteModal({ productName: 'Tool Re-sharpening & Recoating Batch' })}
-              className="bg-[#1E2227] hover:bg-black text-white font-bold text-xs px-4 py-2.5 rounded-md shadow-xs transition-all flex items-center gap-2 self-start md:self-auto shrink-0 font-['Inter',_sans-serif] cursor-pointer"
+              className="bg-[#1E3A8A] hover:bg-[#0B192C] text-white font-bold text-xs px-4 py-2.5 rounded-md shadow-xs transition-all flex items-center gap-2 self-start md:self-auto shrink-0 font-['Inter',_sans-serif] cursor-pointer"
             >
-              <RotateCw className="w-3.5 h-3.5 text-[#F5B800]" />
+              <RotateCw className="w-3.5 h-3.5 text-[#F87171]" />
               <span className="font-['Inter',_sans-serif]">Inquire Regrinding Batch</span>
             </button>
           </div>
@@ -64,12 +64,12 @@ export default function Services({ embedded = false }) {
           {services.map((item) => (
             <div 
               key={item.id}
-              className="bg-white border border-[#E5E7EB] hover:border-[#F5B800] rounded-lg overflow-hidden shadow-xs hover:shadow-md transition-all duration-200 flex flex-col justify-between group font-['Inter',_sans-serif]"
+              className="bg-white border border-[#E5E7EB] hover:border-[#2563EB] rounded-lg overflow-hidden shadow-xs hover:shadow-md transition-all duration-200 flex flex-col justify-between group font-['Inter',_sans-serif]"
             >
               
               {/* Top Header Strip */}
-              <div className="bg-[#F8FAFC] px-4 py-2.5 border-b border-[#E5E7EB] flex items-center font-['Inter',_sans-serif]">
-                <span className="text-xs font-bold text-black font-['Inter',_sans-serif] uppercase tracking-wide">
+              <div className="bg-[#EFF6FF] px-4 py-2.5 border-b border-blue-100 flex items-center font-['Inter',_sans-serif]">
+                <span className="text-xs font-bold text-[#1E3A8A] font-['Inter',_sans-serif] uppercase tracking-wide">
                   {item.serviceTag}
                 </span>
               </div>
@@ -80,7 +80,7 @@ export default function Services({ embedded = false }) {
                   {item.images.map((img, imgIdx) => (
                     <div 
                       key={imgIdx}
-                      className="h-32 bg-[#FAFBFD] border border-gray-200/80 rounded p-2 flex flex-col items-center justify-center relative group/img hover:border-amber-300 transition-colors font-['Inter',_sans-serif]"
+                      className="h-32 bg-[#FAFBFD] border border-gray-200/80 rounded p-2 flex flex-col items-center justify-center relative group/img hover:border-blue-300 transition-colors font-['Inter',_sans-serif]"
                     >
                       <img 
                         src={img.src} 
@@ -98,7 +98,7 @@ export default function Services({ embedded = false }) {
               {/* Card Body */}
               <div className="p-4 flex-1 flex flex-col justify-between space-y-3 font-['Inter',_sans-serif]">
                 <div className="space-y-2 font-['Inter',_sans-serif]">
-                  <h2 className="text-base font-bold text-gray-900 group-hover:text-[#D97706] transition-colors leading-snug font-['Inter',_sans-serif]">
+                  <h2 className="text-base font-bold text-[#0B192C] group-hover:text-[#1D4ED8] transition-colors leading-snug font-['Inter',_sans-serif]">
                     {item.title}
                   </h2>
                   <p className="text-xs text-gray-600 leading-relaxed font-['Inter',_sans-serif]">
@@ -109,7 +109,7 @@ export default function Services({ embedded = false }) {
                   <ul className="pt-2 border-t border-gray-100 space-y-1.5 text-xs text-gray-700 font-['Inter',_sans-serif]">
                     {item.features.map((feat, fIdx) => (
                       <li key={fIdx} className="flex items-start gap-1.5 font-['Inter',_sans-serif]">
-                        <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0 mt-0.5" />
+                        <Check className="w-3.5 h-3.5 text-[#1D4ED8] shrink-0 mt-0.5" />
                         <span className="text-[11px] leading-tight text-gray-700 font-['Inter',_sans-serif]">{feat}</span>
                       </li>
                     ))}
@@ -120,7 +120,7 @@ export default function Services({ embedded = false }) {
                 <div className="pt-2 border-t border-gray-100 font-['Inter',_sans-serif]">
                   <button
                     onClick={() => openQuoteModal({ productName: `${item.title} (${item.serviceTag})` })}
-                    className="w-full bg-[#F5B800] hover:bg-[#E0A800] text-[#1E2227] font-bold text-xs py-2 rounded shadow-2xs transition-all flex items-center justify-center gap-1.5 font-['Inter',_sans-serif] cursor-pointer"
+                    className="w-full bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold text-xs py-2 rounded shadow-2xs transition-all flex items-center justify-center gap-1.5 font-['Inter',_sans-serif] cursor-pointer"
                   >
                     <FileText className="w-3.5 h-3.5" />
                     <span className="font-['Inter',_sans-serif]">Inquire Re-sharpening</span>
@@ -173,19 +173,19 @@ export default function Services({ embedded = false }) {
 
       {/* 4. SIMPLE, NEAT INQUIRY CALLOUT STRIP */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 font-['Inter',_sans-serif]">
-        <div className="bg-[#1E2227] text-white rounded-lg p-5 sm:p-6 border border-gray-800 flex flex-col sm:flex-row items-center justify-between gap-4 font-['Inter',_sans-serif]">
+        <div className="bg-[#0B192C] text-white rounded-lg p-5 sm:p-6 border border-[#1E3A8A] flex flex-col sm:flex-row items-center justify-between gap-4 font-['Inter',_sans-serif]">
           <div className="space-y-1 text-center sm:text-left font-['Inter',_sans-serif]">
             <h4 className="text-base font-bold text-white font-['Inter',_sans-serif]">
               Send Worn Tool Batches for Sample Regrinding Trial
             </h4>
-            <div className="flex flex-wrap items-center justify-center sm:justify-start gap-4 text-xs text-gray-300 font-['Inter',_sans-serif]">
-              <a href="tel:+914424760000" className="flex items-center gap-1.5 hover:text-[#F5B800] transition-colors font-['Inter',_sans-serif]">
-                <Phone className="w-3.5 h-3.5 text-[#F5B800]" />
+            <div className="flex flex-wrap items-center justify-center sm:justify-start gap-4 text-xs text-blue-100 font-['Inter',_sans-serif]">
+              <a href="tel:+914424760000" className="flex items-center gap-1.5 hover:text-[#60A5FA] transition-colors font-['Inter',_sans-serif]">
+                <Phone className="w-3.5 h-3.5 text-[#60A5FA]" />
                 <span className="font-['Inter',_sans-serif]">+91 44 2476 0000</span>
               </a>
-              <span className="text-gray-600 hidden sm:inline">&bull;</span>
-              <a href="mailto:info@technomechtoolings.com" className="flex items-center gap-1.5 hover:text-[#F5B800] transition-colors font-['Inter',_sans-serif]">
-                <Mail className="w-3.5 h-3.5 text-[#F5B800]" />
+              <span className="text-blue-400 hidden sm:inline">&bull;</span>
+              <a href="mailto:info@technomechtoolings.com" className="flex items-center gap-1.5 hover:text-[#60A5FA] transition-colors font-['Inter',_sans-serif]">
+                <Mail className="w-3.5 h-3.5 text-[#60A5FA]" />
                 <span className="font-['Inter',_sans-serif]">info@technomechtoolings.com</span>
               </a>
             </div>
@@ -193,7 +193,7 @@ export default function Services({ embedded = false }) {
 
           <button
             onClick={() => openQuoteModal({ productName: 'Sample Tool Regrinding Trial' })}
-            className="bg-[#F5B800] hover:bg-[#E0A800] text-[#1E2227] font-bold text-xs px-5 py-2.5 rounded shadow-sm transition-all flex items-center gap-1.5 shrink-0 font-['Inter',_sans-serif] cursor-pointer"
+            className="bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold text-xs px-5 py-2.5 rounded shadow-sm transition-all flex items-center gap-1.5 shrink-0 font-['Inter',_sans-serif] cursor-pointer"
           >
             <span className="font-['Inter',_sans-serif]">Request Trial Evaluation</span>
             <ArrowRight className="w-3.5 h-3.5" />

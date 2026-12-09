@@ -9,7 +9,7 @@ export default function TMTLogo({ variant = 'dark', className = '' }) {
       {/* TMT Gladius Badge */}
       <div className="relative flex items-center justify-center shrink-0">
         <svg width="56" height="35" className="sm:w-[68px] sm:h-[42px]" viewBox="0 0 110 68" fill="none" xmlns="http://www.w3.org/2000/svg">
-          {/* Main TMT letters */}
+          {/* Main TMT letters in vibrant crimson red */}
           <text 
             x="0" 
             y="42" 
@@ -17,20 +17,20 @@ export default function TMTLogo({ variant = 'dark', className = '' }) {
             fontWeight="900" 
             fontSize="46" 
             letterSpacing="-1" 
-            fill="#E11D48"
+            fill="#DC2626"
           >
             TMT
           </text>
           
-          {/* Gladius script overlay in warm orange/amber */}
+          {/* Gladius script overlay in royal blue */}
           <text 
             x="6" 
             y="60" 
             fontFamily="'Brush Script MT', 'Segoe Script', cursive, sans-serif" 
             fontStyle="italic" 
             fontSize="26" 
-            fill="#F59E0B"
-            stroke={isLight ? '#1E2227' : '#FFFFFF'}
+            fill={isLight ? '#3B82F6' : '#1D4ED8'}
+            stroke={isLight ? '#0B192C' : '#FFFFFF'}
             strokeWidth="1.2"
             paintOrder="stroke fill"
           >

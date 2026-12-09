@@ -7,12 +7,12 @@ export default function ProductCard({ product }) {
   const { openQuoteModal } = useQuote();
 
   return (
-    <div className="bg-white border border-[#E5E7EB] hover:border-amber-400 rounded-lg shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col group overflow-hidden relative">
+    <div className="bg-white border border-[#E5E7EB] hover:border-[#2563EB] rounded-lg shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col group overflow-hidden relative">
       
-      {/* 1. ANGLE CORNER RIBBON (Like DeWalt store reference in Image 5) */}
+      {/* 1. ANGLE CORNER RIBBON */}
       {product.badge && (
         <div className="absolute top-0 left-0 z-10 overflow-hidden w-24 h-24 pointer-events-none">
-          <div className="bg-[#F5B800] text-[#1E2227] font-black text-[9px] uppercase tracking-wider py-1 px-6 text-center transform -rotate-45 -translate-x-7 translate-y-3 shadow-sm font-mono">
+          <div className="bg-[#DC2626] text-white font-black text-[9px] uppercase tracking-wider py-1 px-6 text-center transform -rotate-45 -translate-x-7 translate-y-3 shadow-sm font-mono">
             {product.badge}
           </div>
         </div>
@@ -23,7 +23,7 @@ export default function ProductCard({ product }) {
       {/* 2. PHOTO FRAME (Clean centered frame with genuine tool photo) */}
       <Link 
         to={`/products/${product.id}`}
-        className="h-44 sm:h-48 w-full bg-[#FFFFFF] p-4 flex items-center justify-center relative overflow-hidden group-hover:bg-[#FFFDF5] transition-colors"
+        className="h-44 sm:h-48 w-full bg-[#FFFFFF] p-4 flex items-center justify-center relative overflow-hidden group-hover:bg-[#EFF6FF] transition-colors"
       >
         {product.image ? (
           <img 
@@ -38,11 +38,11 @@ export default function ProductCard({ product }) {
         )}
       </Link>
 
-      {/* 3. CARD CONTENT (Yellow & White Theme) */}
+      {/* 3. CARD CONTENT (Blue, Red & White Theme) */}
       <div className="p-4 flex-1 flex flex-col justify-between border-t border-gray-100 bg-white">
         <div>
           {/* Product Name */}
-          <h3 className="font-bold text-sm text-[#1F2937] group-hover:text-[#D97706] transition-colors line-clamp-1 mb-1.5">
+          <h3 className="font-bold text-sm text-[#0B192C] group-hover:text-[#1D4ED8] transition-colors line-clamp-1 mb-1.5">
             <Link to={`/products/${product.id}`}>{product.name}</Link>
           </h3>
 
@@ -52,7 +52,7 @@ export default function ProductCard({ product }) {
           </p>
         </div>
 
-        {/* Dual Actions: View Specs + Yellow "Get Quote" Button */}
+        {/* Dual Actions: View Specs + Red "Get Quote" Button */}
         <div className="pt-2 border-t border-gray-100 grid grid-cols-2 gap-2">
           <Link
             to={`/products/${product.id}`}
@@ -64,7 +64,7 @@ export default function ProductCard({ product }) {
 
           <button
             onClick={() => openQuoteModal({ productName: product.name, sku: product.sku })}
-            className="text-center py-2 px-2 text-xs font-black text-[#1E2227] bg-[#F5B800] hover:bg-[#E0A800] rounded-md transition-all flex items-center justify-center gap-1 shadow-sm transform active:scale-95"
+            className="text-center py-2 px-2 text-xs font-black text-white bg-[#DC2626] hover:bg-[#B91C1C] rounded-md transition-all flex items-center justify-center gap-1 shadow-sm transform active:scale-95"
           >
             <FileText className="w-3 h-3" />
             <span>Get Quote</span>

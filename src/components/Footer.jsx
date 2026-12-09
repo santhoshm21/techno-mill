@@ -11,12 +11,12 @@ export default function Footer() {
   };
 
   return (
-    <footer className="w-full bg-[#0D0E12] py-6 sm:py-10 lg:py-14 px-3 sm:px-6 lg:px-10 font-sans selection:bg-[#F5B800] selection:text-[#1E2227] relative">
+    <footer className="w-full bg-[#06101E] py-6 sm:py-10 lg:py-14 px-3 sm:px-6 lg:px-10 font-sans selection:bg-[#1D4ED8] selection:text-white relative">
       
       {/* =========================================================================
-          REPLICA CONTAINER: Floating Dark Rounded Card (Exact Match to Image)
+          REPLICA CONTAINER: Floating Deep Navy Rounded Card
           ========================================================================= */}
-      <div className="max-w-[1440px] mx-auto bg-[#08090B] border border-white/[0.08] rounded-3xl sm:rounded-[2.5rem] lg:rounded-[3rem] p-6 sm:p-10 lg:p-14 relative overflow-hidden shadow-[0_25px_60px_-15px_rgba(0,0,0,0.85)]">
+      <div className="max-w-[1440px] mx-auto bg-[#0B192C] border border-blue-400/15 rounded-3xl sm:rounded-[2.5rem] lg:rounded-[3rem] p-6 sm:p-10 lg:p-14 relative overflow-hidden shadow-[0_25px_60px_-15px_rgba(6,16,30,0.9)]">
 
         {/* -------------------------------------------------------------
             TOP SECTION: Brand Column (Left) + 4 Link Columns (Right)
@@ -43,22 +43,22 @@ export default function Footer() {
               </h4>
               <ul className="space-y-2 text-xs sm:text-sm text-gray-400">
                 <li>
-                  <Link to="/" className="hover:text-[#F5B800] transition-colors duration-200">
+                  <Link to="/" className="hover:text-[#60A5FA] transition-colors duration-200">
                     Home
                   </Link>
                 </li>
                 <li>
-                  <Link to="/about" className="hover:text-[#F5B800] transition-colors duration-200">
+                  <Link to="/about" className="hover:text-[#60A5FA] transition-colors duration-200">
                     About us
                   </Link>
                 </li>
                 <li>
-                  <a href="/#contact" className="hover:text-[#F5B800] transition-colors duration-200">
+                  <a href="/#contact" className="hover:text-[#60A5FA] transition-colors duration-200">
                     Contact us
                   </a>
                 </li>
                 <li>
-                  <Link to="/products" className="hover:text-[#F5B800] transition-colors duration-200">
+                  <Link to="/products" className="hover:text-[#60A5FA] transition-colors duration-200">
                     License
                   </Link>
                 </li>
@@ -72,22 +72,22 @@ export default function Footer() {
               </h4>
               <ul className="space-y-2 text-xs sm:text-sm text-gray-400">
                 <li>
-                  <Link to="/services" className="hover:text-[#F5B800] transition-colors duration-200">
+                  <Link to="/services" className="hover:text-[#60A5FA] transition-colors duration-200">
                     Service
                   </Link>
                 </li>
                 <li>
-                  <Link to="/services" className="hover:text-[#F5B800] transition-colors duration-200">
+                  <Link to="/services" className="hover:text-[#60A5FA] transition-colors duration-200">
                     Service details
                   </Link>
                 </li>
                 <li>
-                  <a href="/#facility" className="hover:text-[#F5B800] transition-colors duration-200">
+                  <a href="/#facility" className="hover:text-[#60A5FA] transition-colors duration-200">
                     Project
                   </a>
                 </li>
                 <li>
-                  <a href="/#facility" className="hover:text-[#F5B800] transition-colors duration-200">
+                  <a href="/#facility" className="hover:text-[#60A5FA] transition-colors duration-200">
                     Project details
                   </a>
                 </li>
@@ -101,12 +101,12 @@ export default function Footer() {
               </h4>
               <ul className="space-y-2 text-xs sm:text-sm text-gray-400">
                 <li>
-                  <a href="/#clients" className="hover:text-[#F5B800] transition-colors duration-200">
+                  <a href="/#clients" className="hover:text-[#60A5FA] transition-colors duration-200">
                     Blog
                   </a>
                 </li>
                 <li>
-                  <a href="/#clients" className="hover:text-[#F5B800] transition-colors duration-200">
+                  <a href="/#clients" className="hover:text-[#60A5FA] transition-colors duration-200">
                     Blog details
                   </a>
                 </li>
@@ -124,7 +124,7 @@ export default function Footer() {
                     href="https://facebook.com" 
                     target="_blank" 
                     rel="noreferrer" 
-                    className="hover:text-[#F5B800] transition-colors duration-200"
+                    className="hover:text-[#60A5FA] transition-colors duration-200"
                   >
                     Facebook
                   </a>
@@ -134,7 +134,7 @@ export default function Footer() {
                     href="https://linkedin.com" 
                     target="_blank" 
                     rel="noreferrer" 
-                    className="hover:text-[#F5B800] transition-colors duration-200"
+                    className="hover:text-[#60A5FA] transition-colors duration-200"
                   >
                     LinkedIn
                   </a>
@@ -144,7 +144,7 @@ export default function Footer() {
                     href="https://instagram.com" 
                     target="_blank" 
                     rel="noreferrer" 
-                    className="hover:text-[#F5B800] transition-colors duration-200"
+                    className="hover:text-[#60A5FA] transition-colors duration-200"
                   >
                     Instagram
                   </a>
@@ -154,7 +154,7 @@ export default function Footer() {
                     href="https://twitter.com" 
                     target="_blank" 
                     rel="noreferrer" 
-                    className="hover:text-[#F5B800] transition-colors duration-200"
+                    className="hover:text-[#60A5FA] transition-colors duration-200"
                   >
                     Twitter
                   </a>
@@ -180,10 +180,10 @@ export default function Footer() {
 
       </div>
 
-      {/* Floating Yellow Scroll-To-Top Button */}
+      {/* Floating Red Scroll-To-Top Button */}
       <button
         onClick={scrollToTop}
-        className="fixed bottom-6 right-6 z-40 w-11 h-11 rounded-full bg-[#F5B800] hover:bg-[#E0A800] text-[#1E2227] shadow-xl flex items-center justify-center transition-all hover:scale-105 active:scale-95 border-2 border-white cursor-pointer"
+        className="fixed bottom-6 right-6 z-40 w-11 h-11 rounded-full bg-[#DC2626] hover:bg-[#B91C1C] text-white shadow-xl flex items-center justify-center transition-all hover:scale-105 active:scale-95 border-2 border-white cursor-pointer"
         aria-label="Back to Top"
       >
         <ArrowUp className="w-5 h-5 stroke-[2.5]" />

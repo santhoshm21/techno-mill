@@ -164,7 +164,7 @@ export default function HomeAccordionGallery() {
                     </p>
                     <Link
                       to={panel.link}
-                      className="inline-flex items-center gap-1.5 border border-white text-white hover:border-[#F5B800] hover:text-[#F5B800] font-semibold text-xs px-3 py-1.5 rounded transition-all duration-300 backdrop-blur-xs"
+                      className="inline-flex items-center gap-1.5 border border-white text-white hover:border-[#DC2626] hover:bg-[#DC2626] font-semibold text-xs px-3 py-1.5 rounded transition-all duration-300 backdrop-blur-xs"
                     >
                       <span>Discover More</span>
                       <ArrowRight className="w-3 h-3" />

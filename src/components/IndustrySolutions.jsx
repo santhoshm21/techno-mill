@@ -71,8 +71,8 @@ export default function IndustrySolutions() {
         {/* Header */}
         <div className="mb-10 pb-6 border-b border-gray-200 flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div>
-            <div className="inline-flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-[#D97706] mb-2">
-              <Target className="w-4 h-4 text-[#F5B800]" />
+            <div className="inline-flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-[#1D4ED8] mb-2">
+              <Target className="w-4 h-4 text-[#DC2626]" />
               <span>APPLICATION-SPECIFIC ENGINEERING</span>
             </div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-gray-900 tracking-tight">
@@ -92,12 +92,12 @@ export default function IndustrySolutions() {
               onClick={() => setActiveSectorId(sec.id)}
               className={`p-4 rounded-xl border text-left transition-all ${
                 activeSectorId === sec.id
-                  ? 'bg-[#1E2227] text-white border-[#F5B800] shadow-md ring-2 ring-[#F5B800]/20'
-                  : 'bg-[#F8FAFC] hover:bg-gray-100 text-gray-800 border-gray-200'
+                  ? 'bg-[#0B192C] text-white border-[#1D4ED8] shadow-md ring-2 ring-[#1D4ED8]/20'
+                  : 'bg-[#F8FAFC] hover:bg-blue-50/60 text-gray-800 border-gray-200'
               }`}
             >
               <span className={`text-[10px] font-mono uppercase font-bold px-2 py-0.5 rounded ${
-                activeSectorId === sec.id ? 'bg-[#F5B800] text-[#1E2227]' : 'bg-gray-200 text-gray-700'
+                activeSectorId === sec.id ? 'bg-[#DC2626] text-white' : 'bg-gray-200 text-gray-700'
               }`}>
                 {sec.badge}
               </span>
@@ -146,13 +146,13 @@ export default function IndustrySolutions() {
 
               {/* 2 Key Metric Badges */}
               <div className="grid grid-cols-2 gap-3">
-                <div className="bg-amber-50/70 border border-amber-200 p-3 rounded-lg text-center">
-                  <span className="text-[10px] text-[#D97706] uppercase font-mono block">Surface Finish</span>
-                  <span className="text-base font-black text-gray-900 font-mono mt-0.5 block">{currentSector.targetRa}</span>
+                <div className="bg-blue-50/70 border border-blue-200 p-3 rounded-lg text-center">
+                  <span className="text-[10px] text-[#1D4ED8] uppercase font-mono block">Surface Finish</span>
+                  <span className="text-base font-black text-[#0B192C] font-mono mt-0.5 block">{currentSector.targetRa}</span>
                 </div>
-                <div className="bg-emerald-50/70 border border-emerald-200 p-3 rounded-lg text-center">
-                  <span className="text-[10px] text-emerald-700 uppercase font-mono block">Productivity Gain</span>
-                  <span className="text-base font-black text-emerald-900 font-mono mt-0.5 block">{currentSector.cycleTimeGain}</span>
+                <div className="bg-red-50/70 border border-red-200 p-3 rounded-lg text-center">
+                  <span className="text-[10px] text-[#DC2626] uppercase font-mono block">Productivity Gain</span>
+                  <span className="text-base font-black text-[#0B192C] font-mono mt-0.5 block">{currentSector.cycleTimeGain}</span>
                 </div>
               </div>
 
@@ -162,7 +162,7 @@ export default function IndustrySolutions() {
                 <ul className="space-y-1.5 text-xs text-gray-700">
                   {currentSector.recommendedTools.map((tool, idx) => (
                     <li key={idx} className="flex items-center gap-2">
-                      <CheckCircle2 className="w-3.5 h-3.5 text-[#F5B800] shrink-0" />
+                      <CheckCircle2 className="w-3.5 h-3.5 text-[#1D4ED8] shrink-0" />
                       <span>{tool}</span>
                     </li>
                   ))}
@@ -172,10 +172,10 @@ export default function IndustrySolutions() {
               <div className="pt-2">
                 <button
                   onClick={() => openQuoteModal({ productName: `Industry Solution Inquiry: ${currentSector.title}` })}
-                  className="w-full bg-[#1E2227] hover:bg-black text-white text-xs font-bold py-2.5 rounded-md transition-all flex items-center justify-center gap-2"
+                  className="w-full bg-[#DC2626] hover:bg-[#B91C1C] text-white text-xs font-bold py-2.5 rounded-md transition-all flex items-center justify-center gap-2 cursor-pointer"
                 >
                   <span>Request Engineering Consultation</span>
-                  <ArrowRight className="w-3.5 h-3.5 text-[#F5B800]" />
+                  <ArrowRight className="w-3.5 h-3.5 text-white" />
                 </button>
               </div>
 

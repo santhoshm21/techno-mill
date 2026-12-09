@@ -80,12 +80,12 @@ export default function Careers({ embedded = false }) {
     <div className="space-y-12 pb-16">
       
       {/* Page Header */}
-      <div className="bg-[#1E2227] text-white py-12 px-4 sm:px-6 lg:px-8 border-b border-[#2D333B]">
+      <div className="bg-[#0B192C] text-white py-12 px-4 sm:px-6 lg:px-8 border-b-4 border-[#DC2626]">
         <div className="max-w-7xl mx-auto">
           {!embedded && (
-            <div className="flex items-center gap-2 text-xs font-mono uppercase text-[#F5B800] mb-2 font-semibold">
-              <Link to="/" className="hover:underline text-gray-400">Home</Link>
-              <span className="text-gray-600">/</span>
+            <div className="flex items-center gap-2 text-xs font-mono uppercase text-[#60A5FA] mb-2 font-semibold">
+              <Link to="/" className="hover:underline text-blue-200">Home</Link>
+              <span className="text-blue-400">/</span>
               <span>Careers</span>
             </div>
           )}
@@ -102,10 +102,10 @@ export default function Careers({ embedded = false }) {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mb-6 flex items-center justify-between">
           <div>
-            <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#F5B800]">
+            <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#1D4ED8]">
               Current Openings ({careersData.length})
             </span>
-            <h2 className="text-2xl font-extrabold text-[#1F2937] tracking-tight mt-1">
+            <h2 className="text-2xl font-extrabold text-[#0B192C] tracking-tight mt-1">
               Join Our Engineering & Manufacturing Team
             </h2>
           </div>
@@ -115,7 +115,7 @@ export default function Careers({ embedded = false }) {
           {careersData.map((job) => (
             <div 
               key={job.id}
-              className="bg-white border border-[#E5E7EB] rounded-lg p-6 sm:p-8 shadow-sm hover:border-[#F5B800] transition-all"
+              className="bg-white border border-[#E5E7EB] rounded-lg p-6 sm:p-8 shadow-sm hover:border-[#2563EB] transition-all"
             >
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-4 pb-4 border-b border-[#E5E7EB]">
                 <div>
@@ -137,7 +137,7 @@ export default function Careers({ embedded = false }) {
 
                 <button
                   onClick={() => handleOpenApplyModal(job)}
-                  className="bg-[#F5B800] hover:bg-[#E0A800] text-[#1E2227] font-bold text-xs px-5 py-2.5 rounded shadow-sm self-start sm:self-auto transition-colors"
+                  className="bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold text-xs px-5 py-2.5 rounded shadow-sm self-start sm:self-auto transition-colors cursor-pointer"
                 >
                   Apply Now
                 </button>
@@ -153,7 +153,7 @@ export default function Careers({ embedded = false }) {
                   <ul className="space-y-1.5 text-xs text-gray-600">
                     {job.responsibilities.map((r, i) => (
                       <li key={i} className="flex items-start gap-1.5">
-                        <span className="w-1 h-1 rounded-full bg-[#1E2227] shrink-0 mt-1.5"></span>
+                        <span className="w-1 h-1 rounded-full bg-[#1D4ED8] shrink-0 mt-1.5"></span>
                         <span>{r}</span>
                       </li>
                     ))}
@@ -165,7 +165,7 @@ export default function Careers({ embedded = false }) {
                   <ul className="space-y-1.5 text-xs text-gray-600">
                     {job.requirements.map((req, i) => (
                       <li key={i} className="flex items-start gap-1.5">
-                        <span className="w-1 h-1 rounded-full bg-[#F5B800] shrink-0 mt-1.5"></span>
+                        <span className="w-1 h-1 rounded-full bg-[#DC2626] shrink-0 mt-1.5"></span>
                         <span>{req}</span>
                       </li>
                     ))}
@@ -184,7 +184,7 @@ export default function Careers({ embedded = false }) {
             className="relative bg-white w-full max-w-xl rounded-lg shadow-2xl border border-gray-300 overflow-hidden"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="bg-[#1E2227] px-6 py-4 flex items-center justify-between border-b border-[#2D333B]">
+            <div className="bg-[#0B192C] px-6 py-4 flex items-center justify-between border-b border-[#1E3A8A]">
               <div>
                 <h3 className="text-base font-bold text-white">
                   Apply: {selectedJob?.title}
@@ -211,7 +211,7 @@ export default function Careers({ embedded = false }) {
                   <p className="text-xs text-gray-600 max-w-sm mx-auto">
                     Thank you, <span className="font-semibold text-gray-800">{formData.fullName}</span>. Your application for <span className="font-semibold text-gray-800">{selectedJob?.title}</span> has been logged under ID:
                   </p>
-                  <div className="inline-block bg-[#F7F8FA] border border-gray-300 px-4 py-1.5 rounded font-mono font-bold text-sm text-[#1E2227]">
+                  <div className="inline-block bg-[#EFF6FF] border border-blue-200 px-4 py-1.5 rounded font-mono font-bold text-sm text-[#1E3A8A]">
                     {applicationId}
                   </div>
                   <p className="text-[11px] text-gray-500">
@@ -220,7 +220,7 @@ export default function Careers({ embedded = false }) {
                   <div className="pt-3">
                     <button
                       onClick={handleCloseModal}
-                      className="bg-[#1E2227] text-white text-xs px-5 py-2 rounded font-medium"
+                      className="bg-[#1D4ED8] hover:bg-[#1E40AF] text-white text-xs px-5 py-2 rounded font-medium cursor-pointer"
                     >
                       Close Window
                     </button>
@@ -239,7 +239,7 @@ export default function Careers({ embedded = false }) {
                         onChange={(e) => setFormData({ ...formData, fullName: e.target.value })}
                         placeholder="e.g. Anand Murthy"
                         className={`w-full border rounded px-3 py-2 text-xs focus:outline-none ${
-                          errors.fullName ? 'border-red-500' : 'border-gray-300 focus:border-[#F5B800]'
+                          errors.fullName ? 'border-red-500' : 'border-gray-300 focus:border-[#1D4ED8]'
                         }`}
                       />
                       {errors.fullName && <p className="text-[11px] text-red-600 mt-0.5">{errors.fullName}</p>}
@@ -255,7 +255,7 @@ export default function Careers({ embedded = false }) {
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                         placeholder="name@email.com"
                         className={`w-full border rounded px-3 py-2 text-xs focus:outline-none ${
-                          errors.email ? 'border-red-500' : 'border-gray-300 focus:border-[#F5B800]'
+                          errors.email ? 'border-red-500' : 'border-gray-300 focus:border-[#1D4ED8]'
                         }`}
                       />
                       {errors.email && <p className="text-[11px] text-red-600 mt-0.5">{errors.email}</p>}
@@ -273,7 +273,7 @@ export default function Careers({ embedded = false }) {
                         onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                         placeholder="+91 98765 43210"
                         className={`w-full border rounded px-3 py-2 text-xs focus:outline-none ${
-                          errors.phone ? 'border-red-500' : 'border-gray-300 focus:border-[#F5B800]'
+                          errors.phone ? 'border-red-500' : 'border-gray-300 focus:border-[#1D4ED8]'
                         }`}
                       />
                       {errors.phone && <p className="text-[11px] text-red-600 mt-0.5">{errors.phone}</p>}
@@ -289,7 +289,7 @@ export default function Careers({ embedded = false }) {
                         onChange={(e) => setFormData({ ...formData, experienceYears: e.target.value })}
                         placeholder="e.g. 4 Years"
                         className={`w-full border rounded px-3 py-2 text-xs focus:outline-none ${
-                          errors.experienceYears ? 'border-red-500' : 'border-gray-300 focus:border-[#F5B800]'
+                          errors.experienceYears ? 'border-red-500' : 'border-gray-300 focus:border-[#1D4ED8]'
                         }`}
                       />
                       {errors.experienceYears && <p className="text-[11px] text-red-600 mt-0.5">{errors.experienceYears}</p>}
@@ -305,7 +305,7 @@ export default function Careers({ embedded = false }) {
                       value={formData.currentCompany}
                       onChange={(e) => setFormData({ ...formData, currentCompany: e.target.value })}
                       placeholder="e.g. Precision CNC Works"
-                      className="w-full border border-gray-300 rounded px-3 py-2 text-xs focus:outline-none focus:border-[#F5B800]"
+                      className="w-full border border-gray-300 rounded px-3 py-2 text-xs focus:outline-none focus:border-[#1D4ED8]"
                     />
                   </div>
 
@@ -318,7 +318,7 @@ export default function Careers({ embedded = false }) {
                       value={formData.coverNote}
                       onChange={(e) => setFormData({ ...formData, coverNote: e.target.value })}
                       placeholder="Summarize your hands-on machinery experience (e.g. Walter Helitronic, ANCA, Rollomatic, metrology presetters, SolidWorks CAD)..."
-                      className="w-full border border-gray-300 rounded px-3 py-2 text-xs focus:outline-none focus:border-[#F5B800]"
+                      className="w-full border border-gray-300 rounded px-3 py-2 text-xs focus:outline-none focus:border-[#1D4ED8]"
                     ></textarea>
                   </div>
 
@@ -336,7 +336,7 @@ export default function Careers({ embedded = false }) {
                       </button>
                       <button
                         type="submit"
-                        className="bg-[#F5B800] hover:bg-[#E0A800] text-[#1E2227] font-bold text-xs px-5 py-2 rounded flex items-center gap-1.5"
+                        className="bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold text-xs px-5 py-2 rounded flex items-center gap-1.5 cursor-pointer"
                       >
                         <Send className="w-3.5 h-3.5" />
                         <span>Submit Application</span>

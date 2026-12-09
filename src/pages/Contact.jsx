@@ -62,12 +62,12 @@ export default function Contact({ embedded = false }) {
     <div className="space-y-12 pb-16">
       
       {/* Page Header */}
-      <div className="bg-[#1E2227] text-white py-12 px-4 sm:px-6 lg:px-8 border-b border-[#2D333B]">
+      <div className="bg-[#0B192C] text-white py-12 px-4 sm:px-6 lg:px-8 border-b-4 border-[#DC2626]">
         <div className="max-w-7xl mx-auto">
           {!embedded && (
-            <div className="flex items-center gap-2 text-xs font-mono uppercase text-[#F5B800] mb-2 font-semibold">
-              <Link to="/" className="hover:underline text-gray-400">Home</Link>
-              <span className="text-gray-600">/</span>
+            <div className="flex items-center gap-2 text-xs font-mono uppercase text-[#60A5FA] mb-2 font-semibold">
+              <Link to="/" className="hover:underline text-blue-200">Home</Link>
+              <span className="text-blue-400">/</span>
               <span>Contact Us</span>
             </div>
           )}
@@ -92,7 +92,7 @@ export default function Contact({ embedded = false }) {
               </h2>
 
               <div className="flex items-start gap-3 text-xs text-gray-700">
-                <MapPin className="w-5 h-5 text-[#F5B800] shrink-0 mt-0.5" />
+                <MapPin className="w-5 h-5 text-[#1D4ED8] shrink-0 mt-0.5" />
                 <div>
                   <strong className="block text-gray-900 font-semibold mb-0.5">Manufacturing Plant & Metrology Center:</strong>
                   <p className="text-gray-600 leading-relaxed font-mono">
@@ -104,7 +104,7 @@ export default function Contact({ embedded = false }) {
               </div>
 
               <div className="flex items-start gap-3 text-xs text-gray-700">
-                <Building2 className="w-5 h-5 text-[#F5B800] shrink-0 mt-0.5" />
+                <Building2 className="w-5 h-5 text-[#1D4ED8] shrink-0 mt-0.5" />
                 <div>
                   <strong className="block text-gray-900 font-semibold mb-0.5">Registered Corporate Office:</strong>
                   <p className="text-gray-600 leading-relaxed font-mono">
@@ -115,7 +115,7 @@ export default function Contact({ embedded = false }) {
               </div>
 
               <div className="flex items-start gap-3 text-xs text-gray-700">
-                <Phone className="w-5 h-5 text-[#F5B800] shrink-0 mt-0.5" />
+                <Phone className="w-5 h-5 text-[#1D4ED8] shrink-0 mt-0.5" />
                 <div>
                   <strong className="block text-gray-900 font-semibold mb-0.5">Direct Telephones:</strong>
                   <div className="font-mono text-gray-800">[TMT Support: +91 (0) 44 2800 XXXX]</div>
@@ -124,7 +124,7 @@ export default function Contact({ embedded = false }) {
               </div>
 
               <div className="flex items-start gap-3 text-xs text-gray-700">
-                <Mail className="w-5 h-5 text-[#F5B800] shrink-0 mt-0.5" />
+                <Mail className="w-5 h-5 text-[#1D4ED8] shrink-0 mt-0.5" />
                 <div>
                   <strong className="block text-gray-900 font-semibold mb-0.5">Email Communications:</strong>
                   <div className="text-gray-700 font-mono">Sales & RFQs: [sales@technomech.example.com]</div>
@@ -133,7 +133,7 @@ export default function Contact({ embedded = false }) {
               </div>
 
               <div className="flex items-start gap-3 text-xs text-gray-700 border-t border-[#E5E7EB] pt-4">
-                <Clock className="w-5 h-5 text-[#F5B800] shrink-0 mt-0.5" />
+                <Clock className="w-5 h-5 text-[#1D4ED8] shrink-0 mt-0.5" />
                 <div>
                   <strong className="block text-gray-900 font-semibold mb-0.5">Operating Hours (IST):</strong>
                   <div className="text-gray-600">Monday – Saturday: 08:30 AM – 06:30 PM</div>
@@ -143,14 +143,14 @@ export default function Contact({ embedded = false }) {
             </div>
 
             {/* Quick Quote Trigger Box */}
-            <div className="bg-[#1E2227] text-white p-6 rounded-lg border border-[#2D333B] flex items-center justify-between">
+            <div className="bg-[#0B192C] text-white p-6 rounded-lg border border-[#1E3A8A] flex items-center justify-between">
               <div>
                 <h4 className="font-bold text-sm text-white">Need an Instant Quotation?</h4>
-                <p className="text-xs text-gray-400 mt-0.5">Pre-fill tooling dimensions or SKUs directly.</p>
+                <p className="text-xs text-blue-200 mt-0.5">Pre-fill tooling dimensions or SKUs directly.</p>
               </div>
               <button
                 onClick={() => openQuoteModal()}
-                className="bg-[#F5B800] hover:bg-[#E0A800] text-[#1E2227] font-bold text-xs px-4 py-2 rounded shrink-0"
+                className="bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold text-xs px-4 py-2 rounded shrink-0 cursor-pointer"
               >
                 Quote Modal &rarr;
               </button>
@@ -175,7 +175,7 @@ export default function Contact({ embedded = false }) {
                 <p className="text-sm text-gray-600 max-w-md mx-auto">
                   Thank you, <span className="font-semibold text-gray-800">{formData.name}</span>. Your technical inquiry for <span className="font-semibold text-gray-800">{formData.company}</span> has been assigned reference ticket:
                 </p>
-                <div className="inline-block bg-[#F7F8FA] border border-gray-300 px-4 py-2 rounded font-mono font-bold text-base text-[#1E2227]">
+                <div className="inline-block bg-[#EFF6FF] border border-blue-200 px-4 py-2 rounded font-mono font-bold text-base text-[#1E3A8A]">
                   {ticketNumber}
                 </div>
                 <p className="text-xs text-gray-500">
@@ -194,7 +194,7 @@ export default function Contact({ embedded = false }) {
                         message: ''
                       });
                     }}
-                    className="bg-[#1E2227] text-white text-xs px-5 py-2.5 rounded font-medium"
+                    className="bg-[#1D4ED8] hover:bg-[#1E40AF] text-white text-xs px-5 py-2.5 rounded font-medium cursor-pointer"
                   >
                     Send Another Message
                   </button>
@@ -213,7 +213,7 @@ export default function Contact({ embedded = false }) {
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                       placeholder="e.g. Suresh Raman"
                       className={`w-full border rounded px-3 py-2 text-xs focus:outline-none ${
-                        errors.name ? 'border-red-500' : 'border-gray-300 focus:border-[#F5B800]'
+                        errors.name ? 'border-red-500' : 'border-gray-300 focus:border-[#1D4ED8]'
                       }`}
                     />
                     {errors.name && <p className="text-[11px] text-red-600 mt-0.5">{errors.name}</p>}
@@ -229,7 +229,7 @@ export default function Contact({ embedded = false }) {
                       onChange={(e) => setFormData({ ...formData, company: e.target.value })}
                       placeholder="e.g. Precision Gears Pvt Ltd"
                       className={`w-full border rounded px-3 py-2 text-xs focus:outline-none ${
-                        errors.company ? 'border-red-500' : 'border-gray-300 focus:border-[#F5B800]'
+                        errors.company ? 'border-red-500' : 'border-gray-300 focus:border-[#1D4ED8]'
                       }`}
                     />
                     {errors.company && <p className="text-[11px] text-red-600 mt-0.5">{errors.company}</p>}
@@ -247,7 +247,7 @@ export default function Contact({ embedded = false }) {
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                       placeholder="engineering@company.com"
                       className={`w-full border rounded px-3 py-2 text-xs focus:outline-none ${
-                        errors.email ? 'border-red-500' : 'border-gray-300 focus:border-[#F5B800]'
+                        errors.email ? 'border-red-500' : 'border-gray-300 focus:border-[#1D4ED8]'
                       }`}
                     />
                     {errors.email && <p className="text-[11px] text-red-600 mt-0.5">{errors.email}</p>}
@@ -263,7 +263,7 @@ export default function Contact({ embedded = false }) {
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                       placeholder="+91 98765 43210"
                       className={`w-full border rounded px-3 py-2 text-xs focus:outline-none ${
-                        errors.phone ? 'border-red-500' : 'border-gray-300 focus:border-[#F5B800]'
+                        errors.phone ? 'border-red-500' : 'border-gray-300 focus:border-[#1D4ED8]'
                       }`}
                     />
                     {errors.phone && <p className="text-[11px] text-red-600 mt-0.5">{errors.phone}</p>}
@@ -277,7 +277,7 @@ export default function Contact({ embedded = false }) {
                   <select
                     value={formData.subject}
                     onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
-                    className="w-full border border-gray-300 rounded px-3 py-2 text-xs focus:outline-none focus:border-[#F5B800]"
+                    className="w-full border border-gray-300 rounded px-3 py-2 text-xs focus:outline-none focus:border-[#1D4ED8]"
                   >
                     <option value="General Technical Inquiry">General Technical Inquiry</option>
                     <option value="Standard Tooling Quotation (Volume)">Standard Tooling Quotation (Volume)</option>
@@ -297,7 +297,7 @@ export default function Contact({ embedded = false }) {
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                     placeholder="Provide details of your tooling requirements, cutting parameters, quantities, or workpiece material..."
                     className={`w-full border rounded px-3 py-2 text-xs focus:outline-none ${
-                      errors.message ? 'border-red-500' : 'border-gray-300 focus:border-[#F5B800]'
+                      errors.message ? 'border-red-500' : 'border-gray-300 focus:border-[#1D4ED8]'
                     }`}
                   ></textarea>
                   {errors.message && <p className="text-[11px] text-red-600 mt-0.5">{errors.message}</p>}
@@ -309,7 +309,7 @@ export default function Contact({ embedded = false }) {
                   </div>
                   <button
                     type="submit"
-                    className="bg-[#F5B800] hover:bg-[#E0A800] text-[#1E2227] font-bold text-xs px-6 py-2.5 rounded shadow-sm inline-flex items-center gap-1.5"
+                    className="bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold text-xs px-6 py-2.5 rounded shadow-sm inline-flex items-center gap-1.5 cursor-pointer"
                   >
                     <Send className="w-3.5 h-3.5" />
                     <span>Send Message</span>
@@ -327,7 +327,7 @@ export default function Contact({ embedded = false }) {
         <div className="bg-[#F7F8FA] border border-[#E5E7EB] rounded-lg p-6">
           <div className="flex items-center justify-between mb-4">
             <div className="flex items-center gap-2">
-              <MapPin className="w-5 h-5 text-[#F5B800]" />
+              <MapPin className="w-5 h-5 text-[#DC2626]" />
               <h3 className="font-bold text-sm text-gray-900">
                 Factory Location & Logistics Access
               </h3>
@@ -336,11 +336,11 @@ export default function Contact({ embedded = false }) {
           </div>
 
           {/* Styled Map Placeholder Box */}
-          <div className="aspect-[21/9] max-h-72 bg-[#1E2227] rounded-md border border-[#374151] relative flex flex-col items-center justify-center text-center p-6 overflow-hidden">
+          <div className="aspect-[21/9] max-h-72 bg-[#0B192C] rounded-md border border-[#1E3A8A] relative flex flex-col items-center justify-center text-center p-6 overflow-hidden">
             <div className="absolute inset-0 industrial-grid-dark opacity-30"></div>
             
             <div className="relative z-10 space-y-2">
-              <div className="w-12 h-12 rounded-full bg-[#262B31] border border-[#F5B800] text-[#F5B800] flex items-center justify-center mx-auto shadow-lg animate-pulse">
+              <div className="w-12 h-12 rounded-full bg-[#132642] border border-[#DC2626] text-[#DC2626] flex items-center justify-center mx-auto shadow-lg animate-pulse">
                 <MapPin className="w-6 h-6" />
               </div>
               <h4 className="text-base font-bold text-white">TECHNO MECH TOOLINGS (TMT) Manufacturing Plant</h4>

@@ -40,7 +40,7 @@ export function StandingTwistDrill({ className = 'w-20 h-32' }) {
       <polygon points="36,24 50,6 64,24" fill="url(#drillShankGrad)" stroke="#475569" strokeWidth="1" />
       <line x1="36" y1="24" x2="50" y2="6" stroke="#FFFFFF" strokeWidth="1.5" />
       <line x1="64" y1="24" x2="50" y2="6" stroke="#334155" strokeWidth="1.5" />
-      <circle cx="50" cy="7" r="1.5" fill="#F5B800" />
+      <circle cx="50" cy="7" r="1.5" fill="#DC2626" />
     </svg>
   );
 }
@@ -85,10 +85,10 @@ export function StandingBurnishingDrill({ className = 'w-20 h-32' }) {
     <svg viewBox="0 0 100 160" fill="none" xmlns="http://www.w3.org/2000/svg" className={className}>
       <defs>
         <linearGradient id="goldBurnish" x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop offset="0%" stopColor="#FEF08A" />
-          <stop offset="40%" stopColor="#F59E0B" />
-          <stop offset="80%" stopColor="#D97706" />
-          <stop offset="100%" stopColor="#78350F" />
+          <stop offset="0%" stopColor="#93C5FD" />
+          <stop offset="40%" stopColor="#2563EB" />
+          <stop offset="80%" stopColor="#1D4ED8" />
+          <stop offset="100%" stopColor="#1E3A8A" />
         </linearGradient>
         <linearGradient id="burnishBody" x1="0%" y1="0%" x2="100%" y2="0%">
           <stop offset="0%" stopColor="#F1F5F9" />
@@ -101,17 +101,17 @@ export function StandingBurnishingDrill({ className = 'w-20 h-32' }) {
       <rect x="36" y="85" width="28" height="68" rx="2" fill="url(#burnishBody)" stroke="#475569" strokeWidth="1" />
       <line x1="43" y1="85" x2="43" y2="152" stroke="#FFFFFF" strokeWidth="1.2" opacity="0.8" />
       {/* Burnishing Mirror Pads Band */}
-      <rect x="34" y="48" width="32" height="38" rx="1" fill="url(#goldBurnish)" stroke="#92400E" strokeWidth="1" />
+      <rect x="34" y="48" width="32" height="38" rx="1" fill="url(#goldBurnish)" stroke="#1E3A8A" strokeWidth="1" />
       {/* Polished Mirror Rollers/Beads on Pad */}
-      <line x1="38" y1="52" x2="38" y2="82" stroke="#FEF9C3" strokeWidth="2.5" />
-      <line x1="46" y1="52" x2="46" y2="82" stroke="#FEF9C3" strokeWidth="2.5" />
-      <line x1="54" y1="52" x2="54" y2="82" stroke="#FEF9C3" strokeWidth="2.5" />
-      <line x1="62" y1="52" x2="62" y2="82" stroke="#78350F" strokeWidth="2.5" />
+      <line x1="38" y1="52" x2="38" y2="82" stroke="#EFF6FF" strokeWidth="2.5" />
+      <line x1="46" y1="52" x2="46" y2="82" stroke="#EFF6FF" strokeWidth="2.5" />
+      <line x1="54" y1="52" x2="54" y2="82" stroke="#EFF6FF" strokeWidth="2.5" />
+      <line x1="62" y1="52" x2="62" y2="82" stroke="#1E3A8A" strokeWidth="2.5" />
       {/* Stepped Front Pilot Drill */}
       <rect x="40" y="16" width="20" height="34" fill="url(#burnishBody)" stroke="#475569" strokeWidth="1" />
       <polygon points="40,16 50,4 60,16" fill="url(#burnishBody)" stroke="#475569" strokeWidth="1" />
       <line x1="40" y1="16" x2="50" y2="4" stroke="#FFFFFF" strokeWidth="1.5" />
-      <circle cx="50" cy="5" r="1.5" fill="#F5B800" />
+      <circle cx="50" cy="5" r="1.5" fill="#DC2626" />
     </svg>
   );
 }
@@ -172,7 +172,7 @@ export function StandingTwoStepDrill({ className = 'w-20 h-32' }) {
       <rect x="42" y="16" width="16" height="24" fill="url(#stepMetal)" stroke="#475569" strokeWidth="1" />
       <polygon points="42,16 50,6 58,16" fill="url(#stepMetal)" stroke="#475569" strokeWidth="1" />
       <line x1="42" y1="16" x2="50" y2="6" stroke="#FFFFFF" strokeWidth="1.5" />
-      <circle cx="50" cy="7" r="1.2" fill="#F5B800" />
+      <circle cx="50" cy="7" r="1.2" fill="#DC2626" />
     </svg>
   );
 }
@@ -213,10 +213,10 @@ export function StandingPVDCoatedMill({ className = 'w-20 h-32' }) {
     <svg viewBox="0 0 100 160" fill="none" xmlns="http://www.w3.org/2000/svg" className={className}>
       <defs>
         <linearGradient id="pvdGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop offset="0%" stopColor="#7E22CE" />
-          <stop offset="35%" stopColor="#C084FC" />
-          <stop offset="70%" stopColor="#F59E0B" />
-          <stop offset="100%" stopColor="#92400E" />
+          <stop offset="0%" stopColor="#1E3A8A" />
+          <stop offset="35%" stopColor="#3B82F6" />
+          <stop offset="70%" stopColor="#DC2626" />
+          <stop offset="100%" stopColor="#991B1B" />
         </linearGradient>
         <linearGradient id="silverShank" x1="0%" y1="0%" x2="100%" y2="0%">
           <stop offset="0%" stopColor="#E2E8F0" />
@@ -228,14 +228,14 @@ export function StandingPVDCoatedMill({ className = 'w-20 h-32' }) {
       {/* Silver Shank */}
       <rect x="36" y="80" width="28" height="72" rx="2" fill="url(#silverShank)" stroke="#475569" strokeWidth="1" />
       <line x1="43" y1="80" x2="43" y2="152" stroke="#FFFFFF" strokeWidth="1.2" opacity="0.8" />
-      {/* PVD Coated Cutting Flutes (Iridescent AlTiN Violet/Gold) */}
-      <rect x="36" y="16" width="28" height="66" fill="url(#pvdGrad)" stroke="#581C87" strokeWidth="1" />
-      <path d="M 36 20 Q 50 36 64 52" stroke="#3B0764" strokeWidth="6" strokeLinecap="round" />
-      <path d="M 36 20 Q 50 36 64 52" stroke="#FDE68A" strokeWidth="1.2" strokeLinecap="round" />
-      <path d="M 36 44 Q 50 60 64 76" stroke="#3B0764" strokeWidth="6" strokeLinecap="round" />
-      <path d="M 36 44 Q 50 60 64 76" stroke="#FDE68A" strokeWidth="1.2" strokeLinecap="round" />
+      {/* PVD Coated Cutting Flutes */}
+      <rect x="36" y="16" width="28" height="66" fill="url(#pvdGrad)" stroke="#1E3A8A" strokeWidth="1" />
+      <path d="M 36 20 Q 50 36 64 52" stroke="#0F172A" strokeWidth="6" strokeLinecap="round" />
+      <path d="M 36 20 Q 50 36 64 52" stroke="#DBEAFE" strokeWidth="1.2" strokeLinecap="round" />
+      <path d="M 36 44 Q 50 60 64 76" stroke="#0F172A" strokeWidth="6" strokeLinecap="round" />
+      <path d="M 36 44 Q 50 60 64 76" stroke="#DBEAFE" strokeWidth="1.2" strokeLinecap="round" />
       {/* Square End Teeth */}
-      <rect x="36" y="14" width="28" height="4" fill="#FDE68A" stroke="#B45309" strokeWidth="1" />
+      <rect x="36" y="14" width="28" height="4" fill="#DBEAFE" stroke="#1E40AF" strokeWidth="1" />
       <line x1="36" y1="14" x2="64" y2="14" stroke="#FFFFFF" strokeWidth="1.5" />
     </svg>
   );
@@ -261,7 +261,7 @@ export function StandingFormTool({ className = 'w-20 h-32' }) {
       <polygon points="30,42 36,78 64,78 70,42" fill="url(#formSteel)" stroke="#334155" strokeWidth="1" />
       {/* Multi-angle Profiling Teeth */}
       <polygon points="26,20 30,42 70,42 74,20" fill="#CBD5E1" stroke="#334155" strokeWidth="1" />
-      <line x1="26" y1="20" x2="74" y2="20" stroke="#F5B800" strokeWidth="2" />
+      <line x1="26" y1="20" x2="74" y2="20" stroke="#DC2626" strokeWidth="2" />
       <line x1="30" y1="42" x2="70" y2="42" stroke="#334155" strokeWidth="1.2" />
       <circle cx="50" cy="30" r="3" fill="#0F172A" />
     </svg>
@@ -327,9 +327,9 @@ export default function HomePlatformRow() {
       id: 'burnishing',
       badgeBrand: 'MIRROR-BORE',
       badgeCategory: 'BURNISHING TOOLS',
-      badgeColor: 'text-amber-600',
-      dotColor: 'bg-amber-600',
-      pillStyle: 'text-amber-600 bg-amber-50 border border-amber-200/60',
+      badgeColor: 'text-red-600',
+      dotColor: 'bg-red-600',
+      pillStyle: 'text-red-600 bg-red-50 border border-red-200/60',
       title: 'Burnishing Drills',
       spec: 'RA < 0.2µm FINISH',
       link: '/products',
@@ -387,9 +387,9 @@ export default function HomePlatformRow() {
       id: 'formtools',
       badgeBrand: 'CUSTOM CAD',
       badgeCategory: 'SPECIAL FORM TOOLS',
-      badgeColor: 'text-amber-700',
-      dotColor: 'bg-amber-700',
-      pillStyle: 'text-amber-700 bg-amber-50 border border-amber-200/60',
+      badgeColor: 'text-blue-700',
+      dotColor: 'bg-blue-700',
+      pillStyle: 'text-blue-700 bg-blue-50 border border-blue-200/60',
       title: 'Custom Form Tools',
       spec: 'DIRECT FROM CAD',
       link: '/contact',
@@ -470,7 +470,7 @@ export default function HomePlatformRow() {
 
                 {/* 4. Bottom Main Category Title */}
                 <div className="text-center mt-0.5 w-full">
-                  <h4 className="font-serif font-bold text-xs sm:text-[13px] md:text-[14px] text-[#1E3A8A] group-hover:text-[#F5B800] transition-colors leading-tight text-center">
+                  <h4 className="font-serif font-bold text-xs sm:text-[13px] md:text-[14px] text-[#1E3A8A] group-hover:text-[#DC2626] transition-colors leading-tight text-center">
                     {platform.title}
                   </h4>
                 </div>

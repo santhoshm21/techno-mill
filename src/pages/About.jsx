@@ -46,7 +46,7 @@ export default function About({ embedded = false }) {
       {/* =========================================================================
           1. HERO BANNER: Clean Photographic Header matching Template UI
           ========================================================================= */}
-      <section className="relative w-full h-56 sm:h-64 lg:h-72 bg-[#141518] flex items-center justify-center overflow-hidden select-none">
+      <section className="relative w-full h-56 sm:h-64 lg:h-72 bg-[#0B192C] flex items-center justify-center overflow-hidden select-none">
         {/* Background Image with Dark Tint Overlay */}
         <img
           src="/images/about/tmt-tooling-banner.png"
@@ -72,8 +72,8 @@ export default function About({ embedded = false }) {
 
           {/* Left Column: Bold Two-Tone Heading */}
           <div className="lg:col-span-6">
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#111827] tracking-tight leading-tight">
-              <span className="text-[#F5B800]">Pioneering</span> Precision Solid Carbide Tooling &amp; Re-Sharpening!
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#0B192C] tracking-tight leading-tight">
+              <span className="text-[#1D4ED8]">Pioneering</span> Precision Solid Carbide Tooling &amp; Re-Sharpening!
             </h2>
           </div>
 
@@ -94,13 +94,13 @@ export default function About({ embedded = false }) {
             ========================================================================= */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16 sm:mb-20">
 
-          {/* Card 1: Yellow Circular Icon */}
+          {/* Card 1: Royal Blue Circular Icon */}
           <div className="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100 flex items-center gap-4 group">
-            <div className="w-13 h-13 rounded-full bg-[#F5B800] text-[#111827] flex items-center justify-center shrink-0 shadow-md group-hover:scale-105 transition-transform">
+            <div className="w-13 h-13 rounded-full bg-[#1D4ED8] text-white flex items-center justify-center shrink-0 shadow-md group-hover:scale-105 transition-transform">
               <Award className="w-6 h-6" />
             </div>
             <div>
-              <h3 className="font-bold text-sm sm:text-base text-[#111827] leading-snug">
+              <h3 className="font-bold text-sm sm:text-base text-[#0B192C] leading-snug">
                 19+ Years Experience
               </h3>
               <p className="text-xs text-gray-500 mt-1 leading-relaxed">
@@ -109,13 +109,13 @@ export default function About({ embedded = false }) {
             </div>
           </div>
 
-          {/* Card 2: Dark Circular Icon */}
+          {/* Card 2: Deep Navy Circular Icon */}
           <div className="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100 flex items-center gap-4 group">
-            <div className="w-13 h-13 rounded-full bg-[#111827] text-white flex items-center justify-center shrink-0 shadow-md group-hover:scale-105 transition-transform">
+            <div className="w-13 h-13 rounded-full bg-[#0B192C] text-white flex items-center justify-center shrink-0 shadow-md group-hover:scale-105 transition-transform">
               <Cpu className="w-6 h-6" />
             </div>
             <div>
-              <h3 className="font-bold text-sm sm:text-base text-[#111827] leading-snug">
+              <h3 className="font-bold text-sm sm:text-base text-[#0B192C] leading-snug">
                 5-Axis CNC Precision
               </h3>
               <p className="text-xs text-gray-500 mt-1 leading-relaxed">
@@ -124,13 +124,13 @@ export default function About({ embedded = false }) {
             </div>
           </div>
 
-          {/* Card 3: Yellow Circular Icon */}
+          {/* Card 3: Crimson Red Circular Icon */}
           <div className="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100 flex items-center gap-4 group">
-            <div className="w-13 h-13 rounded-full bg-[#F5B800] text-[#111827] flex items-center justify-center shrink-0 shadow-md group-hover:scale-105 transition-transform">
+            <div className="w-13 h-13 rounded-full bg-[#DC2626] text-white flex items-center justify-center shrink-0 shadow-md group-hover:scale-105 transition-transform">
               <RefreshCw className="w-6 h-6" />
             </div>
             <div>
-              <h3 className="font-bold text-sm sm:text-base text-[#111827] leading-snug">
+              <h3 className="font-bold text-sm sm:text-base text-[#0B192C] leading-snug">
                 Tool Re-Cycling Savings
               </h3>
               <p className="text-xs text-gray-500 mt-1 leading-relaxed">
@@ -156,7 +156,7 @@ export default function About({ embedded = false }) {
           </div>
 
           {/* Overlapping Video / Action Card matching Template */}
-          <div className="relative lg:absolute lg:right-0 lg:bottom-0 w-full sm:w-[82%] lg:w-[46%] mt-6 lg:mt-0 rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border-2 sm:border-4 border-white bg-[#111827] aspect-[16/10] group">
+          <div className="relative lg:absolute lg:right-0 lg:bottom-0 w-full sm:w-[82%] lg:w-[46%] mt-6 lg:mt-0 rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border-2 sm:border-4 border-white bg-[#0B192C] aspect-[16/10] group">
             <img
               src="/images/gallery/hero-cnc-machining.png"
               alt="Precision CNC Grinding Video Preview"
@@ -167,7 +167,7 @@ export default function About({ embedded = false }) {
             <div className="absolute inset-0 bg-black/35 group-hover:bg-black/25 transition-colors flex items-center justify-center">
               <button
                 onClick={() => setVideoModalOpen(true)}
-                className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-[#F5B800] hover:bg-[#E0A800] text-[#111827] flex items-center justify-center shadow-2xl transition-all duration-300 transform group-hover:scale-110 cursor-pointer"
+                className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-[#DC2626] hover:bg-[#B91C1C] text-white flex items-center justify-center shadow-2xl transition-all duration-300 transform group-hover:scale-110 cursor-pointer"
                 aria-label="Play 5-Axis Facility Video"
               >
                 <Play className="w-7 h-7 sm:w-9 sm:h-9 fill-current ml-1" />
@@ -211,41 +211,41 @@ export default function About({ embedded = false }) {
           </div>
 
           {/* Facility Infrastructure & Manufacturing Plant Section */}
-          <div className="bg-[#F5B800] rounded-2xl sm:rounded-3xl p-5 sm:p-10 shadow-xl border border-[#E0A800]">
+          <div className="bg-[#1E3A8A] rounded-2xl sm:rounded-3xl p-5 sm:p-10 shadow-xl border border-[#1D4ED8]">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
 
               <div className="lg:col-span-7 space-y-4">
-                <h3 className="text-2xl sm:text-3xl font-black tracking-tight leading-tight text-[#111827]">
+                <h3 className="text-2xl sm:text-3xl font-black tracking-tight leading-tight text-white">
                   Modern Manufacturing Facility &amp; Advanced Infrastructure
                 </h3>
 
-                <div className="space-y-3.5 text-xs sm:text-sm text-[#111827]/90 leading-relaxed font-normal">
+                <div className="space-y-3.5 text-xs sm:text-sm text-blue-100 leading-relaxed font-normal">
                   <p>
-                    Techno Mech Toolings operates from its dedicated <strong className="font-bold text-[#111827]">2,000+ sq.ft modern manufacturing facility</strong> situated in Chennai, India. Purpose-built for high-precision solid carbide cutting tool manufacturing and advanced tool re-conditioning, our plant integrates multi-axis CNC technology with rigorous quality assurance.
+                    Techno Mech Toolings operates from its dedicated <strong className="font-bold text-white">2,000+ sq.ft modern manufacturing facility</strong> situated in Chennai, India. Purpose-built for high-precision solid carbide cutting tool manufacturing and advanced tool re-conditioning, our plant integrates multi-axis CNC technology with rigorous quality assurance.
                   </p>
                   <p>
-                    Our engineering infrastructure features <strong className="font-bold text-[#111827]">climate-controlled grinding bays, automated diamond wheel dressing, micro-honing finishing zones</strong>, and specialized thin-film PVD coating partnerships (AlTiN, TiAlN, DLC). Every square foot is engineered for micron-level geometric accuracy and clean handling.
+                    Our engineering infrastructure features <strong className="font-bold text-white">climate-controlled grinding bays, automated diamond wheel dressing, micro-honing finishing zones</strong>, and specialized thin-film PVD coating partnerships (AlTiN, TiAlN, DLC). Every square foot is engineered for micron-level geometric accuracy and clean handling.
                   </p>
                   <p>
-                    Today we cater to precision tooling and re-sharpening demands from <strong className="font-bold text-[#111827]">small-scale workshops to large-scale Tier-1 manufacturing plants</strong>, maintaining unwavering standards in Quality, Quantity, and In-Time Delivery.
+                    Today we cater to precision tooling and re-sharpening demands from <strong className="font-bold text-white">small-scale workshops to large-scale Tier-1 manufacturing plants</strong>, maintaining unwavering standards in Quality, Quantity, and In-Time Delivery.
                   </p>
                 </div>
 
                 <div className="pt-2">
                   <button
                     onClick={() => openQuoteModal({ productName: 'Manufacturing Facility Tour & Capability Inquiry' })}
-                    className="bg-[#111827] hover:bg-black text-white font-bold text-xs px-6 py-3 rounded-xl shadow-xl transition-all inline-flex items-center gap-2 cursor-pointer"
+                    className="bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold text-xs px-6 py-3 rounded-xl shadow-xl transition-all inline-flex items-center gap-2 cursor-pointer"
                   >
                     <span>Inquire About Facility Capabilities</span>
-                    <ArrowRight className="w-4 h-4 text-[#F5B800]" />
+                    <ArrowRight className="w-4 h-4 text-white" />
                   </button>
                 </div>
               </div>
 
               {/* Company Building Card */}
               <div className="lg:col-span-5">
-                <div className="bg-white rounded-2xl p-5 shadow-xl text-[#111827] border border-white/80">
-                  <h4 className="text-sm font-bold text-[#111827] tracking-tight mb-3">
+                <div className="bg-white rounded-2xl p-5 shadow-xl text-[#0B192C] border border-white/80">
+                  <h4 className="text-sm font-bold text-[#0B192C] tracking-tight mb-3">
                     Techno Mech Toolings Manufacturing Plant
                   </h4>
                   <div className="rounded-xl overflow-hidden aspect-[16/10] bg-gray-100 border border-gray-200 shadow-sm">
@@ -272,8 +272,8 @@ export default function About({ embedded = false }) {
 
           {/* Header matching template */}
           <div className="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
-            <h2 className="text-3xl sm:text-4xl font-black text-[#111827] tracking-tight">
-              <span className="text-[#F5B800]">Our</span> Facility
+            <h2 className="text-3xl sm:text-4xl font-black text-[#0B192C] tracking-tight">
+              <span className="text-[#DC2626]">Our</span> Facility
             </h2>
 
             <p className="text-xs sm:text-sm text-gray-500 mt-3 leading-relaxed font-normal">
@@ -281,7 +281,7 @@ export default function About({ embedded = false }) {
             </p>
           </div>
 
-          {/* 4 Cards Grid with Solid Yellow Bottom Blocks */}
+          {/* 4 Cards Grid with Solid Royal Blue Bottom Blocks */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {facilityHighlights.map((item, idx) => (
               <div
@@ -297,12 +297,12 @@ export default function About({ embedded = false }) {
                   />
                 </div>
 
-                {/* Solid Yellow Bottom Nameplate matching Template */}
-                <div className="bg-[#F5B800] text-[#111827] p-3.5 text-center">
-                  <h3 className="font-bold text-sm sm:text-base text-[#111827] tracking-tight leading-tight">
+                {/* Solid Royal Blue Bottom Nameplate */}
+                <div className="bg-[#1E3A8A] text-white p-3.5 text-center border-t-2 border-[#DC2626]">
+                  <h3 className="font-bold text-sm sm:text-base text-white tracking-tight leading-tight">
                     {item.name}
                   </h3>
-                  <p className="text-[11px] sm:text-xs text-[#111827]/80 font-medium mt-0.5">
+                  <p className="text-[11px] sm:text-xs text-blue-100 font-medium mt-0.5">
                     {item.role}
                   </p>
                 </div>
@@ -319,13 +319,13 @@ export default function About({ embedded = false }) {
       {videoModalOpen && (
         <div className="fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-4">
           <div
-            className="bg-[#1E2227] w-full max-w-3xl rounded-xl overflow-hidden shadow-2xl border border-gray-700 relative text-white"
+            className="bg-[#0B192C] w-full max-w-3xl rounded-xl overflow-hidden shadow-2xl border border-[#1E3A8A] relative text-white"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Modal Header */}
-            <div className="flex items-center justify-between px-6 py-4 border-b border-gray-700">
+            <div className="flex items-center justify-between px-6 py-4 border-b border-[#1E3A8A]">
               <div className="flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-[#F5B800] animate-pulse"></span>
+                <span className="w-2 h-2 rounded-full bg-[#DC2626] animate-pulse"></span>
                 <h3 className="font-bold text-sm">TECHNO MECH TOOLINGS • 5-Axis Precision Manufacturing Video</h3>
               </div>
               <button
@@ -337,10 +337,10 @@ export default function About({ embedded = false }) {
             </div>
 
             {/* Video Simulation Canvas / Player */}
-            <div className="aspect-video bg-black flex flex-col items-center justify-center p-8 relative overflow-hidden">
+            <div className="aspect-video bg-[#06101E] flex flex-col items-center justify-center p-8 relative overflow-hidden">
               <HeroVisual className="absolute inset-0 w-full h-full opacity-60" />
               <div className="relative z-10 text-center space-y-3 max-w-md">
-                <div className="w-16 h-16 rounded-full bg-[#F5B800] text-[#111827] flex items-center justify-center mx-auto shadow-2xl animate-bounce">
+                <div className="w-16 h-16 rounded-full bg-[#DC2626] text-white flex items-center justify-center mx-auto shadow-2xl animate-bounce">
                   <Play className="w-8 h-8 fill-current ml-1" />
                 </div>
                 <h4 className="text-xl font-extrabold text-white">Advanced CNC Tool Grinding &amp; Metrology</h4>
@@ -353,7 +353,7 @@ export default function About({ embedded = false }) {
                       setVideoModalOpen(false);
                       openQuoteModal({ productName: 'Plant Visit & Video Inquiry' });
                     }}
-                    className="bg-[#F5B800] text-[#111827] font-bold text-xs px-5 py-2 rounded-full cursor-pointer hover:bg-[#E0A800] transition-colors"
+                    className="bg-[#1D4ED8] text-white font-bold text-xs px-5 py-2 rounded-full cursor-pointer hover:bg-[#1E40AF] transition-colors"
                   >
                     Schedule Plant Audit / Virtual Tour &rarr;
                   </button>

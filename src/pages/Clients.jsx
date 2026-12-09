@@ -99,7 +99,7 @@ export default function Clients({ embedded = false }) {
           <div className="bg-[#F8FAFC] border border-[#E5E7EB] rounded-lg p-4 sm:p-5 mb-6">
             <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
               <div className="shrink-0">
-                <span className="text-[11px] font-mono font-bold text-[#D97706] uppercase tracking-wider block">
+                <span className="text-[11px] font-mono font-bold text-[#1D4ED8] uppercase tracking-wider block">
                   Primary Industrial Sectors
                 </span>
                 <h3 className="text-sm font-extrabold text-gray-900 mt-0.5">
@@ -121,19 +121,19 @@ export default function Clients({ embedded = false }) {
           </div>
 
           {/* OEM Vendor Supply Audit Strip */}
-          <div className="bg-[#1E2227] text-white rounded-lg p-5 sm:p-6 border border-gray-800 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div className="bg-[#0B192C] text-white rounded-lg p-5 sm:p-6 border border-[#1E3A8A] flex flex-col sm:flex-row items-center justify-between gap-4">
             <div className="space-y-1 text-center sm:text-left">
               <h4 className="text-base font-bold text-white">
                 Planning a Tooling Audit or Batch Trial for Your Production Line?
               </h4>
-              <div className="flex flex-wrap items-center justify-center sm:justify-start gap-4 text-xs text-gray-300">
-                <a href="tel:+914424760000" className="flex items-center gap-1.5 hover:text-[#F5B800] transition-colors">
-                  <Phone className="w-3.5 h-3.5 text-[#F5B800]" />
+              <div className="flex flex-wrap items-center justify-center sm:justify-start gap-4 text-xs text-blue-100">
+                <a href="tel:+914424760000" className="flex items-center gap-1.5 hover:text-[#60A5FA] transition-colors">
+                  <Phone className="w-3.5 h-3.5 text-[#60A5FA]" />
                   <span>+91 44 2476 0000</span>
                 </a>
-                <span className="text-gray-600 hidden sm:inline">&bull;</span>
-                <a href="mailto:info@technomechtoolings.com" className="flex items-center gap-1.5 hover:text-[#F5B800] transition-colors">
-                  <Mail className="w-3.5 h-3.5 text-[#F5B800]" />
+                <span className="text-blue-400 hidden sm:inline">&bull;</span>
+                <a href="mailto:info@technomechtoolings.com" className="flex items-center gap-1.5 hover:text-[#60A5FA] transition-colors">
+                  <Mail className="w-3.5 h-3.5 text-[#60A5FA]" />
                   <span>info@technomechtoolings.com</span>
                 </a>
               </div>
@@ -141,7 +141,7 @@ export default function Clients({ embedded = false }) {
 
             <button
               onClick={() => openQuoteModal({ productName: 'Plant Tooling Audit / Batch Trial' })}
-              className="bg-[#F5B800] hover:bg-[#E0A800] text-[#1E2227] font-bold text-xs px-5 py-2.5 rounded shadow-sm transition-all flex items-center gap-1.5 shrink-0 cursor-pointer"
+              className="bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold text-xs px-5 py-2.5 rounded shadow-sm transition-all flex items-center gap-1.5 shrink-0 cursor-pointer"
             >
               <span>Request Plant Audit / Batch Trial</span>
               <ArrowRight className="w-3.5 h-3.5" />

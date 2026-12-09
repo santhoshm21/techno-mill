@@ -76,7 +76,7 @@ export default function HeroSlider() {
 
   return (
     <div 
-      className="relative bg-[#1E2227] text-white rounded-md border border-[#2D333B] overflow-hidden shadow-sm flex flex-col justify-between min-h-[440px]"
+      className="relative bg-[#0B192C] text-white rounded-md border border-[#1E3A8A] overflow-hidden shadow-sm flex flex-col justify-between min-h-[440px]"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
     >
@@ -88,10 +88,10 @@ export default function HeroSlider() {
         <div>
           {/* Top Tag & Badge */}
           <div className="flex flex-wrap items-center gap-2 mb-4">
-            <span className="text-[11px] font-mono uppercase tracking-wider px-2 py-0.5 rounded bg-[#F5B800] text-[#1E2227] font-bold">
+            <span className="text-[11px] font-mono uppercase tracking-wider px-2 py-0.5 rounded bg-[#DC2626] text-white font-bold">
               {slide.tag}
             </span>
-            <span className="text-[11px] font-mono text-gray-300 px-2 py-0.5 rounded bg-[#262B31] border border-[#374151]">
+            <span className="text-[11px] font-mono text-blue-100 px-2 py-0.5 rounded bg-[#132642] border border-[#1E3A8A]">
               {slide.accentBadge}
             </span>
           </div>
@@ -109,8 +109,8 @@ export default function HeroSlider() {
           {/* Bullet Points */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mb-8 max-w-2xl">
             {slide.features.map((item, idx) => (
-              <div key={idx} className="flex items-center gap-2 text-xs text-gray-200 bg-[#262B31]/60 px-2.5 py-1.5 rounded border border-[#374151]/50">
-                <CheckCircle2 className="w-3.5 h-3.5 text-[#F5B800] shrink-0" />
+              <div key={idx} className="flex items-center gap-2 text-xs text-gray-200 bg-[#132642]/80 px-2.5 py-1.5 rounded border border-[#1E3A8A]">
+                <CheckCircle2 className="w-3.5 h-3.5 text-[#60A5FA] shrink-0" />
                 <span className="truncate">{item}</span>
               </div>
             ))}
@@ -122,7 +122,7 @@ export default function HeroSlider() {
           <div className="flex items-center gap-3">
             <Link
               to={slide.primaryLink}
-              className="bg-[#F5B800] hover:bg-[#E0A800] text-[#1E2227] font-bold text-xs sm:text-sm px-5 py-2.5 rounded shadow-sm transition-all flex items-center gap-1.5"
+              className="bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold text-xs sm:text-sm px-5 py-2.5 rounded shadow-sm transition-all flex items-center gap-1.5"
             >
               <span>{slide.primaryCta}</span>
               <ArrowRight className="w-4 h-4" />
@@ -130,9 +130,9 @@ export default function HeroSlider() {
 
             <button
               onClick={() => openQuoteModal({ productName: slide.title })}
-              className="bg-transparent hover:bg-[#262B31] text-gray-200 hover:text-white border border-[#374151] font-semibold text-xs sm:text-sm px-4 py-2.5 rounded transition-colors flex items-center gap-1.5"
+              className="bg-transparent hover:bg-[#132642] text-blue-100 hover:text-white border border-[#1E3A8A] font-semibold text-xs sm:text-sm px-4 py-2.5 rounded transition-colors flex items-center gap-1.5"
             >
-              <FileText className="w-4 h-4 text-[#F5B800]" />
+              <FileText className="w-4 h-4 text-[#60A5FA]" />
               <span>{slide.secondaryCta}</span>
             </button>
           </div>
@@ -145,7 +145,7 @@ export default function HeroSlider() {
                   key={idx}
                   onClick={() => setCurrentSlide(idx)}
                   className={`h-2 rounded-full transition-all ${
-                    currentSlide === idx ? 'w-6 bg-[#F5B800]' : 'w-2 bg-gray-600 hover:bg-gray-400'
+                    currentSlide === idx ? 'w-6 bg-[#DC2626]' : 'w-2 bg-gray-600 hover:bg-gray-400'
                   }`}
                   aria-label={`Go to slide ${idx + 1}`}
                 />
