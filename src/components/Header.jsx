@@ -133,7 +133,7 @@ export default function Header() {
   };
 
   return (
-    <header className="sticky top-0 z-40 bg-gradient-to-r from-[#0F2859] via-[#1D4ED8] to-[#1E3A8A] border-b-[3px] border-[#DC2626] shadow-md font-sans">
+    <header className="sticky top-0 z-40 bg-gradient-to-r from-[#0F2859] via-[#1D4ED8] to-[#1E3A8A] border-b border-white/10 shadow-md font-sans">
       
       {/* MAIN HEADER BAR (Vibrant Royal Blue with Crimson Accent, White Text & Brand Badge) */}
       <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
