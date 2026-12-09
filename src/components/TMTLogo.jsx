@@ -6,37 +6,13 @@ export default function TMTLogo({ variant = 'dark', className = '' }) {
 
   return (
     <Link to="/" className={`flex items-center gap-2 sm:gap-3 group select-none shrink-0 ${className}`}>
-      {/* TMT Gladius Badge */}
-      <div className={`relative flex items-center justify-center shrink-0 ${isLight ? 'bg-white px-2 py-0.5 rounded-md shadow-xs' : ''}`}>
-        <svg width="54" height="33" className="sm:w-[64px] sm:h-[38px]" viewBox="0 0 110 68" fill="none" xmlns="http://www.w3.org/2000/svg">
-          {/* Main TMT letters in vibrant crimson red */}
-          <text 
-            x="0" 
-            y="42" 
-            fontFamily="Arial, Helvetica, sans-serif" 
-            fontWeight="900" 
-            fontSize="46" 
-            letterSpacing="-1" 
-            fill="#DC2626"
-          >
-            TMT
-          </text>
-          
-          {/* Gladius script overlay in royal blue */}
-          <text 
-            x="6" 
-            y="60" 
-            fontFamily="'Brush Script MT', 'Segoe Script', cursive, sans-serif" 
-            fontStyle="italic" 
-            fontSize="26" 
-            fill="#1D4ED8"
-            stroke="#FFFFFF"
-            strokeWidth="1.2"
-            paintOrder="stroke fill"
-          >
-            Gladius
-          </text>
-        </svg>
+      {/* TMT Brand Logo Badge */}
+      <div className={`relative flex items-center justify-center shrink-0 ${isLight ? 'bg-white px-2.5 py-1.5 rounded-md shadow-xs' : ''}`}>
+        <img
+          src="/images/tmt-brand-logo.png"
+          alt="TMT Logo"
+          className="h-5 sm:h-6 w-auto object-contain block"
+        />
       </div>
 
       {/* Vertical Hairline Divider */}

@@ -139,7 +139,7 @@ export default function Header() {
       <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 gap-2 sm:gap-3">
           
-          {/* Left: TMT Gladius Logo (strictly single-line, aligned properly on mobile) */}
+          {/* Left: TMT Brand Logo (strictly single-line, aligned properly on mobile) */}
           <TMTLogo variant="light" className="shrink-0 translate-x-0 sm:-translate-x-4 lg:-translate-x-8 xl:-translate-x-12" />
 
           {/* Center: Navigation Links */}
