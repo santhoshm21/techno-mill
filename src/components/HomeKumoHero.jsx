@@ -147,14 +147,14 @@ export default function HomeKumoHero() {
             </div>
           </div>
 
-          {/* Right Column: Prominent Transparent TMT Cutting Tool Visual Rising Behind White Arch */}
+          {/* Right Column: Prominent Transparent TMT Cutting Tool Visual */}
           <div className="md:col-span-6 lg:col-span-6 flex items-end justify-center relative">
-            <div className="relative flex items-center justify-center w-full min-h-[300px] sm:min-h-[400px] lg:min-h-[500px] -mb-14 sm:-mb-20 lg:-mb-24">
+            <div className="relative flex items-center justify-center w-full min-h-[300px] sm:min-h-[400px] lg:min-h-[500px] -mb-6 sm:-mb-8 lg:-mb-10">
               <img
                 key={slide.id}
                 src={slide.image}
                 alt={`${slide.line1} ${slide.line2} ${slide.line3} — TMT`}
-                className="w-auto max-w-full max-h-[340px] sm:max-h-[450px] lg:max-h-[540px] xl:max-h-[580px] object-contain drop-shadow-[0_24px_34px_rgba(6,16,30,0.55)] transition-all duration-500 hover:scale-[1.03]"
+                className="w-auto max-w-full max-h-[340px] sm:max-h-[450px] lg:max-h-[540px] xl:max-h-[580px] object-contain transition-all duration-500 hover:scale-[1.03]"
               />
             </div>
           </div>
