@@ -165,113 +165,112 @@ export default function About({ embedded = false }) {
       </section>
 
       {/* =========================================================================
-          5. EXECUTIVE LEADERSHIP & RE-CYCLING TECHNOLOGY (Full Content Preserved)
+          5A. EXECUTIVE LEADERSHIP: Full-Bleed Crimson Band
           ========================================================================= */}
-      <section className="bg-[#F8FAFC] py-14 sm:py-18 border-t border-gray-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      <section className="w-full bg-gradient-to-br from-[#991B1B] via-[#B91C1C] to-[#DC2626] text-white py-12 sm:py-16 border-t border-red-900">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-10 items-center">
 
-          {/* Founder & Managing Director Spotlight Card */}
-          <div className="bg-gradient-to-br from-[#991B1B] via-[#B91C1C] to-[#DC2626] rounded-3xl p-6 sm:p-10 shadow-xl border border-red-800 text-white">
-            <div className="grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-10 items-center">
+            {/* Founder Portrait */}
+            <div className="md:col-span-5 lg:col-span-4">
+              <div className="rounded-2xl overflow-hidden shadow-2xl border-2 border-white/80 bg-[#0B192C] aspect-[4/3] sm:aspect-square">
+                <img
+                  src="/images/contact/s-murugan-contact.jpg"
+                  alt="Mr. S. Murugan — Founder & Managing Director, Techno Mech Toolings (TMT)"
+                  className="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+            </div>
 
-              {/* Founder Portrait */}
-              <div className="md:col-span-5 lg:col-span-4">
-                <div className="rounded-2xl overflow-hidden shadow-2xl border-2 border-white/80 bg-[#0B192C] aspect-[4/3] sm:aspect-square">
+            {/* Founder Bio & Leadership */}
+            <div className="md:col-span-7 lg:col-span-8 space-y-4">
+              <div>
+                <span className="inline-block text-[11px] font-extrabold uppercase tracking-widest text-[#991B1B] bg-white px-3.5 py-1 rounded-full shadow-xs mb-2.5">
+                  Leadership
+                </span>
+                <h3 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
+                  Mr. S. Murugan
+                </h3>
+                <p className="text-sm sm:text-base font-bold text-red-100 mt-0.5">
+                  Founder &amp; Managing Director
+                </p>
+              </div>
+
+              <p className="text-xs sm:text-sm md:text-base text-white/95 leading-relaxed font-normal">
+                Mr. S. Murugan brings over 32 years of experience in the Solid Carbide Cutting Tools industry. Specializing in tool design, manufacturing, PVD coating technology, and application engineering, he leads TMT with a strong commitment to quality, innovation, and precision.
+              </p>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
+                {[
+                  'Tool Design & Engineering',
+                  'Precision CNC Manufacturing',
+                  'PVD Coating Technology',
+                  'Application Engineering'
+                ].map((item, idx) => (
+                  <div key={idx} className="flex items-center gap-2 text-xs sm:text-sm font-semibold text-white bg-black/20 border border-white/25 rounded-xl px-3.5 py-2.5">
+                    <CheckCircle2 className="w-4 h-4 text-white shrink-0" />
+                    <span>{item}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      {/* =========================================================================
+          5B. MANUFACTURING FACILITY INFRASTRUCTURE: Full-Bleed Royal Blue Band
+          ========================================================================= */}
+      <section className="w-full bg-[#1E3A8A] text-white py-12 sm:py-16 border-t border-white/10">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+
+            <div className="lg:col-span-7 space-y-4">
+              <h3 className="text-2xl sm:text-3xl font-black tracking-tight leading-tight text-white">
+                Modern Manufacturing Facility &amp; Advanced Infrastructure
+              </h3>
+
+              <div className="space-y-3.5 text-xs sm:text-sm text-blue-100 leading-relaxed font-normal">
+                <p>
+                  Techno Mech Toolings operates from its dedicated <strong className="font-bold text-white">2,000+ sq.ft modern manufacturing facility</strong> situated in Chennai, India. Purpose-built for high-precision solid carbide cutting tool manufacturing and advanced tool re-conditioning, our plant integrates multi-axis CNC technology with rigorous quality assurance.
+                </p>
+                <p>
+                  Our engineering infrastructure features <strong className="font-bold text-white">climate-controlled grinding bays, automated diamond wheel dressing, micro-honing finishing zones</strong>, and specialized thin-film PVD coating partnerships (AlTiN, TiAlN, DLC). Every square foot is engineered for micron-level geometric accuracy and clean handling.
+                </p>
+                <p>
+                  Today we cater to precision tooling and re-sharpening demands from <strong className="font-bold text-white">small-scale workshops to large-scale Tier-1 manufacturing plants</strong>, maintaining unwavering standards in Quality, Quantity, and In-Time Delivery.
+                </p>
+              </div>
+
+              <div className="pt-2">
+                <button
+                  onClick={() => openQuoteModal({ productName: 'Manufacturing Facility Tour & Capability Inquiry' })}
+                  className="bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold text-xs px-6 py-3 rounded-xl shadow-xl transition-all inline-flex items-center gap-2 cursor-pointer"
+                >
+                  <span>Inquire About Facility Capabilities</span>
+                  <ArrowRight className="w-4 h-4 text-white" />
+                </button>
+              </div>
+            </div>
+
+            {/* Company Building Card */}
+            <div className="lg:col-span-5">
+              <div className="bg-white rounded-2xl p-5 shadow-xl text-[#0B192C] border border-white/80">
+                <h4 className="text-sm font-bold text-[#0B192C] tracking-tight mb-3">
+                  Techno Mech Toolings Manufacturing Plant
+                </h4>
+                <div className="rounded-xl overflow-hidden aspect-[16/10] bg-gray-100 border border-gray-200 shadow-sm">
                   <img
-                    src="/images/contact/s-murugan-contact.jpg"
-                    alt="Mr. S. Murugan — Founder & Managing Director, Techno Mech Toolings (TMT)"
-                    className="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500"
+                    src="/images/company/tmt-factory-building.jpg"
+                    alt="Techno Mech Toolings Corporate & Manufacturing Plant, Chennai"
+                    className="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-500"
                   />
                 </div>
               </div>
-
-              {/* Founder Bio & Leadership */}
-              <div className="md:col-span-7 lg:col-span-8 space-y-4">
-                <div>
-                  <span className="inline-block text-[11px] font-extrabold uppercase tracking-widest text-[#991B1B] bg-white px-3.5 py-1 rounded-full shadow-xs mb-2.5">
-                    Leadership
-                  </span>
-                  <h3 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
-                    Mr. S. Murugan
-                  </h3>
-                  <p className="text-sm sm:text-base font-bold text-red-100 mt-0.5">
-                    Founder &amp; Managing Director
-                  </p>
-                </div>
-
-                <p className="text-xs sm:text-sm md:text-base text-white/95 leading-relaxed font-normal">
-                  Mr. S. Murugan brings over 32 years of experience in the Solid Carbide Cutting Tools industry. Specializing in tool design, manufacturing, PVD coating technology, and application engineering, he leads TMT with a strong commitment to quality, innovation, and precision.
-                </p>
-
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
-                  {[
-                    'Tool Design & Engineering',
-                    'Precision CNC Manufacturing',
-                    'PVD Coating Technology',
-                    'Application Engineering'
-                  ].map((item, idx) => (
-                    <div key={idx} className="flex items-center gap-2 text-xs sm:text-sm font-semibold text-white bg-black/20 border border-white/25 rounded-xl px-3.5 py-2.5">
-                      <CheckCircle2 className="w-4 h-4 text-white shrink-0" />
-                      <span>{item}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
             </div>
+
           </div>
-
-          {/* Facility Infrastructure & Manufacturing Plant Section */}
-          <div className="bg-[#1E3A8A] rounded-2xl sm:rounded-3xl p-5 sm:p-10 shadow-xl border border-[#1D4ED8]">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-
-              <div className="lg:col-span-7 space-y-4">
-                <h3 className="text-2xl sm:text-3xl font-black tracking-tight leading-tight text-white">
-                  Modern Manufacturing Facility &amp; Advanced Infrastructure
-                </h3>
-
-                <div className="space-y-3.5 text-xs sm:text-sm text-blue-100 leading-relaxed font-normal">
-                  <p>
-                    Techno Mech Toolings operates from its dedicated <strong className="font-bold text-white">2,000+ sq.ft modern manufacturing facility</strong> situated in Chennai, India. Purpose-built for high-precision solid carbide cutting tool manufacturing and advanced tool re-conditioning, our plant integrates multi-axis CNC technology with rigorous quality assurance.
-                  </p>
-                  <p>
-                    Our engineering infrastructure features <strong className="font-bold text-white">climate-controlled grinding bays, automated diamond wheel dressing, micro-honing finishing zones</strong>, and specialized thin-film PVD coating partnerships (AlTiN, TiAlN, DLC). Every square foot is engineered for micron-level geometric accuracy and clean handling.
-                  </p>
-                  <p>
-                    Today we cater to precision tooling and re-sharpening demands from <strong className="font-bold text-white">small-scale workshops to large-scale Tier-1 manufacturing plants</strong>, maintaining unwavering standards in Quality, Quantity, and In-Time Delivery.
-                  </p>
-                </div>
-
-                <div className="pt-2">
-                  <button
-                    onClick={() => openQuoteModal({ productName: 'Manufacturing Facility Tour & Capability Inquiry' })}
-                    className="bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold text-xs px-6 py-3 rounded-xl shadow-xl transition-all inline-flex items-center gap-2 cursor-pointer"
-                  >
-                    <span>Inquire About Facility Capabilities</span>
-                    <ArrowRight className="w-4 h-4 text-white" />
-                  </button>
-                </div>
-              </div>
-
-              {/* Company Building Card */}
-              <div className="lg:col-span-5">
-                <div className="bg-white rounded-2xl p-5 shadow-xl text-[#0B192C] border border-white/80">
-                  <h4 className="text-sm font-bold text-[#0B192C] tracking-tight mb-3">
-                    Techno Mech Toolings Manufacturing Plant
-                  </h4>
-                  <div className="rounded-xl overflow-hidden aspect-[16/10] bg-gray-100 border border-gray-200 shadow-sm">
-                    <img
-                      src="/images/company/tmt-factory-building.jpg"
-                      alt="Techno Mech Toolings Corporate & Manufacturing Plant, Chennai"
-                      className="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-500"
-                    />
-                  </div>
-                </div>
-              </div>
-
-            </div>
-          </div>
-
         </div>
       </section>
 
