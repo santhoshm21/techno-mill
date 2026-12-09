@@ -81,12 +81,19 @@ export default function HomeFeaturedProducts() {
               {/* High Quality Product Image Container */}
               <Link
                 to={`/products/${product.id}`}
-                className="h-48 sm:h-52 w-full bg-[#FAFAFA] p-6 flex items-center justify-center relative overflow-hidden group-hover:bg-[#EFF6FF] transition-colors"
+                className="h-48 sm:h-52 w-full bg-[#FAFAFA] px-5 pt-4 pb-2.5 flex flex-col items-center justify-between relative overflow-hidden group-hover:bg-[#EFF6FF] transition-colors"
               >
+                <div className="flex-1 w-full min-h-0 flex items-center justify-center overflow-hidden">
+                  <img
+                    src={product.image}
+                    alt={product.name}
+                    className="max-h-full max-w-full object-contain filter drop-shadow-sm group-hover:scale-110 transition-transform duration-300"
+                  />
+                </div>
                 <img
-                  src={product.image}
-                  alt={product.name}
-                  className="max-h-full max-w-full object-contain filter drop-shadow-sm group-hover:scale-110 transition-transform duration-300"
+                  src="/images/tmt-brand-logo.png"
+                  alt="TMT Logo"
+                  className="h-4 sm:h-[18px] w-auto object-contain mt-1.5 shrink-0 pointer-events-none"
                 />
               </Link>
 

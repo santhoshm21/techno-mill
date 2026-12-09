@@ -23,14 +23,23 @@ export default function ProductCard({ product }) {
       {/* 2. PHOTO FRAME (Clean centered frame with genuine tool photo) */}
       <Link 
         to={`/products/${product.id}`}
-        className="h-44 sm:h-48 w-full bg-[#FFFFFF] p-4 flex items-center justify-center relative overflow-hidden group-hover:bg-[#EFF6FF] transition-colors"
+        className="h-44 sm:h-48 w-full bg-[#FFFFFF] px-4 pt-4 pb-2.5 flex flex-col items-center justify-between relative overflow-hidden group-hover:bg-[#EFF6FF] transition-colors"
       >
         {product.image ? (
-          <img 
-            src={product.image} 
-            alt={product.name} 
-            className="max-h-full max-w-full object-contain filter drop-shadow-sm group-hover:scale-110 transition-transform duration-300" 
-          />
+          <>
+            <div className="flex-1 w-full min-h-0 flex items-center justify-center overflow-hidden">
+              <img 
+                src={product.image} 
+                alt={product.name} 
+                className="max-h-full max-w-full object-contain filter drop-shadow-sm group-hover:scale-110 transition-transform duration-300" 
+              />
+            </div>
+            <img
+              src="/images/tmt-brand-logo.png"
+              alt="TMT Logo"
+              className="h-3.5 sm:h-4 w-auto object-contain mt-1.5 shrink-0 pointer-events-none"
+            />
+          </>
         ) : (
           <div className="w-full h-full flex items-center justify-center bg-gray-50 text-gray-400 font-mono text-xs">
             Tool Visual

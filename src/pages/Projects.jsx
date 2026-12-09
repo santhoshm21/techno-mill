@@ -78,11 +78,18 @@ export default function Projects({ embedded = false }) {
               </div>
 
               {/* Photo Frame (Clean White Background with Real Tool Image) */}
-              <div className="h-48 bg-white p-6 flex items-center justify-center relative overflow-hidden group-hover:bg-[#EFF6FF] transition-colors border-b border-gray-100">
-                <img 
-                  src={item.image} 
-                  alt={item.name} 
-                  className="max-h-full max-w-full object-contain filter drop-shadow-sm group-hover:scale-110 transition-transform duration-300"
+              <div className="h-48 bg-white px-6 pt-5 pb-2.5 flex flex-col items-center justify-between relative overflow-hidden group-hover:bg-[#EFF6FF] transition-colors border-b border-gray-100">
+                <div className="flex-1 w-full min-h-0 flex items-center justify-center overflow-hidden">
+                  <img 
+                    src={item.image} 
+                    alt={item.name} 
+                    className="max-h-full max-w-full object-contain filter drop-shadow-sm group-hover:scale-110 transition-transform duration-300"
+                  />
+                </div>
+                <img
+                  src="/images/tmt-brand-logo.png"
+                  alt="TMT Logo"
+                  className="h-4 w-auto object-contain mt-1.5 shrink-0 pointer-events-none"
                 />
               </div>
 

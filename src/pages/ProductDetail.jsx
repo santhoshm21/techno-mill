@@ -83,16 +83,23 @@ export default function ProductDetail() {
           
           {/* Left Column: Tool Schematic Render Frame */}
           <div className="lg:col-span-5 bg-white border border-[#E5E7EB] rounded-lg p-6 shadow-sm">
-            <div className="bg-[#FFFFFF] border border-[#E5E7EB] rounded-md p-6 flex items-center justify-center relative aspect-[4/3] group overflow-hidden">
-              {product.image ? (
-                <img 
-                  src={product.image} 
-                  alt={product.name} 
-                  className="max-h-full max-w-full object-contain filter drop-shadow-md group-hover:scale-105 transition-transform duration-300"
-                />
-              ) : (
-                <ToolGraphic categoryId={product.categoryId} className="w-full h-full max-h-56 drop-shadow-md" />
-              )}
+            <div className="bg-[#FFFFFF] border border-[#E5E7EB] rounded-md px-6 pt-6 pb-3 flex flex-col items-center justify-between relative aspect-[4/3] group overflow-hidden">
+              <div className="flex-1 w-full min-h-0 flex items-center justify-center overflow-hidden">
+                {product.image ? (
+                  <img 
+                    src={product.image} 
+                    alt={product.name} 
+                    className="max-h-full max-w-full object-contain filter drop-shadow-md group-hover:scale-105 transition-transform duration-300"
+                  />
+                ) : (
+                  <ToolGraphic categoryId={product.categoryId} className="w-full h-full max-h-56 drop-shadow-md" />
+                )}
+              </div>
+              <img
+                src="/images/tmt-brand-logo.png"
+                alt="TMT Logo"
+                className="h-5 sm:h-6 w-auto object-contain mt-2 shrink-0 pointer-events-none"
+              />
               <div className="absolute top-3 left-3 flex items-center gap-2">
                 <span className="text-[11px] font-mono uppercase bg-[#1E3A8A] text-white font-bold px-2 py-0.5 rounded shadow-sm">
                   {product.sku}
