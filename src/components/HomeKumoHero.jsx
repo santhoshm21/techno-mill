@@ -68,7 +68,18 @@ export default function HomeKumoHero() {
   const slide = slides[currentSlide];
 
   return (
-    <section className="relative w-full bg-gradient-to-br from-[#1D4ED8] via-[#1E3A8A] to-[#0B192C] text-white overflow-hidden select-none">
+    <section className="relative w-full bg-[#0F2859] text-white overflow-hidden select-none">
+      {/* Subtle High-Res CNC Tooling Background Photo Layered Inside Royal Blue */}
+      <img
+        src="/images/scroll-stages/stage-4-geometry.jpg"
+        alt=""
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 w-full h-full object-cover object-center opacity-35 mix-blend-luminosity"
+      />
+
+      {/* Rich Royal Blue Translucent Wash Overlay */}
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-[#1D4ED8]/80 via-[#1E3A8A]/75 to-[#0B192C]/88" />
+
       {/* Studio Ambient Glow Behind Cutting Tool (Right) */}
       <div
         className="pointer-events-none absolute -top-20 right-0 w-[620px] h-[620px] rounded-full opacity-55"
