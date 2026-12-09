@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowLeft, ArrowRight } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { useQuote } from '../context/QuoteContext';
 
 export default function HomeKumoHero() {
@@ -10,47 +10,51 @@ export default function HomeKumoHero() {
   const slides = [
     {
       id: 'precision-tooling',
-      eyebrow: 'Your Precision Tooling Partner',
-      line1: 'We Deliver Precision',
-      line2: 'Carbide Tooling',
+      tag: '5-Axis Precision',
+      line1: 'Precision Tooling',
+      line2: 'with Accuracy &',
+      line3: 'Reliability',
       description:
-        'Sub-micron solid carbide cutters, form tools, and drills engineered on 5-axis CNC grinding centers for peak productivity and longer tool life.',
+        'Custom solid carbide form cutters, drills, and end mills engineered on German SAACKE and WIDMA CNC grinding centers for consistent micron tolerance.',
       image: '/images/hero-cutouts/hero-tool-1.png',
       link: '/products',
       quoteSubject: 'Solid Carbide Cutting Tools',
     },
     {
       id: 'end-mills',
-      eyebrow: '5-Axis Helical Geometry',
+      tag: 'Variable Pitch Flutes',
       line1: 'High-Feed Solid',
       line2: 'Carbide End Mills',
+      line3: '& Cutters',
       description:
-        'Variable-pitch flute geometry eliminates chatter and delivers mirror-grade surface finishes across automotive and aerospace alloys.',
+        'Vibration-damping helical geometry built for aggressive metal removal, smooth chip evacuation, and mirror surface finishes.',
       image: '/images/hero-cutouts/hero-tool-2.png',
       link: '/products?category=carbide-end-mills',
       quoteSubject: 'Solid Carbide End Mills',
     },
     {
       id: 'step-drills',
-      eyebrow: 'Single-Pass Bore Finishing',
-      line1: 'Sub-Micron Multi-Step',
-      line2: 'Carbide Step Drills',
+      tag: 'Single-Pass Bore',
+      line1: 'Sub-Micron',
+      line2: 'Multi-Step',
+      line3: 'Carbide Drills',
       description:
-        'Through-coolant AlTiN and copper-coated step chamfer drills combining drilling and countersinking in one rigid cycle.',
+        'Through-coolant copper and AlTiN coated step drills combining multiple bore diameters and chamfers into one rigid cycle.',
       image: '/images/hero-cutouts/hero-tool-3.png',
       link: '/products?category=carbide-drills',
       quoteSubject: 'Solid Carbide Step Drills',
     },
     {
       id: 'regrinding',
-      eyebrow: 'Restore OEM Accuracy',
-      line1: 'CNC Refluting &',
+      tag: 'OEM Geometry',
+      line1: '5-Axis CNC',
       line2: 'Tool Regrinding',
+      line3: '& Coating',
       description:
-        'Precision edge micro-honing, flute restoration, and PVD thin-film recoating cutting your production tooling costs by up to 60%.',
+        'Precision flute restoration, controlled edge micro-honing, and thin-film PVD recoating delivering up to 60% tooling cost savings.',
       image: '/images/hero-cutouts/hero-tool-4.png',
       link: '/services',
-      quoteSubject: 'CNC Tool Regrinding & Refluting',
+      quoteSubject: '5-Axis CNC Tool Regrinding & Coating',
     },
   ];
 
@@ -61,98 +65,101 @@ export default function HomeKumoHero() {
     return () => clearInterval(timer);
   }, [slides.length]);
 
-  const handlePrev = () => {
-    setCurrentSlide((prev) => (prev - 1 + slides.length) % slides.length);
-  };
-
-  const handleNext = () => {
-    setCurrentSlide((prev) => (prev + 1) % slides.length);
-  };
-
   const slide = slides[currentSlide];
 
   return (
-    <section className="relative w-full bg-[#FFFFFF] overflow-hidden border-b border-gray-200 select-none">
-      {/* Desktop Diagonal Royal Blue Right Wedge */}
+    <section className="relative w-full bg-gradient-to-br from-[#1D4ED8] via-[#1E3A8A] to-[#0B192C] text-white overflow-hidden select-none">
+      {/* Studio Ambient Glow Behind Cutting Tool (Right) */}
       <div
-        className="pointer-events-none hidden md:block absolute inset-y-0 right-0 w-[54%] lg:w-[50%] bg-gradient-to-br from-[#1D4ED8] via-[#1E40AF] to-[#0F2859]"
-        style={{ clipPath: 'polygon(36% 0, 100% 0, 100% 100%, 0% 100%)' }}
+        className="pointer-events-none absolute -top-20 right-0 w-[620px] h-[620px] rounded-full opacity-55"
+        style={{
+          background:
+            'radial-gradient(circle, rgba(96,165,250,0.45) 0%, rgba(29,78,216,0) 70%)',
+        }}
       />
 
-      {/* Mobile Bottom Diagonal Royal Blue Accent */}
-      <div
-        className="pointer-events-none md:hidden absolute inset-x-0 bottom-0 h-[44%] bg-gradient-to-br from-[#1D4ED8] via-[#1E40AF] to-[#0F2859]"
-        style={{ clipPath: 'polygon(0 28%, 100% 0, 100% 100%, 0% 100%)' }}
-      />
+      {/* Main Content Container */}
+      <div className="relative z-10 max-w-[1320px] mx-auto px-5 sm:px-10 lg:px-16 pt-10 sm:pt-14 lg:pt-16 pb-20 sm:pb-24 lg:pb-28">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-10 items-center">
 
-      {/* Main Split Container */}
-      <div className="relative z-10 max-w-[1360px] mx-auto px-5 sm:px-10 lg:px-16 w-full py-10 sm:py-14 lg:py-16 min-h-[500px] sm:min-h-[540px] lg:min-h-[580px] flex items-center">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center w-full">
-
-          {/* Left Column: Accent Line + Heavy 2-Line Title + Description + Pill CTA + Arrow Buttons */}
+          {/* Left Column: Small Crimson Badge + Bold 3-Line Display Heading + Description + Dark Pill CTA */}
           <div className="md:col-span-6 lg:col-span-6 space-y-4 sm:space-y-5 text-left">
-            <p className="text-sm sm:text-base font-semibold italic text-[#1D4ED8] tracking-wide">
-              {slide.eyebrow}
-            </p>
+            <span className="inline-flex items-center gap-2 bg-[#DC2626] text-white text-[11px] font-bold uppercase tracking-wider px-3.5 py-1 rounded-full shadow-sm">
+              {slide.tag}
+            </span>
 
-            <h1 className="font-black text-3xl xs:text-4xl sm:text-5xl lg:text-[54px] tracking-tight text-[#0B192C] leading-[1.08]">
+            <h1 className="font-black text-3xl xs:text-4xl sm:text-5xl lg:text-[54px] tracking-tight text-white leading-[1.08] drop-shadow-xs">
               <span className="block">{slide.line1}</span>
               <span className="block">{slide.line2}</span>
+              <span className="block text-blue-100">{slide.line3}</span>
             </h1>
 
-            <p className="text-xs sm:text-sm text-gray-500 max-w-md leading-relaxed font-normal">
+            <p className="text-xs sm:text-sm text-blue-100/90 max-w-md leading-relaxed font-normal">
               {slide.description}
             </p>
 
-            {/* Crimson Pill Read More Button + Quote Trigger */}
-            <div className="pt-2 flex flex-wrap items-center gap-4">
+            {/* Primary Rounded Dark Pill CTA + Secondary Quote Trigger */}
+            <div className="pt-2 flex flex-wrap items-center gap-3.5">
               <Link
                 to={slide.link}
-                className="inline-flex items-center justify-center bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold text-xs sm:text-sm px-8 py-3 rounded-full shadow-[0_10px_24px_rgba(220,38,38,0.32)] transition-all duration-300 transform hover:-translate-y-0.5 active:scale-95"
+                className="inline-flex items-center gap-2 bg-[#0B192C] hover:bg-[#DC2626] text-white font-bold text-xs sm:text-sm px-8 py-3.5 rounded-full shadow-[0_12px_28px_rgba(6,16,30,0.45)] transition-all duration-300 transform hover:-translate-y-0.5 active:scale-95"
               >
-                Read More
+                <span>Explore Tools</span>
+                <ArrowRight className="w-4 h-4" />
               </Link>
 
               <button
                 onClick={() => openQuoteModal({ productName: slide.quoteSubject })}
-                className="text-xs sm:text-sm font-bold text-[#1D4ED8] hover:text-[#1E40AF] underline underline-offset-4 cursor-pointer transition-colors"
+                className="inline-flex items-center justify-center border border-white/40 hover:border-white bg-white/10 hover:bg-white/20 text-white font-semibold text-xs sm:text-sm px-6 py-3.5 rounded-full backdrop-blur-xs transition-all cursor-pointer"
               >
-                Request Quote
+                Get a Quote
               </button>
             </div>
 
-            {/* Bottom-Left Circular Prev / Next Arrow Buttons */}
-            <div className="pt-4 sm:pt-6 flex items-center gap-3">
-              <button
-                onClick={handlePrev}
-                aria-label="Previous slide"
-                className="w-10 h-10 rounded-full bg-[#1D4ED8] hover:bg-[#DC2626] text-white flex items-center justify-center shadow-md transition-colors cursor-pointer"
-              >
-                <ArrowLeft className="w-4 h-4" />
-              </button>
-              <button
-                onClick={handleNext}
-                aria-label="Next slide"
-                className="w-10 h-10 rounded-full bg-[#1D4ED8] hover:bg-[#DC2626] text-white flex items-center justify-center shadow-md transition-colors cursor-pointer"
-              >
-                <ArrowRight className="w-4 h-4" />
-              </button>
+            {/* Clean Slide Selector Dots */}
+            <div className="pt-3 flex items-center gap-2">
+              {slides.map((s, idx) => (
+                <button
+                  key={s.id}
+                  onClick={() => setCurrentSlide(idx)}
+                  aria-label={`Select ${s.tag}`}
+                  className={`h-2 rounded-full transition-all duration-300 cursor-pointer ${
+                    idx === currentSlide
+                      ? 'w-7 bg-[#DC2626]'
+                      : 'w-2 bg-white/35 hover:bg-white/70'
+                  }`}
+                />
+              ))}
             </div>
           </div>
 
-          {/* Right Column: Floating Transparent TMT Cutting Tool Cutout Overlapping Diagonal Split */}
-          <div className="md:col-span-6 lg:col-span-6 flex items-center justify-center md:justify-center">
-            <div className="relative flex items-center justify-center min-h-[260px] sm:min-h-[360px] lg:min-h-[460px] w-full">
+          {/* Right Column: Prominent Transparent TMT Cutting Tool Visual Rising Behind White Arch */}
+          <div className="md:col-span-6 lg:col-span-6 flex items-end justify-center relative">
+            <div className="relative flex items-center justify-center w-full min-h-[260px] sm:min-h-[360px] lg:min-h-[430px] -mb-10 sm:-mb-14 lg:-mb-16">
               <img
                 key={slide.id}
                 src={slide.image}
-                alt={`${slide.line1} ${slide.line2} — TMT`}
-                className="w-auto max-w-full max-h-[300px] sm:max-h-[400px] lg:max-h-[470px] object-contain drop-shadow-[0_22px_30px_rgba(6,16,30,0.42)] transition-all duration-500 hover:scale-[1.03]"
+                alt={`${slide.line1} ${slide.line2} ${slide.line3} — TMT`}
+                className="w-auto max-w-full max-h-[320px] sm:max-h-[420px] lg:max-h-[480px] object-contain drop-shadow-[0_24px_34px_rgba(6,16,30,0.55)] transition-all duration-500 hover:scale-[1.03]"
               />
             </div>
           </div>
 
         </div>
+      </div>
+
+      {/* Bottom White Sweeping Arch Foreground Curve (Blending smoothly into next white section) */}
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 z-20 leading-none">
+        <svg
+          viewBox="0 0 1440 86"
+          preserveAspectRatio="none"
+          className="w-full h-10 sm:h-16 lg:h-[76px] block"
+        >
+          <path
+            d="M0,86 Q720,0 1440,86 L1440,86 L0,86 Z"
+            fill="#FFFFFF"
+          />
+        </svg>
       </div>
     </section>
   );
