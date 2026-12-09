@@ -235,13 +235,13 @@ export default function HomeContactSection() {
 
           {/* Right Column: Tall Card with High-Res Visual & Floating Pill Badge */}
           <div className="lg:col-span-5 flex">
-            <div className="relative w-full h-full min-h-[260px] sm:min-h-[420px] lg:min-h-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm border border-gray-100 group select-none">
+            <div className="relative w-full h-full min-h-[300px] sm:min-h-[420px] lg:min-h-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm border border-gray-100 group select-none">
               
-              {/* Cutting Tool / Engineering Visual */}
+              {/* Leadership Executive Visual */}
               <img
-                src="/images/gallery/hero-drill-lineup.jpg"
-                alt="Techno Mech Precision Tooling"
-                className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
+                src="/images/contact/s-murugan-contact.jpg"
+                alt="S. Murugan — Managing Director, TECHNO MECH TOOLINGS (TMT)"
+                className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
               />
 
               {/* Gentle gradient overlay for depth */}
