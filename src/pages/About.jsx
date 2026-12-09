@@ -27,12 +27,12 @@ export default function About({ embedded = false }) {
     {
       name: 'Profile Projector 300H',
       role: 'Optical Metrology & Inspection',
-      image: '/images/products/tool-tip-geometries.png'
+      image: '/images/about/tmt-optical-metrology-machine.jpg'
     },
     {
-      name: 'Digital Precision Metrology',
-      role: 'Sub-Micron Quality Testing',
-      image: '/images/gallery/hero-tool-geometries.png'
+      name: 'WIDMA ECOGRIND RX5 NEO',
+      role: '5-Axis CNC Tool Grinder',
+      image: '/images/about/tmt-ecogrind-rx5-about.jpg'
     }
   ];
 
@@ -319,7 +319,7 @@ export default function About({ embedded = false }) {
                 className="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col justify-between group"
               >
                 {/* Photo Container */}
-                <div className="aspect-[4/5] bg-gray-50 flex items-center justify-center p-4 overflow-hidden">
+                <div className="aspect-square bg-white flex items-center justify-center p-4 overflow-hidden">
                   <img
                     src={item.image}
                     alt={item.name}
