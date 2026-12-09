@@ -133,24 +133,24 @@ export default function Header() {
   };
 
   return (
-    <header className="sticky top-0 z-40 bg-white border-b border-[#E5E7EB] shadow-sm font-sans">
+    <header className="sticky top-0 z-40 bg-gradient-to-r from-[#0F2859] via-[#1D4ED8] to-[#1E3A8A] border-b-[3px] border-[#DC2626] shadow-md font-sans">
       
-      {/* MAIN HEADER BAR (White with TMT Gladius logo, Navigation, Search & CTA) */}
+      {/* MAIN HEADER BAR (Vibrant Royal Blue with Crimson Accent, White Text & Brand Badge) */}
       <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 gap-2 sm:gap-3">
           
           {/* Left: TMT Gladius Logo (strictly single-line, aligned properly on mobile) */}
-          <TMTLogo variant="dark" className="shrink-0 translate-x-0 sm:-translate-x-4 lg:-translate-x-8 xl:-translate-x-12" />
+          <TMTLogo variant="light" className="shrink-0 translate-x-0 sm:-translate-x-4 lg:-translate-x-8 xl:-translate-x-12" />
 
-          {/* Center: Navigation Links (Strictly Home, About, Products, Contact, Careers) */}
-          <nav className="hidden md:flex items-center space-x-1 lg:space-x-3 text-xs lg:text-sm font-semibold whitespace-nowrap shrink-0">
+          {/* Center: Navigation Links */}
+          <nav className="hidden md:flex items-center space-x-1 lg:space-x-2 text-xs lg:text-sm font-semibold whitespace-nowrap shrink-0">
             {/* Home */}
             <Link
               to="/"
-              className={`whitespace-nowrap px-3 py-2 border-b-2 transition-all cursor-pointer ${
+              className={`whitespace-nowrap px-3 py-2 border-b-2 rounded-t-md transition-all cursor-pointer ${
                 location.pathname === '/'
-                  ? 'border-[#DC2626] text-[#1D4ED8] font-bold'
-                  : 'border-transparent text-gray-700 hover:text-[#DC2626]'
+                  ? 'border-[#DC2626] bg-white/15 text-white font-bold'
+                  : 'border-transparent text-blue-100 hover:text-white hover:bg-white/10'
               }`}
             >
               Home
@@ -159,10 +159,10 @@ export default function Header() {
             {/* About */}
             <Link
               to="/about"
-              className={`whitespace-nowrap px-3 py-2 border-b-2 transition-all cursor-pointer ${
+              className={`whitespace-nowrap px-3 py-2 border-b-2 rounded-t-md transition-all cursor-pointer ${
                 location.pathname === '/about'
-                  ? 'border-[#DC2626] text-[#1D4ED8] font-bold'
-                  : 'border-transparent text-gray-700 hover:text-[#DC2626]'
+                  ? 'border-[#DC2626] bg-white/15 text-white font-bold'
+                  : 'border-transparent text-blue-100 hover:text-white hover:bg-white/10'
               }`}
             >
               About
@@ -177,10 +177,10 @@ export default function Header() {
             >
               <Link
                 to="/products"
-                className={`whitespace-nowrap flex items-center gap-0.5 px-3 py-2 border-b-2 transition-all cursor-pointer ${
+                className={`whitespace-nowrap flex items-center gap-0.5 px-3 py-2 border-b-2 rounded-t-md transition-all cursor-pointer ${
                   location.pathname.startsWith('/products')
-                    ? 'border-[#DC2626] text-[#1D4ED8] font-bold'
-                    : 'border-transparent text-gray-700 hover:text-[#DC2626]'
+                    ? 'border-[#DC2626] bg-white/15 text-white font-bold'
+                    : 'border-transparent text-blue-100 hover:text-white hover:bg-white/10'
                 }`}
               >
                 <span>Products</span>
@@ -219,10 +219,10 @@ export default function Header() {
             {/* Services */}
             <Link
               to="/services"
-              className={`whitespace-nowrap px-3 py-2 border-b-2 transition-all cursor-pointer ${
+              className={`whitespace-nowrap px-3 py-2 border-b-2 rounded-t-md transition-all cursor-pointer ${
                 location.pathname === '/services'
-                  ? 'border-[#DC2626] text-[#1D4ED8] font-bold'
-                  : 'border-transparent text-gray-700 hover:text-[#DC2626]'
+                  ? 'border-[#DC2626] bg-white/15 text-white font-bold'
+                  : 'border-transparent text-blue-100 hover:text-white hover:bg-white/10'
               }`}
             >
               Services
@@ -232,10 +232,10 @@ export default function Header() {
             <Link
               to="/#contact"
               onClick={(e) => scrollToSection(e, 'contact')}
-              className={`whitespace-nowrap px-3 py-2 border-b-2 transition-all cursor-pointer ${
+              className={`whitespace-nowrap px-3 py-2 border-b-2 rounded-t-md transition-all cursor-pointer ${
                 activeSection === 'contact' || (location.pathname === '/' && location.hash === '#contact')
-                  ? 'border-[#DC2626] text-[#1D4ED8] font-bold'
-                  : 'border-transparent text-gray-700 hover:text-[#DC2626]'
+                  ? 'border-[#DC2626] bg-white/15 text-white font-bold'
+                  : 'border-transparent text-blue-100 hover:text-white hover:bg-white/10'
               }`}
             >
               Contact
@@ -253,11 +253,11 @@ export default function Header() {
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   onFocus={() => searchQuery.trim() && setIsSearchOpen(true)}
-                  className="w-full bg-white border border-gray-300 rounded-l-md py-1.5 pl-3 pr-2 text-xs text-gray-800 placeholder-gray-400 focus:outline-none focus:border-[#1D4ED8] h-9"
+                  className="w-full bg-white border border-white/30 rounded-l-md py-1.5 pl-3 pr-2 text-xs text-gray-800 placeholder-gray-400 focus:outline-none focus:border-white h-9"
                 />
                 <button
                   type="submit"
-                  className="bg-[#1D4ED8] hover:bg-[#1E40AF] text-white px-3 h-9 rounded-r-md flex items-center justify-center border border-l-0 border-[#1D4ED8] transition-colors"
+                  className="bg-[#0B192C] hover:bg-[#06101E] text-white px-3 h-9 rounded-r-md flex items-center justify-center border border-l-0 border-[#0B192C] transition-colors"
                   aria-label="Search"
                 >
                   <Search className="w-3.5 h-3.5" />
@@ -308,7 +308,7 @@ export default function Header() {
             {/* Mobile Hamburger */}
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="md:hidden p-2 text-gray-700 hover:text-black rounded"
+              className="md:hidden p-2 text-white hover:bg-white/10 rounded"
               aria-label="Toggle Navigation"
             >
               {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -318,9 +318,9 @@ export default function Header() {
         </div>
       </div>
 
-      {/* 3. MOBILE MENU DRAWER (Only Home, About, Products, Contact, Careers) */}
+      {/* 3. MOBILE MENU DRAWER */}
       {mobileMenuOpen && (
-        <div className="md:hidden bg-white border-t border-gray-200 px-4 py-4 space-y-3">
+        <div className="md:hidden bg-[#0B192C] border-t border-blue-400/20 px-4 py-4 space-y-3">
           {/* Mobile Search */}
           <form onSubmit={handleSearchSubmit} className="flex">
             <input
@@ -328,7 +328,7 @@ export default function Header() {
               placeholder="Search products..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full border border-gray-300 rounded-l px-3 py-1.5 text-xs text-gray-800"
+              className="w-full border border-white/20 rounded-l px-3 py-1.5 text-xs text-gray-800 bg-white"
             />
             <button type="submit" className="bg-[#1D4ED8] px-3 rounded-r text-white">
               <Search className="w-4 h-4" />
@@ -336,39 +336,39 @@ export default function Header() {
           </form>
 
           {/* Links */}
-          <div className="divide-y divide-gray-100 text-xs font-semibold text-gray-800">
+          <div className="divide-y divide-white/10 text-xs font-semibold text-blue-100">
             <Link
               to="/"
               onClick={() => setMobileMenuOpen(false)}
-              className={`block py-2.5 ${location.pathname === '/' ? 'text-[#1D4ED8] font-bold' : 'hover:text-[#DC2626]'}`}
+              className={`block py-2.5 ${location.pathname === '/' ? 'text-white font-bold border-l-2 border-[#DC2626] pl-2' : 'hover:text-white'}`}
             >
               Home
             </Link>
             <Link
               to="/about"
               onClick={() => setMobileMenuOpen(false)}
-              className={`block py-2.5 ${location.pathname === '/about' ? 'text-[#1D4ED8] font-bold' : 'hover:text-[#DC2626]'}`}
+              className={`block py-2.5 ${location.pathname === '/about' ? 'text-white font-bold border-l-2 border-[#DC2626] pl-2' : 'hover:text-white'}`}
             >
               About
             </Link>
             <Link
               to="/products"
               onClick={() => setMobileMenuOpen(false)}
-              className={`block py-2.5 ${location.pathname.startsWith('/products') ? 'text-[#1D4ED8] font-bold' : 'hover:text-[#DC2626]'}`}
+              className={`block py-2.5 ${location.pathname.startsWith('/products') ? 'text-white font-bold border-l-2 border-[#DC2626] pl-2' : 'hover:text-white'}`}
             >
               Products
             </Link>
             <Link
               to="/services"
               onClick={() => setMobileMenuOpen(false)}
-              className={`block py-2.5 ${location.pathname === '/services' ? 'text-[#1D4ED8] font-bold' : 'hover:text-[#DC2626]'}`}
+              className={`block py-2.5 ${location.pathname === '/services' ? 'text-white font-bold border-l-2 border-[#DC2626] pl-2' : 'hover:text-white'}`}
             >
               Services
             </Link>
             <Link
               to="/#contact"
               onClick={(e) => scrollToSection(e, 'contact')}
-              className={`block py-2.5 ${activeSection === 'contact' ? 'text-[#1D4ED8] font-bold' : 'hover:text-[#DC2626]'}`}
+              className={`block py-2.5 ${activeSection === 'contact' ? 'text-white font-bold border-l-2 border-[#DC2626] pl-2' : 'hover:text-white'}`}
             >
               Contact
             </Link>
