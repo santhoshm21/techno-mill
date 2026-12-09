@@ -68,7 +68,7 @@ export default function HomeKumoHero() {
   const slide = slides[currentSlide];
 
   return (
-    <section className="relative w-full bg-[#0F2859] text-white select-none">
+    <section className="relative w-full min-h-[calc(100vh-4rem)] flex flex-col justify-center bg-[#0F2859] text-white select-none">
       {/* Inner Background Wrapper with Clean Overflow Clipping */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
         {/* Subtle High-Res CNC Tooling Background Photo Layered Inside Royal Blue */}
@@ -93,7 +93,7 @@ export default function HomeKumoHero() {
       </div>
 
       {/* Main Content Container */}
-      <div className="relative z-10 max-w-[1320px] mx-auto px-5 sm:px-10 lg:px-16 pt-10 sm:pt-14 lg:pt-16 pb-20 sm:pb-24 lg:pb-28">
+      <div className="relative z-10 max-w-[1320px] mx-auto w-full px-5 sm:px-10 lg:px-16 pt-10 sm:pt-14 lg:pt-16 pb-24 sm:pb-28 lg:pb-32">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-10 items-center">
 
           {/* Left Column: Small Crimson Badge + Bold 3-Line Display Heading + Description + Dark Pill CTA */}
@@ -149,12 +149,12 @@ export default function HomeKumoHero() {
 
           {/* Right Column: Prominent Transparent TMT Cutting Tool Visual Rising Behind White Arch */}
           <div className="md:col-span-6 lg:col-span-6 flex items-end justify-center relative">
-            <div className="relative flex items-center justify-center w-full min-h-[260px] sm:min-h-[360px] lg:min-h-[430px] -mb-10 sm:-mb-14 lg:-mb-16">
+            <div className="relative flex items-center justify-center w-full min-h-[300px] sm:min-h-[400px] lg:min-h-[500px] -mb-14 sm:-mb-20 lg:-mb-24">
               <img
                 key={slide.id}
                 src={slide.image}
                 alt={`${slide.line1} ${slide.line2} ${slide.line3} — TMT`}
-                className="w-auto max-w-full max-h-[320px] sm:max-h-[420px] lg:max-h-[480px] object-contain drop-shadow-[0_24px_34px_rgba(6,16,30,0.55)] transition-all duration-500 hover:scale-[1.03]"
+                className="w-auto max-w-full max-h-[340px] sm:max-h-[450px] lg:max-h-[540px] xl:max-h-[580px] object-contain drop-shadow-[0_24px_34px_rgba(6,16,30,0.55)] transition-all duration-500 hover:scale-[1.03]"
               />
             </div>
           </div>
