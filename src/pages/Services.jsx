@@ -80,21 +80,14 @@ export default function Services({ embedded = false }) {
                   {item.images.map((img, imgIdx) => (
                     <div 
                       key={imgIdx}
-                      className="h-36 bg-[#FAFBFD] border border-gray-200/80 rounded p-2 flex flex-col items-center justify-between relative group/img hover:border-blue-300 transition-colors font-['Inter',_sans-serif]"
+                      className="h-32 bg-[#FAFBFD] border border-gray-200/80 rounded p-2 flex flex-col items-center justify-center relative group/img hover:border-blue-300 transition-colors font-['Inter',_sans-serif]"
                     >
-                      <div className="flex-1 w-full min-h-0 flex items-center justify-center overflow-hidden">
-                        <img 
-                          src={img.src} 
-                          alt={img.label} 
-                          className="max-h-full max-w-full object-contain filter drop-shadow-xs group-hover/img:scale-105 transition-transform"
-                        />
-                      </div>
-                      <img
-                        src="/images/tmt-brand-logo.png"
-                        alt="TMT Logo"
-                        className="h-3 w-auto object-contain mt-1 shrink-0 pointer-events-none"
+                      <img 
+                        src={img.src} 
+                        alt={img.label} 
+                        className="max-h-24 max-w-full object-contain filter drop-shadow-xs group-hover/img:scale-105 transition-transform"
                       />
-                      <span className="text-[9px] font-['Inter',_sans-serif] text-gray-400 mt-0.5 truncate max-w-full text-center px-1 font-medium shrink-0">
+                      <span className="text-[9px] font-['Inter',_sans-serif] text-gray-400 mt-1 truncate max-w-full text-center px-1 font-medium">
                         {img.label}
                       </span>
                     </div>
