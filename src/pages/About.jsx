@@ -186,7 +186,7 @@ export default function About({ embedded = false }) {
             <div className="md:col-span-7 lg:col-span-8 space-y-4">
               <div>
                 <span className="inline-block text-[11px] font-extrabold uppercase tracking-widest text-[#991B1B] bg-white px-3.5 py-1 rounded-full shadow-xs mb-2.5">
-                  Leadership
+                  Founder
                 </span>
                 <h3 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
                   Mr. S. Murugan
