@@ -154,6 +154,8 @@ export default function HomeKumoHero() {
                 key={slide.id}
                 src={slide.image}
                 alt={`${slide.line1} ${slide.line2} ${slide.line3} — TMT`}
+                fetchPriority="high"
+                decoding="async"
                 className="w-auto max-w-full max-h-[340px] sm:max-h-[450px] lg:max-h-[540px] xl:max-h-[580px] object-contain transition-all duration-500 hover:scale-[1.03]"
               />
             </div>

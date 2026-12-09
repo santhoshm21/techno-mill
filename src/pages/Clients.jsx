@@ -79,6 +79,8 @@ export default function Clients({ embedded = false }) {
               <img
                 src={item.logo}
                 alt={item.name}
+                loading="lazy"
+                decoding="async"
                 className="max-h-12 sm:max-h-16 max-w-[145px] sm:max-w-[175px] object-contain filter contrast-105 select-none"
                 onError={(e) => {
                   e.currentTarget.onerror = null;

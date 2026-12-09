@@ -141,6 +141,8 @@ export default function HomeAccordionGallery() {
                 <img
                   src={panel.image}
                   alt={panel.title}
+                  loading="lazy"
+                  decoding="async"
                   className={`absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out ${
                     isHovered ? 'scale-105' : 'scale-100'
                   }`}

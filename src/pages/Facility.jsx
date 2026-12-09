@@ -160,6 +160,8 @@ export default function Facility({ embedded = false }) {
                           <img 
                             src={mach.image} 
                             alt={mach.name} 
+                            loading="lazy"
+                            decoding="async"
                             className="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" 
                           />
                         </div>
@@ -259,6 +261,8 @@ export default function Facility({ embedded = false }) {
                   <img 
                     src={inst.image} 
                     alt={inst.name} 
+                    loading="lazy"
+                    decoding="async"
                     className="max-h-full max-w-full object-contain group-hover:scale-110 transition-transform duration-300" 
                   />
                 </div>

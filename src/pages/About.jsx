@@ -264,6 +264,8 @@ export default function About({ embedded = false }) {
                   <img
                     src="/images/company/tmt-factory-building.jpg"
                     alt="Techno Mech Toolings Corporate & Manufacturing Plant, Chennai"
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-500"
                   />
                 </div>
@@ -303,6 +305,8 @@ export default function About({ embedded = false }) {
                   <img
                     src={item.image}
                     alt={item.name}
+                    loading="lazy"
+                    decoding="async"
                     className="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-500"
                   />
                 </div>
