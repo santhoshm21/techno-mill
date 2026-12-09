@@ -112,16 +112,16 @@ export default function Products({ embedded = false }) {
   return (
     <div className="bg-[#FFFFFF] font-sans text-[#1F2937] pb-20">
       
-      {/* 1. TOP STORE HEADER BANNER WITH GENUINE DRILL BITS BACKGROUND IMAGE & YELLOW ANGLED RIBBON */}
-      <div className="relative bg-[#F3F4F6] bg-[url('/images/products/drill-lineup-banner.jpg')] bg-cover bg-[position:center_45%] border-b border-[#E5E7EB] pt-14 pb-16 overflow-hidden shadow-inner">
+      {/* 1. TOP STORE HEADER BANNER WITH COBALT CNC PRODUCTION BACKGROUND & CRIMSON RIBBON */}
+      <div className="relative bg-[#0B192C] bg-[url('/images/products/products-production-banner.jpg')] bg-cover bg-[position:center_55%] border-b-4 border-[#DC2626] pt-14 pb-16 overflow-hidden shadow-inner">
         
-        {/* Soft translucent overlay balancing drill bit visibility and text contrast */}
-        <div className="absolute inset-0 bg-white/35 backdrop-blur-[0.5px] pointer-events-none"></div>
+        {/* Deep Navy atmospheric overlay balancing CNC production depth and white text contrast */}
+        <div className="absolute inset-0 bg-gradient-to-r from-[#0B192C]/80 via-[#0F2859]/60 to-[#0B192C]/80 backdrop-blur-[0.5px] pointer-events-none"></div>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
           
           {/* Main Title: PRODUCTION */}
-          <h1 className="text-4xl sm:text-5xl font-black tracking-tight text-gray-900 uppercase font-sans drop-shadow-sm">
+          <h1 className="text-4xl sm:text-5xl font-black tracking-tight text-white uppercase font-sans drop-shadow-md">
             {activeCategoryObj ? activeCategoryObj.name : 'PRODUCTION'}
           </h1>
 
@@ -151,7 +151,7 @@ export default function Products({ embedded = false }) {
             </div>
           </div>
 
-          <p className="mt-4 text-xs sm:text-sm text-gray-900 max-w-xl mx-auto font-bold drop-shadow-sm">
+          <p className="mt-4 text-xs sm:text-sm text-blue-100 max-w-xl mx-auto font-semibold drop-shadow-sm">
             Solid Carbide Cutting Tools &bull; Precision Re-Sharpening Technology &bull; Direct Factory Supply
           </p>
         </div>
