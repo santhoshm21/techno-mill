@@ -68,26 +68,29 @@ export default function HomeKumoHero() {
   const slide = slides[currentSlide];
 
   return (
-    <section className="relative w-full bg-[#0F2859] text-white overflow-hidden select-none">
-      {/* Subtle High-Res CNC Tooling Background Photo Layered Inside Royal Blue */}
-      <img
-        src="/images/scroll-stages/stage-4-geometry.jpg"
-        alt=""
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 w-full h-full object-cover object-center opacity-35 mix-blend-luminosity"
-      />
+    <section className="relative w-full bg-[#0F2859] text-white select-none">
+      {/* Inner Background Wrapper with Clean Overflow Clipping */}
+      <div className="pointer-events-none absolute inset-0 overflow-hidden">
+        {/* Subtle High-Res CNC Tooling Background Photo Layered Inside Royal Blue */}
+        <img
+          src="/images/scroll-stages/stage-4-geometry.jpg"
+          alt=""
+          aria-hidden="true"
+          className="w-full h-full object-cover object-center opacity-35 mix-blend-luminosity"
+        />
 
-      {/* Rich Royal Blue Translucent Wash Overlay */}
-      <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-[#1D4ED8]/80 via-[#1E3A8A]/75 to-[#0B192C]/88" />
+        {/* Rich Royal Blue Translucent Wash Overlay */}
+        <div className="absolute inset-0 bg-gradient-to-br from-[#1D4ED8]/80 via-[#1E3A8A]/75 to-[#0B192C]/88" />
 
-      {/* Studio Ambient Glow Behind Cutting Tool (Right) */}
-      <div
-        className="pointer-events-none absolute -top-20 right-0 w-[620px] h-[620px] rounded-full opacity-55"
-        style={{
-          background:
-            'radial-gradient(circle, rgba(96,165,250,0.45) 0%, rgba(29,78,216,0) 70%)',
-        }}
-      />
+        {/* Studio Ambient Glow Behind Cutting Tool (Right) */}
+        <div
+          className="absolute -top-20 right-0 w-[620px] h-[620px] rounded-full opacity-55"
+          style={{
+            background:
+              'radial-gradient(circle, rgba(96,165,250,0.45) 0%, rgba(29,78,216,0) 70%)',
+          }}
+        />
+      </div>
 
       {/* Main Content Container */}
       <div className="relative z-10 max-w-[1320px] mx-auto px-5 sm:px-10 lg:px-16 pt-10 sm:pt-14 lg:pt-16 pb-20 sm:pb-24 lg:pb-28">
@@ -159,18 +162,19 @@ export default function HomeKumoHero() {
         </div>
       </div>
 
-      {/* Bottom White Sweeping Arch Foreground Curve (Blending smoothly into next white section) */}
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 z-20 leading-none">
+      {/* Bottom White Sweeping Arch Foreground Curve (Seamlessly overlaps bottom edge to eliminate subpixel lines) */}
+      <div className="pointer-events-none absolute inset-x-0 -bottom-0.5 z-20 leading-none">
         <svg
-          viewBox="0 0 1440 86"
+          viewBox="0 0 1440 88"
           preserveAspectRatio="none"
           className="w-full h-10 sm:h-16 lg:h-[76px] block"
         >
           <path
-            d="M0,86 Q720,0 1440,86 L1440,86 L0,86 Z"
+            d="M0,84 Q720,0 1440,84 L1440,90 L0,90 Z"
             fill="#FFFFFF"
           />
         </svg>
+        <div className="h-[2px] w-full bg-white -mt-px" />
       </div>
     </section>
   );
