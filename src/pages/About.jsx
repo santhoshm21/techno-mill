@@ -42,17 +42,17 @@ export default function About({ embedded = false }) {
       {/* =========================================================================
           1. HERO BANNER: Clean Photographic Header matching Template UI
           ========================================================================= */}
-      <section className="relative w-full h-56 sm:h-64 lg:h-72 bg-[#0B192C] flex items-center justify-center overflow-hidden select-none">
-        {/* Background Image with Dark Tint Overlay */}
+      <section className="relative w-full h-56 sm:h-64 lg:h-72 bg-[#0B192C] flex items-center justify-center overflow-hidden select-none border-b-4 border-[#DC2626]">
+        {/* Background Image with Deep Navy Atmospheric Overlay */}
         <img
-          src="/images/about/tmt-tooling-banner.png"
-          alt="Techno Mech Toolings Infrastructure"
-          className="absolute inset-0 w-full h-full object-cover filter brightness-[0.38] contrast-110"
+          src="/images/scroll-stages/stage-5-coated.jpg"
+          alt="Techno Mech Toolings Solid Carbide Cutting Tool Craftsmanship"
+          className="absolute inset-0 w-full h-full object-cover object-center filter brightness-[0.65] contrast-110"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-black/60 pointer-events-none" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#0B192C]/85 via-[#0B192C]/55 to-[#0B192C]/75 pointer-events-none" />
 
         <div className="relative z-10 text-center px-4">
-          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white tracking-tight font-sans">
+          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white tracking-tight font-sans drop-shadow-md">
             About us
           </h1>
         </div>
