@@ -48,7 +48,7 @@ export default function HomeAccordionGallery() {
       title: '5-Axis Tool Regrinding',
       subtitle: 'German SAACKE Precision',
       desc: 'Restore original OEM geometry, flute clearance angles, and edge preparation on drills and cutters with up to 60% savings.',
-      image: '/images/scroll-stages/stage-3-fluting.jpg',
+      image: '/images/facility/tmt-ecogrind-rx5-neo.jpg',
       link: '/services',
       tag: 'OEM Geometry Restoration'
     },

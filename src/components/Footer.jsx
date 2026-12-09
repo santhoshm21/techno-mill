@@ -173,8 +173,15 @@ export default function Footer() {
           <div>
             &copy; 2026 Techno Mech Tooling. All rights reserved.
           </div>
-          <div>
-            Design by Procomets Solution
+          <div className="flex items-center gap-2.5">
+            <span>Design by</span>
+            <span className="inline-flex items-center bg-white px-2.5 py-1 rounded-md shadow-xs">
+              <img
+                src="/images/procomets-logo.png"
+                alt="Procomets Solutions"
+                className="h-5 w-auto object-contain"
+              />
+            </span>
           </div>
         </div>
 

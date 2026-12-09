@@ -17,7 +17,7 @@ export const facilityData = {
       id: 'saacke-cnc',
       name: 'SAACKE CNC-Grinding Center Model UW I F',
       category: 'CNC Grinding Center',
-      image: '/images/facility/saacke-cnc.png',
+      image: '/images/facility/tmt-saacke-cnc.jpg',
       badge: 'High Precision Grinding',
       description: 'Ultra-precision German 5-axis CNC grinding center designed for complex solid carbide drills, stepped tools, and helical end mills.',
       specs: [
@@ -31,7 +31,7 @@ export const facilityData = {
       id: 'ecogrind-5axis',
       name: 'Ecogrind 5 Axis CNC Tool & Cutter Grinder',
       category: '5-Axis Tool & Cutter Grinder',
-      image: '/images/facility/ecogrind-5axis.png',
+      image: '/images/facility/tmt-ecogrind-rx5.jpg',
       badge: '5-Axis Multi-Flute Grinding',
       description: 'Heavy-duty 5-axis tool and cutter grinder delivering exceptional stiffness and repeatable micron tolerances across standard and special geometries.',
       specs: [

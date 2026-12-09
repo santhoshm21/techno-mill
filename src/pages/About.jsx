@@ -21,12 +21,12 @@ export default function About({ embedded = false }) {
     {
       name: 'SAACKE UW I F',
       role: '5-Axis CNC Grinding Center',
-      image: '/images/facility/saacke-5axis-hero.png'
+      image: '/images/about/tmt-saacke-about.jpg'
     },
     {
-      name: 'Ecogrind LX Plus',
+      name: 'Ecogrind LX5+',
       role: '5-Axis Tool & Cutter Grinder',
-      image: '/images/about/ecogrind-lx-machine.png'
+      image: '/images/about/tmt-ecogrind-lx5.jpg'
     },
     {
       name: 'Profile Projector 300H',

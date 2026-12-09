@@ -6,12 +6,12 @@ export const services = [
     badge: 'Drills & Form Tools',
     images: [
       {
-        src: '/images/services/service-stepdrill-group.png',
+        src: '/images/services/tmt-service-stepdrill.jpg',
         label: 'Step Drills & Multi-Step Tip'
       },
       {
-        src: '/images/services/service-drill-regrind.png',
-        label: 'Solid Carbide Coated Drill'
+        src: '/images/services/tmt-service-cutter-drill.jpg',
+        label: 'Coated Form Cutter & Drill'
       }
     ],
     summary: 'Precision CNC re-sharpening of 2-flute & 3-flute drills, step drills, and form tools with full point thinning and thin-film PVD recoating.',
@@ -30,11 +30,11 @@ export const services = [
     badge: 'End Mills',
     images: [
       {
-        src: '/images/services/service-endmill-regrind.png',
-        label: 'AlTiN Coated End Mill'
+        src: '/images/services/tmt-service-endmill.jpg',
+        label: 'Helical End Mill'
       },
       {
-        src: '/images/services/service-endmill-refluting.png',
+        src: '/images/services/tmt-service-reflute.jpg',
         label: 'OD Re-Fluted & Polished'
       }
     ],
