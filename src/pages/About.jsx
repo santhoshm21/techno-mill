@@ -1,7 +1,5 @@
-import React, { useState } from 'react';
+import React from 'react';
 import {
-  Play,
-  X,
   Award,
   Cpu,
   RefreshCw,
@@ -10,12 +8,10 @@ import {
 } from 'lucide-react';
 import { useDocumentTitle } from '../hooks/useDocumentTitle';
 import { useQuote } from '../context/QuoteContext';
-import HeroVisual from '../components/HeroVisual';
 
 export default function About({ embedded = false }) {
   useDocumentTitle('About Us | TECHNO MECH TOOLINGS (TMT)', !embedded);
   const { openQuoteModal } = useQuote();
-  const [videoModalOpen, setVideoModalOpen] = useState(false);
 
   const facilityHighlights = [
     {
@@ -142,43 +138,26 @@ export default function About({ embedded = false }) {
         </div>
 
         {/* =========================================================================
-            4. OVERLAPPING MEDIA SHOWCASE: Large Base Visual + Overlapping Video Card
+            4. OVERLAPPING MEDIA SHOWCASE: CNC Manufacturing Floor + Tooling Card
             ========================================================================= */}
         <div className="relative pb-10 sm:pb-16 lg:pb-24">
 
           {/* Large Main Base Image */}
-          <div className="w-full lg:w-[84%] rounded-3xl overflow-hidden shadow-xl border border-gray-100 bg-[#5FC8EE] aspect-[16/9] sm:aspect-[2/1] flex items-center justify-center relative">
+          <div className="w-full lg:w-[84%] rounded-3xl overflow-hidden shadow-xl border border-gray-200 bg-[#0B192C] aspect-[16/9] sm:aspect-[2/1] flex items-center justify-center relative">
             <img
-              src="/images/about/saacke-tooling-banner.png"
-              alt="SAACKE CNC-Grinding Center Model UW I F with 9-Tool Solid Carbide Cutting Tools Lineup"
-              className="w-full h-full object-contain p-4 sm:p-8 hover:scale-[1.01] transition-transform duration-500"
+              src="/images/about/about-cnc-showcase.jpg"
+              alt="Techno Mech Toolings 5-Axis CNC Grinding Manufacturing Bay"
+              className="w-full h-full object-cover hover:scale-[1.02] transition-transform duration-500"
             />
           </div>
 
-          {/* Overlapping Video / Action Card matching Template */}
+          {/* Overlapping Showcase Image Card */}
           <div className="relative lg:absolute lg:right-0 lg:bottom-0 w-full sm:w-[82%] lg:w-[46%] mt-6 lg:mt-0 rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border-2 sm:border-4 border-white bg-[#0B192C] aspect-[16/10] group">
             <img
-              src="/images/gallery/hero-cnc-machining.png"
-              alt="Precision CNC Grinding Video Preview"
-              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 filter brightness-90"
+              src="/images/hero-slider-endmills.jpg"
+              alt="TMT AlTiN Coated Solid Carbide End Mills Precision Array"
+              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
             />
-
-            {/* Dark Overlay & Centered Circular Play Button */}
-            <div className="absolute inset-0 bg-black/35 group-hover:bg-black/25 transition-colors flex items-center justify-center">
-              <button
-                onClick={() => setVideoModalOpen(true)}
-                className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-[#DC2626] hover:bg-[#B91C1C] text-white flex items-center justify-center shadow-2xl transition-all duration-300 transform group-hover:scale-110 cursor-pointer"
-                aria-label="Play 5-Axis Facility Video"
-              >
-                <Play className="w-7 h-7 sm:w-9 sm:h-9 fill-current ml-1" />
-              </button>
-            </div>
-
-            {/* Video Label Badge */}
-            <div className="absolute bottom-4 left-4 right-4 bg-black/60 backdrop-blur-md rounded-xl p-3 text-white pointer-events-none">
-              <p className="text-xs font-bold">SAACKE 5-Axis CNC Precision Video</p>
-              <p className="text-[11px] text-gray-300">Click to watch our sub-micron manufacturing &amp; metrology process</p>
-            </div>
           </div>
 
         </div>
@@ -312,57 +291,6 @@ export default function About({ embedded = false }) {
 
         </div>
       </section>
-
-      {/* =========================================================================
-          INTERACTIVE VIDEO PREVIEW MODAL
-          ========================================================================= */}
-      {videoModalOpen && (
-        <div className="fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-4">
-          <div
-            className="bg-[#0B192C] w-full max-w-3xl rounded-xl overflow-hidden shadow-2xl border border-[#1E3A8A] relative text-white"
-            onClick={(e) => e.stopPropagation()}
-          >
-            {/* Modal Header */}
-            <div className="flex items-center justify-between px-6 py-4 border-b border-[#1E3A8A]">
-              <div className="flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-[#DC2626] animate-pulse"></span>
-                <h3 className="font-bold text-sm">TECHNO MECH TOOLINGS • 5-Axis Precision Manufacturing Video</h3>
-              </div>
-              <button
-                onClick={() => setVideoModalOpen(false)}
-                className="text-gray-400 hover:text-white p-1 rounded cursor-pointer"
-              >
-                <X className="w-5 h-5" />
-              </button>
-            </div>
-
-            {/* Video Simulation Canvas / Player */}
-            <div className="aspect-video bg-[#06101E] flex flex-col items-center justify-center p-8 relative overflow-hidden">
-              <HeroVisual className="absolute inset-0 w-full h-full opacity-60" />
-              <div className="relative z-10 text-center space-y-3 max-w-md">
-                <div className="w-16 h-16 rounded-full bg-[#DC2626] text-white flex items-center justify-center mx-auto shadow-2xl animate-bounce">
-                  <Play className="w-8 h-8 fill-current ml-1" />
-                </div>
-                <h4 className="text-xl font-extrabold text-white">Advanced CNC Tool Grinding &amp; Metrology</h4>
-                <p className="text-xs text-gray-300">
-                  Witness how TMT transforms raw tungsten carbide sintered rods into sub-micron precision drills and end mills with 100% optical inspection.
-                </p>
-                <div className="pt-2">
-                  <button
-                    onClick={() => {
-                      setVideoModalOpen(false);
-                      openQuoteModal({ productName: 'Plant Visit & Video Inquiry' });
-                    }}
-                    className="bg-[#1D4ED8] text-white font-bold text-xs px-5 py-2 rounded-full cursor-pointer hover:bg-[#1E40AF] transition-colors"
-                  >
-                    Schedule Plant Audit / Virtual Tour &rarr;
-                  </button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      )}
 
     </div>
   );
