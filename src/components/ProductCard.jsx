@@ -7,7 +7,7 @@ export default function ProductCard({ product }) {
   const { openQuoteModal } = useQuote();
 
   return (
-    <div className="bg-white border border-[#E5E7EB] hover:border-[#2563EB] rounded-lg shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col group overflow-hidden relative">
+    <div className="bg-white border border-[#E5E7EB] hover:border-gray-300 rounded-lg shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col group overflow-hidden relative">
       
       {/* 1. ANGLE CORNER RIBBON */}
       {product.badge && (
@@ -23,14 +23,12 @@ export default function ProductCard({ product }) {
       {/* 2. PHOTO FRAME (Clean centered frame with genuine tool photo) */}
       <Link 
         to={`/products/${product.id}`}
-        className="h-44 sm:h-48 w-full bg-[#FFFFFF] p-4 flex items-center justify-center relative overflow-hidden group-hover:bg-[#EFF6FF] transition-colors"
+        className="h-44 sm:h-48 w-full bg-[#FFFFFF] p-4 flex items-center justify-center relative overflow-hidden transition-colors"
       >
         {product.image ? (
           <img 
             src={product.image} 
             alt={product.name} 
-            loading="lazy"
-            decoding="async"
             className="max-h-full max-w-full object-contain filter drop-shadow-sm group-hover:scale-110 transition-transform duration-300" 
           />
         ) : (
@@ -44,7 +42,7 @@ export default function ProductCard({ product }) {
       <div className="p-4 flex-1 flex flex-col justify-between border-t border-gray-100 bg-white">
         <div>
           {/* Product Name */}
-          <h3 className="font-bold text-sm text-[#0B192C] group-hover:text-[#1D4ED8] transition-colors line-clamp-1 mb-1.5">
+          <h3 className="font-bold text-sm text-[#0B192C] transition-colors line-clamp-1 mb-1.5">
             <Link to={`/products/${product.id}`}>{product.name}</Link>
           </h3>
 

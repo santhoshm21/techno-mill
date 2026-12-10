@@ -76,18 +76,16 @@ export default function HomeFeaturedProducts() {
           {filteredProducts.map((product) => (
             <div
               key={product.id}
-              className="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-xs hover:shadow-xl hover:border-[#2563EB] transition-all duration-300 flex flex-col group relative"
+              className="bg-white border border-gray-200 hover:border-gray-300 rounded-xl overflow-hidden shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col group relative"
             >
               {/* High Quality Product Image Container */}
               <Link
                 to={`/products/${product.id}`}
-                className="h-48 sm:h-52 w-full bg-[#FAFAFA] p-6 flex items-center justify-center relative overflow-hidden group-hover:bg-[#EFF6FF] transition-colors"
+                className="h-48 sm:h-52 w-full bg-white p-6 flex items-center justify-center relative overflow-hidden transition-colors"
               >
                 <img
                   src={product.image}
                   alt={product.name}
-                  loading="lazy"
-                  decoding="async"
                   className="max-h-full max-w-full object-contain filter drop-shadow-sm group-hover:scale-110 transition-transform duration-300"
                 />
               </Link>
@@ -95,7 +93,7 @@ export default function HomeFeaturedProducts() {
               {/* Product Info & Specs */}
               <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between border-t border-gray-100 bg-white">
                 <div>
-                  <h3 className="font-bold text-sm text-[#0B192C] group-hover:text-[#1D4ED8] transition-colors line-clamp-1 mb-1.5">
+                  <h3 className="font-bold text-sm text-[#0B192C] transition-colors line-clamp-1 mb-1.5">
                     <Link to={`/products/${product.id}`}>{product.name}</Link>
                   </h3>
 
