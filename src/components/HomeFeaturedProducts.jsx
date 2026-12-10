@@ -76,7 +76,7 @@ export default function HomeFeaturedProducts() {
           {filteredProducts.map((product) => (
             <div
               key={product.id}
-              className="bg-white border border-gray-200 hover:border-gray-300 rounded-xl overflow-hidden shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col group relative"
+              className="bg-white border border-gray-200 hover:border-[#2563EB] active:border-[#2563EB] focus-within:border-[#2563EB] rounded-xl overflow-hidden shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col group relative"
             >
               {/* High Quality Product Image Container */}
               <Link

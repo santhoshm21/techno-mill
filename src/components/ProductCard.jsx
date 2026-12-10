@@ -7,7 +7,7 @@ export default function ProductCard({ product }) {
   const { openQuoteModal } = useQuote();
 
   return (
-    <div className="bg-white border border-[#E5E7EB] hover:border-gray-300 rounded-lg shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col group overflow-hidden relative">
+    <div className="bg-white border border-[#E5E7EB] hover:border-[#2563EB] active:border-[#2563EB] focus-within:border-[#2563EB] rounded-lg shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col group overflow-hidden relative">
       
       {/* 1. ANGLE CORNER RIBBON */}
       {product.badge && (
