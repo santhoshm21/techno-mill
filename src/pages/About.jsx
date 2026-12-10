@@ -341,7 +341,7 @@ export default function About({ embedded = false }) {
                 className="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col justify-between group"
               >
                 {/* Photo Container */}
-                <div className="aspect-square bg-white flex items-center justify-center p-4 overflow-hidden">
+                <div className="w-full aspect-square bg-white flex items-center justify-center p-4 overflow-hidden">
                   <img
                     src={item.image}
                     alt={item.name}

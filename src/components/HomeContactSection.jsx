@@ -235,7 +235,7 @@ export default function HomeContactSection() {
 
           {/* Right Column: Tall Card with High-Res Visual & Floating Pill Badge */}
           <div className="lg:col-span-5 flex">
-            <div className="relative w-full h-full min-h-[300px] sm:min-h-[420px] lg:min-h-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm border border-gray-100 group select-none">
+            <div className="relative w-full h-[340px] sm:h-[440px] lg:h-full lg:min-h-[460px] rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm border border-gray-100 group select-none">
               
               {/* Leadership Executive Visual */}
               <img

@@ -95,7 +95,7 @@ export default function Facility({ embedded = false }) {
                       {mach.category}
                     </span>
 
-                    <div className="aspect-[16/10] bg-white rounded-xl flex items-center justify-center overflow-hidden mb-4">
+                    <div className="w-full aspect-[16/10] bg-white rounded-xl flex items-center justify-center overflow-hidden mb-4">
                       <img
                         src={mach.image}
                         alt={mach.name}
@@ -162,7 +162,7 @@ export default function Facility({ embedded = false }) {
                     {inst.category}
                   </span>
 
-                  <div className="aspect-[4/3] bg-white rounded-xl p-2 flex items-center justify-center overflow-hidden mb-3">
+                  <div className="w-full aspect-[4/3] bg-white rounded-xl p-2 flex items-center justify-center overflow-hidden mb-3">
                     <img
                       src={inst.image}
                       alt={inst.name}

@@ -74,14 +74,12 @@ export default function Clients({ embedded = false }) {
               key={`${item.id}-${idx}`}
               onClick={() => openQuoteModal({ productName: `Tooling for ${item.name} (${item.sector})` })}
               title={item.name}
-              className="w-44 sm:w-56 h-22 sm:h-28 bg-white p-3.5 flex items-center justify-center shrink-0 cursor-pointer select-none"
+              className="w-44 sm:w-56 h-24 sm:h-28 bg-white p-3.5 flex items-center justify-center shrink-0 cursor-pointer select-none"
             >
               <img
                 src={item.logo}
                 alt={item.name}
-                loading="lazy"
-                decoding="async"
-                className="max-h-12 sm:max-h-16 max-w-[145px] sm:max-w-[175px] object-contain filter contrast-105 select-none"
+                className="max-h-14 sm:max-h-16 max-w-[145px] sm:max-w-[175px] object-contain filter contrast-105 select-none"
                 onError={(e) => {
                   e.currentTarget.onerror = null;
                   e.currentTarget.style.display = 'none';
