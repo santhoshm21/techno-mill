@@ -8,16 +8,12 @@ export default function HomeKumoHero({ onOpenVideoModal }) {
 
   return (
     <section className="relative w-full min-h-[540px] sm:min-h-[600px] lg:min-h-[calc(100vh-4rem)] flex items-center bg-[#06101E] text-white overflow-hidden select-none">
-      {/* Background High-Res CNC Machining & 6 TMT Carbide Tools Photo */}
+      {/* Background High-Res CNC Machining & 6 TMT Carbide Tools Photo (Full Brightness) */}
       <img
         src="/images/hero-cnc-carbide-lineup.jpg"
         alt="TMT Precision Solid Carbide Cutting Tools & CNC Machining"
-        className="pointer-events-none absolute inset-0 w-full h-full object-cover object-[68%_center] sm:object-center"
+        className="pointer-events-none absolute inset-0 w-full h-full object-cover object-[68%_center] sm:object-center brightness-110"
       />
-
-      {/* Left-Side Dark Sapphire Readability Scrim (keeps right tools & spindle vivid) */}
-      <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#06101E]/95 via-[#06101E]/65 sm:via-[#06101E]/40 to-transparent" />
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#06101E]/75 to-transparent" />
 
       {/* Center-Top Floating Handwritten Tagline ("Engineered for Excellence" + Crimson Swoosh) */}
       <div className="pointer-events-none hidden md:flex flex-col items-start absolute top-[10%] lg:top-[12%] left-[51%] xl:left-[50%] -rotate-6 z-20">
