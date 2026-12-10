@@ -106,19 +106,23 @@ export default function HomeAccordionGallery() {
       <div className="max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-8">
         
         {/* Header: Professional Modern Content Style */}
-        <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-8 lg:mb-10 px-4">
+        <div className="text-center max-w-3xl mx-auto mb-5 sm:mb-8 lg:mb-10 px-4">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-[42px] font-black text-[#111827] tracking-tight leading-tight">
             World-Class Cutting Tools For Every Application
           </h2>
           <p className="text-xs sm:text-sm text-gray-500 mt-2.5 max-w-2xl mx-auto leading-relaxed font-normal">
             High-performance solid carbide drills, end mills, reamers, and custom form cutters ground to micron-level accuracy on 5-axis CNC grinding centers.
           </p>
+          <p className="sm:hidden text-[11px] font-semibold text-[#1D4ED8] mt-3 inline-flex items-center gap-1">
+            <span>Swipe or tap any tool category</span>
+            <ArrowRight className="w-3 h-3" />
+          </p>
         </div>
 
         {/* 9-Column Horizontal Strip Gallery (Horizontal swipe on mobile, expanding accordion on desktop) */}
         <div
           onMouseLeave={() => setHoveredIdx(null)}
-          className="flex flex-row gap-2 sm:gap-2.5 h-[270px] sm:h-[300px] md:h-[330px] lg:h-[350px] xl:h-[370px] w-full overflow-x-auto sm:overflow-hidden select-none pb-2 sm:pb-0 scrollbar-none snap-x"
+          className="flex flex-row gap-2.5 sm:gap-2.5 h-[280px] sm:h-[300px] md:h-[330px] lg:h-[350px] xl:h-[370px] w-full overflow-x-auto sm:overflow-hidden select-none pb-2 sm:pb-0 scrollbar-none snap-x snap-mandatory"
         >
           {panels.map((panel, idx) => {
             const isHovered = hoveredIdx === idx;
@@ -128,12 +132,12 @@ export default function HomeAccordionGallery() {
               <div
                 key={panel.id}
                 onMouseEnter={() => setHoveredIdx(idx)}
-                onClick={() => setHoveredIdx(idx)}
-                className={`relative overflow-hidden rounded-xs cursor-pointer transition-all duration-500 ease-out min-w-[145px] xs:min-w-[165px] sm:min-w-0 snap-start shrink-0 sm:shrink ${
+                onClick={() => setHoveredIdx((prev) => (prev === idx ? null : idx))}
+                className={`relative overflow-hidden rounded-lg sm:rounded-xs cursor-pointer transition-all duration-500 ease-out min-w-[220px] xs:min-w-[240px] sm:min-w-0 snap-center shrink-0 sm:shrink ${
                   isHovered
                     ? 'sm:flex-[3.5] lg:sm:flex-[4] shadow-xl z-10'
                     : isAnyHovered
-                    ? 'sm:flex-1 opacity-70 hover:opacity-100'
+                    ? 'sm:flex-1 sm:opacity-70 hover:opacity-100'
                     : 'sm:flex-1 opacity-100 shadow-xs'
                 }`}
               >
@@ -141,21 +145,50 @@ export default function HomeAccordionGallery() {
                 <img
                   src={panel.image}
                   alt={panel.title}
-                  loading="lazy"
-                  decoding="async"
                   className={`absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out ${
                     isHovered ? 'scale-105' : 'scale-100'
                   }`}
                 />
 
-                {/* Mobile Bottom Label (Visible on small screens for touch navigation) */}
-                <div className="sm:hidden absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/50 to-transparent p-3 pt-6 flex flex-col justify-end text-left pointer-events-none">
-                  <h3 className="text-xs font-bold text-white leading-tight line-clamp-1 drop-shadow-sm">
+                {/* Mobile Touch Overlay: Shows title normally, or full description + Discover More link when tapped */}
+                <div
+                  className={`sm:hidden absolute inset-0 p-3.5 flex flex-col justify-end items-start text-left transition-all duration-300 ${
+                    isHovered
+                      ? 'bg-gradient-to-t from-black/95 via-black/60 to-black/10'
+                      : 'bg-gradient-to-t from-black/85 via-black/30 to-transparent'
+                  }`}
+                >
+                  <span className="text-[10px] font-mono uppercase tracking-wider text-blue-200 font-semibold mb-0.5">
+                    {panel.tag}
+                  </span>
+                  <h3 className="text-sm font-bold text-white leading-tight drop-shadow-sm">
                     {panel.title}
                   </h3>
+                  {isHovered ? (
+                    <div className="mt-1.5 space-y-2">
+                      <p className="text-[11px] text-gray-200 line-clamp-3 leading-relaxed">
+                        {panel.desc}
+                      </p>
+                      <Link
+                        to={panel.link}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          handlePanelClick(e, panel.link);
+                        }}
+                        className="inline-flex items-center gap-1.5 bg-[#DC2626] hover:bg-[#B91C1C] text-white font-semibold text-[11px] px-3 py-1.5 rounded transition-colors"
+                      >
+                        <span>Discover More</span>
+                        <ArrowRight className="w-3 h-3" />
+                      </Link>
+                    </div>
+                  ) : (
+                    <span className="text-[10px] text-white/75 mt-1 font-medium">
+                      Tap for details &rarr;
+                    </span>
+                  )}
                 </div>
 
-                {/* Active Expanded State: Dark bottom gradient with Title, Description, and Outline Button */}
+                {/* Desktop Active Expanded State: Dark bottom gradient with Title, Description, and Outline Button */}
                 {isHovered && (
                   <div className="hidden sm:flex absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent p-4 sm:p-5 flex-col justify-end items-start text-left transition-opacity duration-300">
                     <h3 className="text-base sm:text-lg font-bold text-white leading-tight mb-1 drop-shadow-md">

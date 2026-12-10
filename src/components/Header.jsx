@@ -12,6 +12,7 @@ import { useQuote } from '../context/QuoteContext';
 
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [mobileProductsOpen, setMobileProductsOpen] = useState(false);
   const [productsDropdownOpen, setProductsDropdownOpen] = useState(false);
   const [servicesDropdownOpen, setServicesDropdownOpen] = useState(false);
 
@@ -93,8 +94,8 @@ export default function Header() {
       <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 gap-2 sm:gap-3">
           
-          {/* Left: TMT Brand Logo (strictly single-line, aligned properly on mobile) */}
-          <TMTLogo variant="light" className="shrink-0 translate-x-0 sm:-translate-x-4 lg:-translate-x-8 xl:-translate-x-12" />
+          {/* Left: TMT Brand Logo (strictly single-line, aligned cleanly on mobile & tablet) */}
+          <TMTLogo variant="light" className="shrink-0" />
 
           {/* Center: Navigation Links */}
           <nav className="hidden md:flex items-center space-x-1 lg:space-x-2 text-xs lg:text-sm font-semibold whitespace-nowrap shrink-0">
@@ -222,41 +223,68 @@ export default function Header() {
 
       {/* 3. MOBILE MENU DRAWER */}
       {mobileMenuOpen && (
-        <div className="md:hidden bg-[#0B192C] border-t border-blue-400/20 px-4 py-4 space-y-3">
+        <div className="md:hidden bg-[#0B192C] border-t border-blue-400/20 px-4 py-4 space-y-3 shadow-2xl max-h-[calc(100vh-4rem)] overflow-y-auto">
           {/* Links */}
-          <div className="divide-y divide-white/10 text-xs font-semibold text-blue-100">
+          <div className="divide-y divide-white/10 text-sm font-semibold text-blue-100">
             <Link
               to="/"
               onClick={() => setMobileMenuOpen(false)}
-              className={`block py-2.5 ${location.pathname === '/' ? 'text-white font-bold border-l-2 border-[#DC2626] pl-2' : 'hover:text-white'}`}
+              className={`block py-3 ${location.pathname === '/' ? 'text-white font-bold border-l-2 border-[#DC2626] pl-2.5' : 'hover:text-white'}`}
             >
               Home
             </Link>
             <Link
               to="/about"
               onClick={() => setMobileMenuOpen(false)}
-              className={`block py-2.5 ${location.pathname === '/about' ? 'text-white font-bold border-l-2 border-[#DC2626] pl-2' : 'hover:text-white'}`}
+              className={`block py-3 ${location.pathname === '/about' ? 'text-white font-bold border-l-2 border-[#DC2626] pl-2.5' : 'hover:text-white'}`}
             >
               About
             </Link>
-            <Link
-              to="/products"
-              onClick={() => setMobileMenuOpen(false)}
-              className={`block py-2.5 ${location.pathname.startsWith('/products') ? 'text-white font-bold border-l-2 border-[#DC2626] pl-2' : 'hover:text-white'}`}
-            >
-              Products
-            </Link>
+            <div className="py-1">
+              <div className="flex items-center justify-between">
+                <Link
+                  to="/products"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className={`flex-1 py-2.5 ${location.pathname.startsWith('/products') ? 'text-white font-bold border-l-2 border-[#DC2626] pl-2.5' : 'hover:text-white'}`}
+                >
+                  Products
+                </Link>
+                <button
+                  type="button"
+                  onClick={() => setMobileProductsOpen((prev) => !prev)}
+                  className="p-2.5 text-blue-200 hover:text-white rounded-md cursor-pointer"
+                  aria-label="Toggle product categories"
+                >
+                  <ChevronDown className={`w-4 h-4 transition-transform duration-200 ${mobileProductsOpen ? 'rotate-180' : ''}`} />
+                </button>
+              </div>
+              {mobileProductsOpen && (
+                <div className="pl-3 pb-2 space-y-1 border-l border-blue-400/30 ml-1">
+                  {categories.map((c) => (
+                    <Link
+                      key={c.id}
+                      to={`/products?category=${c.slug}`}
+                      onClick={() => setMobileMenuOpen(false)}
+                      className="flex items-center justify-between py-2 px-2 text-xs text-blue-200 hover:text-white rounded hover:bg-white/5"
+                    >
+                      <span>{c.name}</span>
+                      <span className="text-[10px] font-mono text-blue-300/80">{c.toolCount}</span>
+                    </Link>
+                  ))}
+                </div>
+              )}
+            </div>
             <Link
               to="/services"
               onClick={() => setMobileMenuOpen(false)}
-              className={`block py-2.5 ${location.pathname === '/services' ? 'text-white font-bold border-l-2 border-[#DC2626] pl-2' : 'hover:text-white'}`}
+              className={`block py-3 ${location.pathname === '/services' ? 'text-white font-bold border-l-2 border-[#DC2626] pl-2.5' : 'hover:text-white'}`}
             >
               Services
             </Link>
             <Link
               to="/#contact"
               onClick={(e) => scrollToSection(e, 'contact')}
-              className={`block py-2.5 ${activeSection === 'contact' ? 'text-white font-bold border-l-2 border-[#DC2626] pl-2' : 'hover:text-white'}`}
+              className={`block py-3 ${activeSection === 'contact' ? 'text-white font-bold border-l-2 border-[#DC2626] pl-2.5' : 'hover:text-white'}`}
             >
               Contact
             </Link>
@@ -266,10 +294,10 @@ export default function Header() {
           <div className="pt-2">
             <button
               onClick={() => { setMobileMenuOpen(false); openQuoteModal(); }}
-              className="w-full bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold text-xs py-2.5 rounded-md shadow-sm flex items-center justify-center gap-2"
+              className="w-full bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold text-sm py-3 rounded-lg shadow-sm flex items-center justify-center gap-2 cursor-pointer"
             >
               <span>Get a Quote</span>
-              <ArrowRight className="w-3.5 h-3.5" />
+              <ArrowRight className="w-4 h-4" />
             </button>
           </div>
         </div>

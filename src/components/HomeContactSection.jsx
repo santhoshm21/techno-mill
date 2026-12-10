@@ -105,7 +105,7 @@ export default function HomeContactSection() {
                       value={formData.name}
                       onChange={handleChange}
                       placeholder="Your full name"
-                      className="w-full bg-[#F4F4F6] border border-transparent focus:border-gray-300 focus:bg-white rounded-xl px-4 py-3 sm:py-3.5 text-xs sm:text-sm text-gray-800 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-gray-200 transition-all"
+                      className="w-full bg-[#F4F4F6] border border-transparent focus:border-gray-300 focus:bg-white rounded-xl px-4 py-3 sm:py-3.5 text-base sm:text-sm text-gray-800 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-gray-200 transition-all"
                     />
                   </div>
 
@@ -119,7 +119,7 @@ export default function HomeContactSection() {
                       value={formData.email}
                       onChange={handleChange}
                       placeholder="you@example.com"
-                      className="w-full bg-[#F4F4F6] border border-transparent focus:border-gray-300 focus:bg-white rounded-xl px-4 py-3 sm:py-3.5 text-xs sm:text-sm text-gray-800 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-gray-200 transition-all"
+                      className="w-full bg-[#F4F4F6] border border-transparent focus:border-gray-300 focus:bg-white rounded-xl px-4 py-3 sm:py-3.5 text-base sm:text-sm text-gray-800 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-gray-200 transition-all"
                     />
                   </div>
                 </div>
@@ -136,7 +136,7 @@ export default function HomeContactSection() {
                       value={formData.phone}
                       onChange={handleChange}
                       placeholder="+91 98765 43210"
-                      className="w-full bg-[#F4F4F6] border border-transparent focus:border-gray-300 focus:bg-white rounded-xl px-4 py-3 sm:py-3.5 text-xs sm:text-sm text-gray-800 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-gray-200 transition-all"
+                      className="w-full bg-[#F4F4F6] border border-transparent focus:border-gray-300 focus:bg-white rounded-xl px-4 py-3 sm:py-3.5 text-base sm:text-sm text-gray-800 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-gray-200 transition-all"
                     />
                   </div>
 
@@ -149,7 +149,7 @@ export default function HomeContactSection() {
                         name="toolingType"
                         value={formData.toolingType}
                         onChange={handleChange}
-                        className="w-full bg-[#F4F4F6] border border-transparent focus:border-gray-300 focus:bg-white rounded-xl px-4 py-3 sm:py-3.5 text-xs sm:text-sm text-gray-800 focus:outline-none focus:ring-2 focus:ring-gray-200 transition-all appearance-none pr-10 cursor-pointer"
+                        className="w-full bg-[#F4F4F6] border border-transparent focus:border-gray-300 focus:bg-white rounded-xl px-4 py-3 sm:py-3.5 text-base sm:text-sm text-gray-800 focus:outline-none focus:ring-2 focus:ring-gray-200 transition-all appearance-none pr-10 cursor-pointer"
                       >
                         <option value="" disabled>Choose your tooling...</option>
                         <option value="Solid Carbide Drills">Solid Carbide Drills (3xD – 30xD)</option>
@@ -177,7 +177,7 @@ export default function HomeContactSection() {
                         value={formData.preferredDate}
                         onChange={handleChange}
                         placeholder="dd/mm/yyyy"
-                        className="w-full bg-[#F4F4F6] border border-transparent focus:border-gray-300 focus:bg-white rounded-xl px-4 py-3 sm:py-3.5 text-xs sm:text-sm text-gray-800 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-gray-200 transition-all pr-10"
+                        className="w-full bg-[#F4F4F6] border border-transparent focus:border-gray-300 focus:bg-white rounded-xl px-4 py-3 sm:py-3.5 text-base sm:text-sm text-gray-800 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-gray-200 transition-all pr-10"
                       />
                       <Calendar className="w-4 h-4 text-gray-400 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
                     </div>
@@ -193,7 +193,7 @@ export default function HomeContactSection() {
                       value={formData.quantity}
                       onChange={handleChange}
                       placeholder="e.g. 10 – 50 pcs"
-                      className="w-full bg-[#F4F4F6] border border-transparent focus:border-gray-300 focus:bg-white rounded-xl px-4 py-3 sm:py-3.5 text-xs sm:text-sm text-gray-800 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-gray-200 transition-all"
+                      className="w-full bg-[#F4F4F6] border border-transparent focus:border-gray-300 focus:bg-white rounded-xl px-4 py-3 sm:py-3.5 text-base sm:text-sm text-gray-800 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-gray-200 transition-all"
                     />
                   </div>
                 </div>
@@ -209,7 +209,7 @@ export default function HomeContactSection() {
                     onChange={handleChange}
                     rows={4}
                     placeholder="Anything else we should know?"
-                    className="w-full bg-[#F4F4F6] border border-transparent focus:border-gray-300 focus:bg-white rounded-2xl p-4 text-xs sm:text-sm text-gray-800 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-gray-200 resize-none transition-all"
+                    className="w-full bg-[#F4F4F6] border border-transparent focus:border-gray-300 focus:bg-white rounded-2xl p-4 text-base sm:text-sm text-gray-800 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-gray-200 resize-none transition-all"
                   ></textarea>
                 </div>
 
@@ -241,8 +241,6 @@ export default function HomeContactSection() {
               <img
                 src="/images/contact/s-murugan-contact.jpg"
                 alt="S. Murugan — Managing Director, TECHNO MECH TOOLINGS (TMT)"
-                loading="lazy"
-                decoding="async"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
               />
 

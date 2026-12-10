@@ -55,12 +55,12 @@ export default function HomeFeaturedProducts() {
         </div>
 
         {/* Category Filter Pills */}
-        <div className="flex items-center gap-2 overflow-x-auto pb-3 mb-8 no-scrollbar select-none">
+        <div className="flex items-center gap-2 overflow-x-auto pb-3 mb-6 sm:mb-8 no-scrollbar select-none">
           {categories.map((cat) => (
             <button
               key={cat.id}
               onClick={() => setActiveCategory(cat.id)}
-              className={`text-xs font-bold px-4 py-2 rounded-full transition-all shrink-0 cursor-pointer ${
+              className={`text-xs font-bold px-4 py-2.5 rounded-full transition-all shrink-0 cursor-pointer ${
                 activeCategory === cat.id
                   ? 'bg-[#1D4ED8] text-white shadow-sm'
                   : 'bg-white text-gray-600 hover:text-[#1D4ED8] border border-gray-200 hover:border-blue-300'
@@ -72,7 +72,7 @@ export default function HomeFeaturedProducts() {
         </div>
 
         {/* Products Grid (8 High Quality Products) */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
           {filteredProducts.map((product) => (
             <div
               key={product.id}
@@ -106,7 +106,7 @@ export default function HomeFeaturedProducts() {
                 <div className="pt-3 border-t border-gray-100 grid grid-cols-2 gap-2">
                   <Link
                     to={`/products/${product.id}`}
-                    className="text-center py-2 px-2 text-xs font-bold text-gray-700 bg-white border border-gray-200 hover:bg-gray-50 hover:border-gray-300 rounded-md transition-colors flex items-center justify-center gap-1 shadow-2xs"
+                    className="text-center py-2.5 px-2 text-xs font-bold text-gray-700 bg-white border border-gray-200 hover:bg-gray-50 hover:border-gray-300 rounded-md transition-colors flex items-center justify-center gap-1 shadow-2xs"
                   >
                     <span>View Specs</span>
                     <ArrowRight className="w-3 h-3 text-gray-400" />
@@ -114,7 +114,7 @@ export default function HomeFeaturedProducts() {
 
                   <button
                     onClick={() => openQuoteModal({ productName: product.name, sku: product.sku })}
-                    className="text-center py-2 px-2 text-xs font-black text-white bg-[#DC2626] hover:bg-[#B91C1C] rounded-md transition-all flex items-center justify-center gap-1 shadow-sm transform active:scale-95 cursor-pointer"
+                    className="text-center py-2.5 px-2 text-xs font-black text-white bg-[#DC2626] hover:bg-[#B91C1C] rounded-md transition-all flex items-center justify-center gap-1 shadow-sm transform active:scale-95 cursor-pointer"
                   >
                     <FileText className="w-3 h-3" />
                     <span>Get Quote</span>

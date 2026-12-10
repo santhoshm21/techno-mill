@@ -183,11 +183,11 @@ export default function Products({ embedded = false }) {
       )}
 
       {/* 3. MAIN CATALOGUE LAYOUT (Left Sidebar + Right 3-Col Grid from Image 5) */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10">
-        <div className="grid grid-cols-1 lg:grid-cols-4 gap-8 items-start">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 sm:pt-10">
+        <div className="grid grid-cols-1 lg:grid-cols-4 gap-6 lg:gap-8 items-start">
           
-          {/* LEFT SIDEBAR (Search, Filter by Diameter, Categories, Featured Tools) */}
-          <div className="lg:col-span-1 space-y-6">
+          {/* LEFT SIDEBAR (Search, Mobile 1-Tap Category Pills, Desktop Full Sidebar) */}
+          <div className="lg:col-span-1 space-y-4 lg:space-y-6">
             
             {/* Search Input Box (Image 5 Top Left) */}
             <div className="bg-white border border-[#E5E7EB] rounded-lg p-3 shadow-xs">
@@ -200,11 +200,11 @@ export default function Products({ embedded = false }) {
                     setSearchQuery(e.target.value);
                     setCurrentPage(1);
                   }}
-                  className="w-full bg-[#F9FAFB] border border-gray-200 rounded-l-md px-3 py-2 text-xs text-gray-800 placeholder-gray-400 focus:outline-none focus:border-[#1D4ED8]"
+                  className="w-full bg-[#F9FAFB] border border-gray-200 rounded-l-md px-3 py-2 text-base sm:text-xs text-gray-800 placeholder-gray-400 focus:outline-none focus:border-[#1D4ED8]"
                 />
                 <button
                   type="submit"
-                  className="bg-[#1D4ED8] hover:bg-[#1E40AF] text-white px-3.5 py-2 rounded-r-md border border-[#1D4ED8] flex items-center justify-center transition-colors shrink-0"
+                  className="bg-[#1D4ED8] hover:bg-[#1E40AF] text-white px-3.5 py-2.5 sm:py-2 rounded-r-md border border-[#1D4ED8] flex items-center justify-center transition-colors shrink-0"
                   aria-label="Search"
                 >
                   <Search className="w-4 h-4" />
@@ -212,11 +212,42 @@ export default function Products({ embedded = false }) {
               </form>
             </div>
 
-            {/* Category Sidebar Component */}
-            <CategorySidebar 
-              activeCategory={currentCategorySlug} 
-              onSelectCategory={handleCategoryChange} 
-            />
+            {/* Mobile Horizontal Category Filter Pills (Fast thumb navigation) */}
+            <div className="lg:hidden flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 select-none">
+              <button
+                type="button"
+                onClick={() => handleCategoryChange('all')}
+                className={`text-xs font-bold px-3.5 py-2 rounded-full shrink-0 transition-colors cursor-pointer ${
+                  currentCategorySlug === 'all'
+                    ? 'bg-[#1D4ED8] text-white shadow-xs'
+                    : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+                }`}
+              >
+                All Tools
+              </button>
+              {categories.map((cat) => (
+                <button
+                  key={cat.id}
+                  type="button"
+                  onClick={() => handleCategoryChange(cat.slug)}
+                  className={`text-xs font-bold px-3.5 py-2 rounded-full shrink-0 transition-colors cursor-pointer ${
+                    currentCategorySlug === cat.slug
+                      ? 'bg-[#1D4ED8] text-white shadow-xs'
+                      : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+                  }`}
+                >
+                  {cat.shortName || cat.name}
+                </button>
+              ))}
+            </div>
+
+            {/* Category Sidebar Component (Desktop) */}
+            <div className="hidden lg:block">
+              <CategorySidebar 
+                activeCategory={currentCategorySlug} 
+                onSelectCategory={handleCategoryChange} 
+              />
+            </div>
 
           </div>
 
@@ -246,7 +277,7 @@ export default function Products({ embedded = false }) {
                 <select
                   value={sortBy}
                   onChange={(e) => setSortBy(e.target.value)}
-                  className="bg-[#F9FAFB] border border-gray-300 rounded px-2.5 py-1.5 text-xs text-gray-800 font-medium focus:outline-none focus:border-[#1D4ED8] font-['Inter',_sans-serif]"
+                  className="bg-[#F9FAFB] border border-gray-300 rounded px-2.5 py-1.5 text-base sm:text-xs text-gray-800 font-medium focus:outline-none focus:border-[#1D4ED8] font-['Inter',_sans-serif]"
                 >
                   <option value="default">Default sorting</option>
                   <option value="name-asc">Sort by name: A to Z</option>

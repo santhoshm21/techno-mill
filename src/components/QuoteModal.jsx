@@ -70,18 +70,18 @@ export default function QuoteModal() {
 
   return (
     <div 
-      className="fixed inset-0 z-50 overflow-y-auto bg-black/60 backdrop-blur-xs flex items-center justify-center p-4 animate-in fade-in duration-200"
+      className="fixed inset-0 z-50 overflow-y-auto bg-black/60 backdrop-blur-xs flex items-start sm:items-center justify-center py-6 px-3 sm:p-4 animate-in fade-in duration-200"
       onClick={closeQuoteModal}
     >
       <div 
-        className="relative bg-white w-full max-w-lg rounded-2xl shadow-2xl border border-gray-100 overflow-hidden"
+        className="relative bg-white w-full max-w-lg max-h-[90vh] overflow-y-auto rounded-2xl shadow-2xl border border-gray-100"
         onClick={(e) => e.stopPropagation()}
       >
         
         {/* Simple & Clean Header */}
-        <div className="px-6 pt-6 pb-4 flex items-center justify-between border-b border-gray-100">
+        <div className="px-5 sm:px-6 pt-5 sm:pt-6 pb-4 flex items-center justify-between border-b border-gray-100 sticky top-0 bg-white z-10">
           <div>
-            <h3 className="text-xl font-bold text-gray-900 tracking-tight">
+            <h3 className="text-lg sm:text-xl font-bold text-gray-900 tracking-tight">
               Request a Quick Quote
             </h3>
             <p className="text-xs text-gray-500 mt-0.5">
@@ -90,7 +90,7 @@ export default function QuoteModal() {
           </div>
           <button
             onClick={closeQuoteModal}
-            className="w-8 h-8 rounded-full bg-gray-100 hover:bg-gray-200 text-gray-500 hover:text-gray-800 flex items-center justify-center transition-colors cursor-pointer"
+            className="w-9 h-9 rounded-full bg-gray-100 hover:bg-gray-200 text-gray-500 hover:text-gray-800 flex items-center justify-center transition-colors cursor-pointer shrink-0"
             aria-label="Close"
           >
             <X className="w-4 h-4" />
@@ -98,7 +98,7 @@ export default function QuoteModal() {
         </div>
 
         {/* Modal Body */}
-        <div className="p-6">
+        <div className="p-5 sm:p-6">
           {isSubmitted ? (
             <div className="py-6 text-center space-y-3">
               <div className="w-14 h-14 bg-emerald-50 text-emerald-600 rounded-full flex items-center justify-center mx-auto border border-emerald-100">
@@ -131,7 +131,7 @@ export default function QuoteModal() {
                     value={formData.name}
                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                     placeholder="e.g. Rajesh Kumar"
-                    className={`w-full bg-gray-50/70 border rounded-lg px-3.5 py-2.5 text-xs text-gray-900 placeholder-gray-400 focus:outline-none focus:bg-white transition-all ${
+                    className={`w-full bg-gray-50/70 border rounded-lg px-3.5 py-2.5 text-base sm:text-xs text-gray-900 placeholder-gray-400 focus:outline-none focus:bg-white transition-all ${
                       errors.name ? 'border-red-400' : 'border-gray-200 focus:border-[#1D4ED8] focus:ring-1 focus:ring-[#1D4ED8]'
                     }`}
                   />
@@ -147,7 +147,7 @@ export default function QuoteModal() {
                     value={formData.email}
                     onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                     placeholder="name@company.com"
-                    className={`w-full bg-gray-50/70 border rounded-lg px-3.5 py-2.5 text-xs text-gray-900 placeholder-gray-400 focus:outline-none focus:bg-white transition-all ${
+                    className={`w-full bg-gray-50/70 border rounded-lg px-3.5 py-2.5 text-base sm:text-xs text-gray-900 placeholder-gray-400 focus:outline-none focus:bg-white transition-all ${
                       errors.email ? 'border-red-400' : 'border-gray-200 focus:border-[#1D4ED8] focus:ring-1 focus:ring-[#1D4ED8]'
                     }`}
                   />
@@ -166,7 +166,7 @@ export default function QuoteModal() {
                     value={formData.phone}
                     onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                     placeholder="+91 98765 43210"
-                    className="w-full bg-gray-50/70 border border-gray-200 rounded-lg px-3.5 py-2.5 text-xs text-gray-900 placeholder-gray-400 focus:outline-none focus:bg-white focus:border-[#1D4ED8] focus:ring-1 focus:ring-[#1D4ED8] transition-all"
+                    className="w-full bg-gray-50/70 border border-gray-200 rounded-lg px-3.5 py-2.5 text-base sm:text-xs text-gray-900 placeholder-gray-400 focus:outline-none focus:bg-white focus:border-[#1D4ED8] focus:ring-1 focus:ring-[#1D4ED8] transition-all"
                   />
                 </div>
 
@@ -179,7 +179,7 @@ export default function QuoteModal() {
                     value={formData.company}
                     onChange={(e) => setFormData({ ...formData, company: e.target.value })}
                     placeholder="e.g. Precision Tools Ltd."
-                    className="w-full bg-gray-50/70 border border-gray-200 rounded-lg px-3.5 py-2.5 text-xs text-gray-900 placeholder-gray-400 focus:outline-none focus:bg-white focus:border-[#1D4ED8] focus:ring-1 focus:ring-[#1D4ED8] transition-all"
+                    className="w-full bg-gray-50/70 border border-gray-200 rounded-lg px-3.5 py-2.5 text-base sm:text-xs text-gray-900 placeholder-gray-400 focus:outline-none focus:bg-white focus:border-[#1D4ED8] focus:ring-1 focus:ring-[#1D4ED8] transition-all"
                   />
                 </div>
               </div>
@@ -194,7 +194,7 @@ export default function QuoteModal() {
                   value={formData.toolName}
                   onChange={(e) => setFormData({ ...formData, toolName: e.target.value })}
                   placeholder="e.g. Solid Carbide Two-Step Drill or Blueprint tool"
-                  className="w-full bg-gray-50/70 border border-gray-200 rounded-lg px-3.5 py-2.5 text-xs text-gray-900 placeholder-gray-400 focus:outline-none focus:bg-white focus:border-[#1D4ED8] focus:ring-1 focus:ring-[#1D4ED8] transition-all font-medium"
+                  className="w-full bg-gray-50/70 border border-gray-200 rounded-lg px-3.5 py-2.5 text-base sm:text-xs text-gray-900 placeholder-gray-400 focus:outline-none focus:bg-white focus:border-[#1D4ED8] focus:ring-1 focus:ring-[#1D4ED8] transition-all font-medium"
                 />
               </div>
 
@@ -208,7 +208,7 @@ export default function QuoteModal() {
                   value={formData.message}
                   onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                   placeholder="Specify quantity, diameters, workpiece material, or any custom specifications..."
-                  className="w-full bg-gray-50/70 border border-gray-200 rounded-lg px-3.5 py-2 text-xs text-gray-900 placeholder-gray-400 focus:outline-none focus:bg-white focus:border-[#1D4ED8] focus:ring-1 focus:ring-[#1D4ED8] transition-all resize-none"
+                  className="w-full bg-gray-50/70 border border-gray-200 rounded-lg px-3.5 py-2 text-base sm:text-xs text-gray-900 placeholder-gray-400 focus:outline-none focus:bg-white focus:border-[#1D4ED8] focus:ring-1 focus:ring-[#1D4ED8] transition-all resize-none"
                 ></textarea>
               </div>
 
@@ -216,7 +216,7 @@ export default function QuoteModal() {
               <div className="pt-2">
                 <button
                   type="submit"
-                  className="w-full bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold text-xs py-3 rounded-lg flex items-center justify-center gap-2 shadow-sm transition-all transform active:scale-[0.99] cursor-pointer"
+                  className="w-full bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold text-sm sm:text-xs py-3.5 sm:py-3 rounded-lg flex items-center justify-center gap-2 shadow-sm transition-all transform active:scale-[0.99] cursor-pointer"
                 >
                   <Send className="w-3.5 h-3.5" />
                   <span>Submit Quote Request</span>
