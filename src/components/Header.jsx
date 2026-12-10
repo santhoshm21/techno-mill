@@ -147,10 +147,10 @@ export default function Header() {
             {/* Home */}
             <Link
               to="/"
-              className={`whitespace-nowrap px-3 py-2 border-b-2 rounded-t-md transition-all cursor-pointer ${
+              className={`whitespace-nowrap px-3 py-2 rounded-md transition-all cursor-pointer ${
                 location.pathname === '/'
-                  ? 'border-[#DC2626] bg-white/15 text-white font-bold'
-                  : 'border-transparent text-blue-100 hover:text-white hover:bg-white/10'
+                  ? 'bg-white/20 text-white font-bold'
+                  : 'text-blue-100 hover:text-white hover:bg-white/10'
               }`}
             >
               Home
@@ -159,10 +159,10 @@ export default function Header() {
             {/* About */}
             <Link
               to="/about"
-              className={`whitespace-nowrap px-3 py-2 border-b-2 rounded-t-md transition-all cursor-pointer ${
+              className={`whitespace-nowrap px-3 py-2 rounded-md transition-all cursor-pointer ${
                 location.pathname === '/about'
-                  ? 'border-[#DC2626] bg-white/15 text-white font-bold'
-                  : 'border-transparent text-blue-100 hover:text-white hover:bg-white/10'
+                  ? 'bg-white/20 text-white font-bold'
+                  : 'text-blue-100 hover:text-white hover:bg-white/10'
               }`}
             >
               About
@@ -177,10 +177,10 @@ export default function Header() {
             >
               <Link
                 to="/products"
-                className={`whitespace-nowrap flex items-center gap-0.5 px-3 py-2 border-b-2 rounded-t-md transition-all cursor-pointer ${
+                className={`whitespace-nowrap flex items-center gap-0.5 px-3 py-2 rounded-md transition-all cursor-pointer ${
                   location.pathname.startsWith('/products')
-                    ? 'border-[#DC2626] bg-white/15 text-white font-bold'
-                    : 'border-transparent text-blue-100 hover:text-white hover:bg-white/10'
+                    ? 'bg-white/20 text-white font-bold'
+                    : 'text-blue-100 hover:text-white hover:bg-white/10'
                 }`}
               >
                 <span>Products</span>
@@ -219,10 +219,10 @@ export default function Header() {
             {/* Services */}
             <Link
               to="/services"
-              className={`whitespace-nowrap px-3 py-2 border-b-2 rounded-t-md transition-all cursor-pointer ${
+              className={`whitespace-nowrap px-3 py-2 rounded-md transition-all cursor-pointer ${
                 location.pathname === '/services'
-                  ? 'border-[#DC2626] bg-white/15 text-white font-bold'
-                  : 'border-transparent text-blue-100 hover:text-white hover:bg-white/10'
+                  ? 'bg-white/20 text-white font-bold'
+                  : 'text-blue-100 hover:text-white hover:bg-white/10'
               }`}
             >
               Services
@@ -232,10 +232,10 @@ export default function Header() {
             <Link
               to="/#contact"
               onClick={(e) => scrollToSection(e, 'contact')}
-              className={`whitespace-nowrap px-3 py-2 border-b-2 rounded-t-md transition-all cursor-pointer ${
+              className={`whitespace-nowrap px-3 py-2 rounded-md transition-all cursor-pointer ${
                 activeSection === 'contact' || (location.pathname === '/' && location.hash === '#contact')
-                  ? 'border-[#DC2626] bg-white/15 text-white font-bold'
-                  : 'border-transparent text-blue-100 hover:text-white hover:bg-white/10'
+                  ? 'bg-white/20 text-white font-bold'
+                  : 'text-blue-100 hover:text-white hover:bg-white/10'
               }`}
             >
               Contact
