@@ -1,183 +1,229 @@
-import React, { useState, useEffect } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight } from 'lucide-react';
+import {
+  ArrowRight,
+  Settings,
+  Gem,
+  ShieldCheck,
+  Users,
+  Eye,
+  PhoneCall
+} from 'lucide-react';
 import { useQuote } from '../context/QuoteContext';
 
 export default function HomeKumoHero() {
   const { openQuoteModal } = useQuote();
-  const [currentSlide, setCurrentSlide] = useState(0);
 
-  const slides = [
+  const features = [
     {
-      id: 'precision-tooling',
-      tag: '5-Axis Precision',
-      line1: 'Precision Tooling',
-      line2: 'with Accuracy &',
-      line3: 'Reliability',
-      description:
-        'Custom solid carbide form cutters, drills, and end mills engineered on German SAACKE and WIDMA CNC grinding centers for consistent micron tolerance.',
-      image: '/images/hero-cutouts/hero-tool-1.png',
-      link: '/products',
-      quoteSubject: 'Solid Carbide Cutting Tools',
+      icon: Settings,
+      title: 'COMPLETE TOOL RANGE',
+      subtitle: 'Standard & Special Tools',
     },
     {
-      id: 'end-mills',
-      tag: 'Variable Pitch Flutes',
-      line1: 'High-Feed Solid',
-      line2: 'Carbide End Mills',
-      line3: '& Cutters',
-      description:
-        'Vibration-damping helical geometry built for aggressive metal removal, smooth chip evacuation, and mirror surface finishes.',
-      image: '/images/hero-cutouts/hero-tool-2.png',
-      link: '/products?category=carbide-end-mills',
-      quoteSubject: 'Solid Carbide End Mills',
+      icon: Gem,
+      title: 'PRECISION MANUFACTURING',
+      subtitle: 'Advanced CNC Technology',
     },
     {
-      id: 'step-drills',
-      tag: 'Single-Pass Bore',
-      line1: 'Sub-Micron',
-      line2: 'Multi-Step',
-      line3: 'Carbide Drills',
-      description:
-        'Through-coolant copper and AlTiN coated step drills combining multiple bore diameters and chamfers into one rigid cycle.',
-      image: '/images/hero-cutouts/hero-tool-3.png',
-      link: '/products?category=carbide-drills',
-      quoteSubject: 'Solid Carbide Step Drills',
+      icon: ShieldCheck,
+      title: 'ASSURED QUALITY',
+      subtitle: 'Inspection & Measurement',
     },
     {
-      id: 'regrinding',
-      tag: 'OEM Geometry',
-      line1: '5-Axis CNC',
-      line2: 'Tool Regrinding',
-      line3: '& Coating',
-      description:
-        'Precision flute restoration, controlled edge micro-honing, and thin-film PVD recoating delivering up to 60% tooling cost savings.',
-      image: '/images/hero-cutouts/hero-tool-4.png',
-      link: '/services',
-      quoteSubject: '5-Axis CNC Tool Regrinding & Coating',
+      icon: Users,
+      title: 'CUSTOMER FOCUSED',
+      subtitle: 'Solutions for Your Needs',
     },
   ];
 
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setCurrentSlide((prev) => (prev + 1) % slides.length);
-    }, 6500);
-    return () => clearInterval(timer);
-  }, [slides.length]);
-
-  const slide = slides[currentSlide];
-
   return (
-    <section className="relative w-full min-h-[calc(100vh-4rem)] flex flex-col justify-center bg-[#0F2859] text-white select-none">
-      {/* Inner Background Wrapper with Clean Overflow Clipping */}
-      <div className="pointer-events-none absolute inset-0 overflow-hidden">
-        {/* Subtle High-Res CNC Tooling Background Photo Layered Inside Royal Blue */}
+    <div className="w-full select-none">
+      {/* =======================================================================
+          1. FULL-BLEED INDUSTRIAL HERO BANNER (Sapphire Navy + Upright TMT Tools)
+         ======================================================================= */}
+      <section className="relative w-full min-h-[470px] sm:min-h-[520px] lg:min-h-[560px] bg-[#071426] text-white overflow-hidden flex items-center">
+        {/* Background Studio Tool Lineup + 5-Axis Spindle */}
         <img
-          src="/images/scroll-stages/stage-4-geometry.jpg"
-          alt=""
-          aria-hidden="true"
-          className="w-full h-full object-cover object-center opacity-35 mix-blend-luminosity"
+          src="/images/hero-tmt-bench.jpg"
+          alt="TMT Solid Carbide Cutting Tools & 5-Axis CNC Machining Center"
+          className="absolute inset-0 w-full h-full object-cover object-[72%_center] sm:object-center"
         />
 
-        {/* Rich Royal Blue Translucent Wash Overlay */}
-        <div className="absolute inset-0 bg-gradient-to-br from-[#1D4ED8]/80 via-[#1E3A8A]/75 to-[#0B192C]/88" />
+        {/* Directional Dark Navy Gradient for Crisp Typography Contrast */}
+        <div className="absolute inset-0 bg-gradient-to-r from-[#071426]/95 via-[#071426]/65 sm:via-[#071426]/45 to-[#071426]/35 pointer-events-none" />
+        <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#071426]/70 to-transparent pointer-events-none" />
 
-        {/* Studio Ambient Glow Behind Cutting Tool (Right) */}
-        <div
-          className="absolute -top-20 right-0 w-[620px] h-[620px] rounded-full opacity-55"
-          style={{
-            background:
-              'radial-gradient(circle, rgba(96,165,250,0.45) 0%, rgba(29,78,216,0) 70%)',
-          }}
-        />
-      </div>
+        {/* Inner Hero Content */}
+        <div className="relative z-10 max-w-[1360px] mx-auto w-full px-5 sm:px-10 lg:px-14 py-12 sm:py-16">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
 
-      {/* Main Content Container */}
-      <div className="relative z-10 max-w-[1320px] mx-auto w-full px-5 sm:px-10 lg:px-16 pt-10 sm:pt-14 lg:pt-16 pb-24 sm:pb-28 lg:pb-32">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-10 items-center">
+            {/* Left Column: Main Headline + Rule + Description + Crimson CTA */}
+            <div className="lg:col-span-6 space-y-4 text-left max-w-xl">
+              <div className="space-y-1">
+                <p className="text-xl sm:text-2xl lg:text-[28px] font-extrabold text-white tracking-tight uppercase leading-none drop-shadow-sm">
+                  PRECISION
+                </p>
+                <h1 className="text-3xl xs:text-4xl sm:text-5xl lg:text-[50px] font-black text-white tracking-tight uppercase leading-[1.03] drop-shadow-md">
+                  CARBIDE TOOLS
+                </h1>
+                <p className="text-sm sm:text-base lg:text-lg font-bold text-blue-100 tracking-wider uppercase pt-1">
+                  FOR A BETTER TOMORROW
+                </p>
+              </div>
 
-          {/* Left Column: Small Crimson Badge + Bold 3-Line Display Heading + Description + Dark Pill CTA */}
-          <div className="md:col-span-6 lg:col-span-6 space-y-4 sm:space-y-5 text-left">
-            <span className="inline-flex items-center gap-2 bg-[#DC2626] text-white text-[11px] font-bold uppercase tracking-wider px-3.5 py-1 rounded-full shadow-sm">
-              {slide.tag}
-            </span>
+              {/* Thin Crimson Accent Divider */}
+              <div className="w-12 h-0.5 bg-[#DC2626]" />
 
-            <h1 className="font-black text-3xl xs:text-4xl sm:text-5xl lg:text-[54px] tracking-tight text-white leading-[1.08] drop-shadow-xs">
-              <span className="block">{slide.line1}</span>
-              <span className="block">{slide.line2}</span>
-              <span className="block text-blue-100">{slide.line3}</span>
-            </h1>
+              <p className="text-xs sm:text-sm text-gray-200 max-w-md leading-relaxed font-normal drop-shadow-xs">
+                Specialist in Tool Design, Application, Manufacturing &amp; Re-Sharpening of Carbide Cutting Tools.
+              </p>
 
-            <p className="text-xs sm:text-sm text-blue-100/90 max-w-md leading-relaxed font-normal">
-              {slide.description}
-            </p>
+              {/* Action Buttons */}
+              <div className="pt-2 flex flex-col items-start gap-3">
+                <Link
+                  to="/products"
+                  className="bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold text-xs uppercase tracking-wider px-6 py-3 rounded-xs shadow-[0_10px_25px_rgba(220,38,38,0.4)] transition-all duration-300 inline-flex items-center gap-2.5 transform hover:-translate-y-0.5"
+                >
+                  <span>EXPLORE OUR TOOLS</span>
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
 
-            {/* Primary Rounded Dark Pill CTA + Secondary Quote Trigger */}
-            <div className="pt-2 flex flex-wrap items-center gap-3.5">
-              <Link
-                to={slide.link}
-                className="inline-flex items-center gap-2 bg-[#0B192C] hover:bg-[#DC2626] text-white font-bold text-xs sm:text-sm px-8 py-3.5 rounded-full shadow-[0_12px_28px_rgba(6,16,30,0.45)] transition-all duration-300 transform hover:-translate-y-0.5 active:scale-95"
-              >
-                <span>Explore Tools</span>
-                <ArrowRight className="w-4 h-4" />
-              </Link>
-
-              <button
-                onClick={() => openQuoteModal({ productName: slide.quoteSubject })}
-                className="inline-flex items-center justify-center border border-white/40 hover:border-white bg-white/10 hover:bg-white/20 text-white font-semibold text-xs sm:text-sm px-6 py-3.5 rounded-full backdrop-blur-xs transition-all cursor-pointer"
-              >
-                Get a Quote
-              </button>
+                <button
+                  onClick={() => openQuoteModal({ productName: 'Precision Solid Carbide Tooling' })}
+                  className="inline-flex items-center gap-2.5 text-xs font-bold uppercase tracking-wider text-white/90 hover:text-white transition-colors cursor-pointer group pt-0.5"
+                >
+                  <span className="w-7 h-7 rounded-full border border-white/60 group-hover:border-[#DC2626] group-hover:bg-[#DC2626] flex items-center justify-center transition-colors">
+                    <PhoneCall className="w-3.5 h-3.5" />
+                  </span>
+                  <span>REQUEST TECHNICAL QUOTE</span>
+                </button>
+              </div>
             </div>
 
-            {/* Clean Slide Selector Dots */}
-            <div className="pt-3 flex items-center gap-2">
-              {slides.map((s, idx) => (
-                <button
-                  key={s.id}
-                  onClick={() => setCurrentSlide(idx)}
-                  aria-label={`Select ${s.tag}`}
-                  className={`h-2 rounded-full transition-all duration-300 cursor-pointer ${
-                    idx === currentSlide
-                      ? 'w-7 bg-[#DC2626]'
-                      : 'w-2 bg-white/35 hover:bg-white/70'
-                  }`}
-                />
-              ))}
+            {/* Right / Center Accent Script + Productivity Callouts */}
+            <div className="hidden lg:flex lg:col-span-6 flex-col justify-between items-end min-h-[300px]">
+              {/* Top-Center Italic Script Tagline with Crimson Swoop Underline */}
+              <div className="self-start ml-8 -mt-4 text-center">
+                <p
+                  className="text-2xl xl:text-[26px] italic font-medium text-white/95 tracking-wide drop-shadow-md leading-snug"
+                  style={{ fontFamily: 'Georgia, Cambria, "Times New Roman", serif' }}
+                >
+                  Engineered
+                  <br />
+                  for Excellence
+                </p>
+                <svg viewBox="0 0 180 18" className="w-40 h-3.5 -mt-1 mx-auto overflow-visible">
+                  <path
+                    d="M4,14 Q90,2 176,10"
+                    fill="none"
+                    stroke="#DC2626"
+                    strokeWidth="2.8"
+                    strokeLinecap="round"
+                  />
+                </svg>
+              </div>
+
+              {/* Bottom-Right Vertical Feature Highlights */}
+              <div className="text-right space-y-1 bg-[#071426]/60 backdrop-blur-xs px-4 py-3 rounded-sm border-r-2 border-[#DC2626]">
+                <p className="text-xs font-extrabold uppercase tracking-wider text-white">
+                  HIGHER
+                </p>
+                <p className="text-xs font-extrabold uppercase tracking-wider text-white">
+                  PRODUCTIVITY
+                </p>
+                <p className="text-xs font-extrabold uppercase tracking-wider text-blue-100">
+                  LONGER TOOL LIFE
+                </p>
+                <p className="text-xs font-extrabold uppercase tracking-wider text-blue-200">
+                  CUSTOM SOLUTIONS
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      {/* =======================================================================
+          2. 4-COLUMN WHITE CAPABILITY ICON BAR
+         ======================================================================= */}
+      <section className="w-full bg-white border-b border-gray-200 shadow-xs">
+        <div className="max-w-[1360px] mx-auto px-4 sm:px-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-gray-200">
+          {features.map((feat, idx) => {
+            const Icon = feat.icon;
+            return (
+              <div
+                key={idx}
+                className="flex items-center gap-4 px-4 sm:px-6 py-5 sm:py-6 hover:bg-blue-50/40 transition-colors"
+              >
+                <Icon className="w-8 h-8 sm:w-9 sm:h-9 text-[#1E3A8A] stroke-[1.5] shrink-0" />
+                <div>
+                  <h2 className="text-xs sm:text-[13px] font-black text-[#0B192C] uppercase tracking-tight leading-tight">
+                    {feat.title}
+                  </h2>
+                  <p className="text-[11px] sm:text-xs text-gray-500 mt-0.5 font-medium">
+                    {feat.subtitle}
+                  </p>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </section>
+
+      {/* =======================================================================
+          3. WELCOME TO TMT / FACILITY PHOTO / OUR VISION BAND
+         ======================================================================= */}
+      <section className="w-full bg-white border-b border-gray-200">
+        <div className="max-w-[1360px] mx-auto grid grid-cols-1 lg:grid-cols-12 items-stretch">
+
+          {/* Left: Welcome & Company Summary */}
+          <div className="lg:col-span-5 px-5 sm:px-10 py-8 sm:py-10 flex flex-col justify-center space-y-2.5 bg-white">
+            <span className="text-[11px] font-extrabold uppercase tracking-widest text-[#1D4ED8]">
+              WELCOME TO TMT
+            </span>
+            <h2 className="text-2xl sm:text-3xl font-black text-[#0B192C] tracking-tight uppercase">
+              TECHNO MECH TOOLINGS
+            </h2>
+            <p className="text-xs sm:text-sm text-gray-600 leading-relaxed max-w-lg">
+              We are a carbide cutting tools manufacturing company based in Chennai, specializing in high-precision solid carbide tools, custom blueprint profiles, and CNC re-sharpening for automotive, aerospace, and precision engineering industries.
+            </p>
+            <div className="pt-1.5">
+              <Link
+                to="/about"
+                className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#DC2626] hover:text-[#1D4ED8] transition-colors"
+              >
+                <span>Discover Our Story</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
             </div>
           </div>
 
-          {/* Right Column: Prominent Transparent TMT Cutting Tool Visual */}
-          <div className="md:col-span-6 lg:col-span-6 flex items-end justify-center relative">
-            <div className="relative flex items-center justify-center w-full min-h-[300px] sm:min-h-[400px] lg:min-h-[500px] -mb-6 sm:-mb-8 lg:-mb-10">
-              <img
-                key={slide.id}
-                src={slide.image}
-                alt={`${slide.line1} ${slide.line2} ${slide.line3} — TMT`}
-                fetchPriority="high"
-                decoding="async"
-                className="w-auto max-w-full max-h-[340px] sm:max-h-[450px] lg:max-h-[540px] xl:max-h-[580px] object-contain transition-all duration-500 hover:scale-[1.03]"
-              />
+          {/* Center: Clean TMT Factory Building Photo */}
+          <div className="lg:col-span-4 relative min-h-[200px] sm:min-h-[240px] overflow-hidden bg-gray-100">
+            <img
+              src="/images/company/tmt-factory-building.jpg"
+              alt="Techno Mech Toolings Manufacturing Facility, Chennai"
+              className="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-700"
+            />
+          </div>
+
+          {/* Right: Deep Navy Our Vision Accent Block */}
+          <div className="lg:col-span-3 bg-[#0B192C] text-white px-6 sm:px-8 py-8 flex flex-col justify-center space-y-3 border-t-4 lg:border-t-0 lg:border-l-4 border-[#DC2626]">
+            <div className="flex items-center gap-2.5">
+              <Eye className="w-6 h-6 text-white shrink-0 stroke-[1.75]" />
+              <h3 className="text-sm sm:text-base font-black uppercase tracking-wider text-white">
+                OUR VISION
+              </h3>
             </div>
+            <p className="text-xs sm:text-sm text-blue-100 leading-relaxed font-normal">
+              To be a trusted global partner in precision solid carbide tooling and customized CNC re-sharpening solutions.
+            </p>
           </div>
 
         </div>
-      </div>
-
-      {/* Bottom White Sweeping Arch Foreground Curve (Seamlessly overlaps bottom edge to eliminate subpixel lines) */}
-      <div className="pointer-events-none absolute inset-x-0 -bottom-0.5 z-20 leading-none">
-        <svg
-          viewBox="0 0 1440 88"
-          preserveAspectRatio="none"
-          className="w-full h-10 sm:h-16 lg:h-[76px] block"
-        >
-          <path
-            d="M0,84 Q720,0 1440,84 L1440,90 L0,90 Z"
-            fill="#FFFFFF"
-          />
-        </svg>
-        <div className="h-[2px] w-full bg-white -mt-px" />
-      </div>
-    </section>
+      </section>
+    </div>
   );
 }
