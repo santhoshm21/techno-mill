@@ -177,7 +177,7 @@ export default function About({ embedded = false }) {
                 <img
                   src="/images/contact/s-murugan-contact.jpg"
                   alt="Mr. S. Murugan — Founder & Managing Director, Techno Mech Toolings (TMT)"
-                  className="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-700"
+                  className="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-700"
                 />
                 {/* Bottom Experience Tag Overlay */}
                 <div className="absolute bottom-4 left-4 bg-[#0B192C]/90 backdrop-blur-md text-white px-4 py-2 rounded-xl border border-white/15 shadow-lg">

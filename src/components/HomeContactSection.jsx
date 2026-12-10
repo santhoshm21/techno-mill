@@ -241,7 +241,7 @@ export default function HomeContactSection() {
               <img
                 src="/images/contact/s-murugan-contact.jpg"
                 alt="S. Murugan — Managing Director, TECHNO MECH TOOLINGS (TMT)"
-                className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
+                className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
               />
 
               {/* Gentle gradient overlay for depth */}
