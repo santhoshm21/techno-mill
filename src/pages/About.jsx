@@ -165,51 +165,67 @@ export default function About({ embedded = false }) {
       </section>
 
       {/* =========================================================================
-          5A. EXECUTIVE LEADERSHIP: Full-Bleed Crimson Band
+          5A. FOUNDER SPOTLIGHT: Modern Architectural Editorial Band
           ========================================================================= */}
-      <section className="w-full bg-gradient-to-br from-[#991B1B] via-[#B91C1C] to-[#DC2626] text-white py-12 sm:py-16 border-t border-red-900">
+      <section className="w-full bg-gradient-to-b from-[#F8FAFC] to-white py-14 sm:py-20 border-t border-gray-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-10 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
 
-            {/* Founder Portrait */}
-            <div className="md:col-span-5 lg:col-span-4">
-              <div className="rounded-2xl overflow-hidden shadow-2xl border-2 border-white/80 bg-[#0B192C] aspect-[4/3] sm:aspect-square">
+            {/* Founder Portrait with Architectural Offset Accent */}
+            <div className="lg:col-span-5 relative">
+              <div className="relative rounded-2xl overflow-hidden shadow-[0_20px_50px_rgba(11,25,44,0.16)] border border-gray-200 bg-[#0B192C] aspect-[4/3] sm:aspect-square">
                 <img
                   src="/images/contact/s-murugan-contact.jpg"
                   alt="Mr. S. Murugan — Founder & Managing Director, Techno Mech Toolings (TMT)"
-                  className="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500"
+                  className="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-700"
                 />
+                {/* Bottom Experience Tag Overlay */}
+                <div className="absolute bottom-4 left-4 bg-[#0B192C]/90 backdrop-blur-md text-white px-4 py-2 rounded-xl border border-white/15 shadow-lg">
+                  <div className="text-lg font-black leading-none text-white">32+ Years</div>
+                  <div className="text-[10px] font-semibold uppercase tracking-wider text-blue-200 mt-1">
+                    Carbide Tooling Excellence
+                  </div>
+                </div>
               </div>
             </div>
 
-            {/* Founder Bio & Leadership */}
-            <div className="md:col-span-7 lg:col-span-8 space-y-4">
-              <div>
-                <span className="inline-block text-[11px] font-extrabold uppercase tracking-widest text-[#991B1B] bg-white px-3.5 py-1 rounded-full shadow-xs mb-2.5">
-                  Founder
-                </span>
-                <h3 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
+            {/* Founder Editorial Details */}
+            <div className="lg:col-span-7 space-y-5">
+              <div className="space-y-2">
+                <div className="inline-flex items-center gap-2.5">
+                  <span className="w-8 h-[2.5px] bg-[#DC2626] rounded-full" />
+                  <span className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#DC2626]">
+                    Founder
+                  </span>
+                </div>
+                <h2 className="text-3xl sm:text-4xl font-black text-[#0B192C] tracking-tight leading-tight">
                   Mr. S. Murugan
-                </h3>
-                <p className="text-sm sm:text-base font-bold text-red-100 mt-0.5">
+                </h2>
+                <p className="text-sm sm:text-base font-bold text-[#1D4ED8]">
                   Founder &amp; Managing Director
                 </p>
               </div>
 
-              <p className="text-xs sm:text-sm md:text-base text-white/95 leading-relaxed font-normal">
+              <blockquote className="border-l-4 border-[#1D4ED8] pl-4 sm:pl-5 py-1 text-sm sm:text-base text-gray-600 leading-relaxed font-normal">
                 Mr. S. Murugan brings over 32 years of experience in the Solid Carbide Cutting Tools industry. Specializing in tool design, manufacturing, PVD coating technology, and application engineering, he leads TMT with a strong commitment to quality, innovation, and precision.
-              </p>
+              </blockquote>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
+              {/* Clean 2x2 Expertise Grid */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
                 {[
                   'Tool Design & Engineering',
                   'Precision CNC Manufacturing',
                   'PVD Coating Technology',
                   'Application Engineering'
                 ].map((item, idx) => (
-                  <div key={idx} className="flex items-center gap-2 text-xs sm:text-sm font-semibold text-white bg-black/20 border border-white/25 rounded-xl px-3.5 py-2.5">
-                    <CheckCircle2 className="w-4 h-4 text-white shrink-0" />
-                    <span>{item}</span>
+                  <div
+                    key={idx}
+                    className="flex items-center gap-3 bg-[#F8FAFC] hover:bg-white border border-gray-200 hover:border-[#1D4ED8] rounded-xl px-4 py-3 shadow-2xs transition-colors"
+                  >
+                    <span className="w-7 h-7 rounded-lg bg-[#1D4ED8]/10 text-[#1D4ED8] flex items-center justify-center shrink-0">
+                      <CheckCircle2 className="w-4 h-4" />
+                    </span>
+                    <span className="text-xs sm:text-sm font-bold text-[#0B192C]">{item}</span>
                   </div>
                 ))}
               </div>
@@ -220,54 +236,78 @@ export default function About({ embedded = false }) {
       </section>
 
       {/* =========================================================================
-          5B. MANUFACTURING FACILITY INFRASTRUCTURE: Full-Bleed Royal Blue Band
+          5B. MANUFACTURING FACILITY INFRASTRUCTURE: Clean Midnight Navy Section
           ========================================================================= */}
-      <section className="w-full bg-[#1E3A8A] text-white py-12 sm:py-16 border-t border-white/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <section className="w-full bg-[#0B192C] text-white py-14 sm:py-20 relative overflow-hidden">
+        {/* Subtle Architectural Glow */}
+        <div
+          className="pointer-events-none absolute -top-24 -right-24 w-[480px] h-[480px] rounded-full opacity-35"
+          style={{
+            background: 'radial-gradient(circle, rgba(29,78,216,0.55) 0%, rgba(11,25,44,0) 70%)'
+          }}
+        />
 
-            <div className="lg:col-span-7 space-y-4">
-              <h3 className="text-2xl sm:text-3xl font-black tracking-tight leading-tight text-white">
-                Modern Manufacturing Facility &amp; Advanced Infrastructure
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+
+            <div className="lg:col-span-6 space-y-5">
+              <div className="inline-flex items-center gap-2.5">
+                <span className="w-8 h-[2.5px] bg-[#DC2626] rounded-full" />
+                <span className="text-xs font-extrabold uppercase tracking-[0.2em] text-blue-300">
+                  Chennai Plant
+                </span>
+              </div>
+
+              <h3 className="text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight leading-tight text-white">
+                Modern Manufacturing &amp; Precision Infrastructure
               </h3>
 
-              <div className="space-y-3.5 text-xs sm:text-sm text-blue-100 leading-relaxed font-normal">
-                <p>
-                  Techno Mech Toolings operates from its dedicated <strong className="font-bold text-white">2,000+ sq.ft modern manufacturing facility</strong> situated in Chennai, India. Purpose-built for high-precision solid carbide cutting tool manufacturing and advanced tool re-conditioning, our plant integrates multi-axis CNC technology with rigorous quality assurance.
-                </p>
-                <p>
-                  Our engineering infrastructure features <strong className="font-bold text-white">climate-controlled grinding bays, automated diamond wheel dressing, micro-honing finishing zones</strong>, and specialized thin-film PVD coating partnerships (AlTiN, TiAlN, DLC). Every square foot is engineered for micron-level geometric accuracy and clean handling.
-                </p>
-                <p>
-                  Today we cater to precision tooling and re-sharpening demands from <strong className="font-bold text-white">small-scale workshops to large-scale Tier-1 manufacturing plants</strong>, maintaining unwavering standards in Quality, Quantity, and In-Time Delivery.
-                </p>
+              <p className="text-xs sm:text-sm text-blue-100/85 leading-relaxed font-normal">
+                Operating from our dedicated <strong className="text-white font-semibold">2,000+ sq.ft facility in Chennai</strong>, Techno Mech Toolings integrates climate-controlled 5-axis CNC grinding bays, automated diamond wheel dressing, micro-honing finishing zones, and specialized thin-film PVD coatings (AlTiN, TiAlN, DLC) for Tier-1 automotive and precision engineering plants.
+              </p>
+
+              {/* Inline Clean Stats Bar */}
+              <div className="grid grid-cols-3 gap-3 pt-1">
+                <div className="bg-white/5 border border-white/10 rounded-xl p-3">
+                  <div className="text-base sm:text-lg font-black text-white">2,000+</div>
+                  <div className="text-[10px] uppercase tracking-wider text-blue-200 mt-0.5">Sq.Ft Plant</div>
+                </div>
+                <div className="bg-white/5 border border-white/10 rounded-xl p-3">
+                  <div className="text-base sm:text-lg font-black text-white">5-Axis</div>
+                  <div className="text-[10px] uppercase tracking-wider text-blue-200 mt-0.5">CNC Grinding</div>
+                </div>
+                <div className="bg-white/5 border border-white/10 rounded-xl p-3">
+                  <div className="text-base sm:text-lg font-black text-white">PVD</div>
+                  <div className="text-[10px] uppercase tracking-wider text-blue-200 mt-0.5">Nano Coatings</div>
+                </div>
               </div>
 
               <div className="pt-2">
                 <button
                   onClick={() => openQuoteModal({ productName: 'Manufacturing Facility Tour & Capability Inquiry' })}
-                  className="bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold text-xs px-6 py-3 rounded-xl shadow-xl transition-all inline-flex items-center gap-2 cursor-pointer"
+                  className="bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold text-xs sm:text-sm px-6 py-3.5 rounded-full shadow-lg transition-all inline-flex items-center gap-2 cursor-pointer"
                 >
-                  <span>Inquire About Facility Capabilities</span>
+                  <span>Inquire Facility Capabilities</span>
                   <ArrowRight className="w-4 h-4 text-white" />
                 </button>
               </div>
             </div>
 
-            {/* Company Building Card */}
-            <div className="lg:col-span-5">
-              <div className="bg-white rounded-2xl p-5 shadow-xl text-[#0B192C] border border-white/80">
-                <h4 className="text-sm font-bold text-[#0B192C] tracking-tight mb-3">
-                  Techno Mech Toolings Manufacturing Plant
-                </h4>
-                <div className="rounded-xl overflow-hidden aspect-[16/10] bg-gray-100 border border-gray-200 shadow-sm">
-                  <img
-                    src="/images/company/tmt-factory-building.jpg"
-                    alt="Techno Mech Toolings Corporate & Manufacturing Plant, Chennai"
-                    loading="lazy"
-                    decoding="async"
-                    className="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-500"
-                  />
+            {/* Clean Full-Bleed Architectural Plant Showcase */}
+            <div className="lg:col-span-6">
+              <div className="relative rounded-2xl overflow-hidden shadow-[0_25px_60px_rgba(0,0,0,0.45)] border border-white/15 aspect-[16/10] bg-[#132642] group">
+                <img
+                  src="/images/company/tmt-factory-building.jpg"
+                  alt="Techno Mech Toolings Corporate & Manufacturing Plant, Chennai"
+                  className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                />
+                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#06101E]/85 via-[#06101E]/35 to-transparent p-4 sm:p-5">
+                  <p className="text-xs sm:text-sm font-bold text-white">
+                    Techno Mech Toolings Manufacturing Plant
+                  </p>
+                  <p className="text-[11px] text-blue-200">
+                    Precision Solid Carbide Grinding &amp; Optical Metrology Center
+                  </p>
                 </div>
               </div>
             </div>
@@ -305,8 +345,6 @@ export default function About({ embedded = false }) {
                   <img
                     src={item.image}
                     alt={item.name}
-                    loading="lazy"
-                    decoding="async"
                     className="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-500"
                   />
                 </div>
