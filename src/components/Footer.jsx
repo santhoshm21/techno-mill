@@ -175,13 +175,19 @@ export default function Footer() {
           </div>
           <div className="flex items-center gap-2.5">
             <span>Design by</span>
-            <span className="inline-flex items-center bg-white px-2.5 py-1 rounded-md shadow-xs">
+            <a
+              href="https://procomets.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit Procomets Solutions"
+              className="inline-flex items-center bg-white px-2.5 py-1 rounded-md shadow-xs hover:shadow-md hover:opacity-95 transition-all cursor-pointer"
+            >
               <img
                 src="/images/procomets-logo.png"
                 alt="Procomets Solutions"
                 className="h-5 w-auto object-contain"
               />
-            </span>
+            </a>
           </div>
         </div>
 
