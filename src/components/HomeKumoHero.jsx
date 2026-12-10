@@ -12,11 +12,11 @@ export default function HomeKumoHero({ onOpenVideoModal }) {
       <img
         src="/images/hero-cnc-carbide-lineup.jpg"
         alt="TMT Precision Solid Carbide Cutting Tools & CNC Machining"
-        className="pointer-events-none absolute inset-0 w-full h-full object-cover object-[68%_center] sm:object-center brightness-110"
+        className="pointer-events-none absolute inset-0 w-full h-full object-cover object-[68%_bottom] sm:object-bottom brightness-110"
       />
 
       {/* Center-Top Floating Handwritten Tagline ("Engineered for Excellence" + Crimson Swoosh) */}
-      <div className="pointer-events-none hidden md:flex flex-col items-start absolute top-[10%] lg:top-[12%] left-[51%] xl:left-[50%] -rotate-6 z-20">
+      <div className="pointer-events-none hidden md:flex flex-col items-start absolute top-[7%] lg:top-[8%] left-[48%] xl:left-[47%] -rotate-6 z-20">
         <span className="font-serif italic text-xl lg:text-2xl xl:text-[28px] text-white tracking-wide leading-tight drop-shadow-md">
           Engineered
         </span>
