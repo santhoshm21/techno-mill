@@ -1,9 +1,9 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Play } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { useQuote } from '../context/QuoteContext';
 
-export default function HomeKumoHero({ onOpenVideoModal }) {
+export default function HomeKumoHero() {
   const { openQuoteModal } = useQuote();
 
   return (
@@ -14,29 +14,6 @@ export default function HomeKumoHero({ onOpenVideoModal }) {
         alt="TMT Precision Solid Carbide Cutting Tools & CNC Machining"
         className="pointer-events-none absolute inset-0 w-full h-full object-cover object-[68%_bottom] sm:object-bottom brightness-110"
       />
-
-      {/* Center-Top Floating Handwritten Tagline ("Engineered for Excellence" + Crimson Swoosh) */}
-      <div className="pointer-events-none hidden md:flex flex-col items-start absolute top-[7%] lg:top-[8%] left-[48%] xl:left-[47%] -rotate-6 z-20">
-        <span className="font-serif italic text-xl lg:text-2xl xl:text-[28px] text-white tracking-wide leading-tight drop-shadow-md">
-          Engineered
-        </span>
-        <span className="font-serif italic text-xl lg:text-2xl xl:text-[28px] text-white tracking-wide leading-tight pl-4 drop-shadow-md">
-          for Excellence
-        </span>
-        <svg
-          viewBox="0 0 220 20"
-          className="w-40 lg:w-52 h-4 -mt-1 ml-1 overflow-visible"
-          aria-hidden="true"
-        >
-          <path
-            d="M2,15 Q105,2 216,9"
-            stroke="#DC2626"
-            strokeWidth="3"
-            fill="none"
-            strokeLinecap="round"
-          />
-        </svg>
-      </div>
 
       {/* Main Content Container */}
       <div className="relative z-20 max-w-[1400px] mx-auto w-full px-5 sm:px-10 lg:px-14 py-12 sm:py-16">
@@ -65,7 +42,7 @@ export default function HomeKumoHero({ onOpenVideoModal }) {
             Specialist in Tool Design, Application, Manufacturing &amp; Re-Sharpening of Carbide Cutting Tools.
           </p>
 
-          {/* Primary Sharp Crimson CTA + Secondary Story / Quote Action */}
+          {/* Primary Sharp Crimson CTA + Quote Action */}
           <div className="pt-2 flex flex-col items-start gap-4">
             <div className="flex flex-wrap items-center gap-3">
               <Link
@@ -83,46 +60,9 @@ export default function HomeKumoHero({ onOpenVideoModal }) {
                 REQUEST QUOTE
               </button>
             </div>
-
-            <button
-              onClick={() => (onOpenVideoModal ? onOpenVideoModal() : openQuoteModal({ productName: 'Plant Tour & Story Inquiry' }))}
-              className="inline-flex items-center gap-3 text-white hover:text-blue-200 transition-colors cursor-pointer group pt-1"
-            >
-              <span className="w-9 h-9 rounded-full border border-white/75 group-hover:border-white group-hover:bg-white/10 flex items-center justify-center transition-all">
-                <Play className="w-3.5 h-3.5 fill-current ml-0.5" />
-              </span>
-              <span className="text-xs font-semibold uppercase tracking-widest">
-                WATCH OUR STORY
-              </span>
-            </button>
-          </div>
-
-          {/* Mobile Key Value Pillars */}
-          <div className="flex lg:hidden flex-wrap gap-2 pt-3">
-            {['Higher Productivity', 'Longer Tool Life', 'Custom Solutions'].map((label) => (
-              <span
-                key={label}
-                className="text-[11px] font-bold uppercase tracking-wider text-white bg-[#0B192C]/80 border border-white/20 px-2.5 py-1 rounded-xs"
-              >
-                {label}
-              </span>
-            ))}
           </div>
 
         </div>
-      </div>
-
-      {/* Bottom-Right Engineering Pillars Callout Stack */}
-      <div className="hidden lg:flex flex-col items-start gap-1.5 absolute bottom-10 right-8 xl:right-14 z-20 text-left bg-[#06101E]/50 backdrop-blur-[2px] px-4 py-3 rounded-xs border-l-2 border-[#DC2626]">
-        <span className="text-xs xl:text-sm font-bold uppercase tracking-wider text-white">
-          HIGHER PRODUCTIVITY
-        </span>
-        <span className="text-xs xl:text-sm font-bold uppercase tracking-wider text-white">
-          LONGER TOOL LIFE
-        </span>
-        <span className="text-xs xl:text-sm font-bold uppercase tracking-wider text-white">
-          CUSTOM SOLUTIONS
-        </span>
       </div>
     </section>
   );

@@ -1,28 +1,20 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { 
-  Search, 
   ChevronDown, 
   Menu, 
   X, 
-  ArrowRight, 
-  Wrench, 
-  FileText
+  ArrowRight
 } from 'lucide-react';
 import TMTLogo from './TMTLogo';
 import { categories } from '../data/categories';
-import { products } from '../data/products';
 import { useQuote } from '../context/QuoteContext';
 
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [searchQuery, setSearchQuery] = useState('');
-  const [searchResults, setSearchResults] = useState([]);
-  const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [productsDropdownOpen, setProductsDropdownOpen] = useState(false);
   const [servicesDropdownOpen, setServicesDropdownOpen] = useState(false);
 
-  const searchContainerRef = useRef(null);
   const prodDropdownRef = useRef(null);
   const servDropdownRef = useRef(null);
   const navigate = useNavigate();
@@ -32,37 +24,13 @@ export default function Header() {
   // Close menus on route change
   useEffect(() => {
     setMobileMenuOpen(false);
-    setIsSearchOpen(false);
     setProductsDropdownOpen(false);
     setServicesDropdownOpen(false);
   }, [location.pathname]);
 
-  // Live search filtering
-  useEffect(() => {
-    if (searchQuery.trim().length === 0) {
-      setSearchResults([]);
-      setIsSearchOpen(false);
-      return;
-    }
-
-    const q = searchQuery.toLowerCase().trim();
-    const matches = products.filter(p => 
-      p.name.toLowerCase().includes(q) ||
-      p.sku.toLowerCase().includes(q) ||
-      p.categoryName.toLowerCase().includes(q) ||
-      p.shortDescription.toLowerCase().includes(q)
-    );
-
-    setSearchResults(matches);
-    setIsSearchOpen(true);
-  }, [searchQuery]);
-
   // Click outside listener
   useEffect(() => {
     function handleClickOutside(event) {
-      if (searchContainerRef.current && !searchContainerRef.current.contains(event.target)) {
-        setIsSearchOpen(false);
-      }
       if (prodDropdownRef.current && !prodDropdownRef.current.contains(event.target)) {
         setProductsDropdownOpen(false);
       }
@@ -115,20 +83,6 @@ export default function Header() {
       el.scrollIntoView({ behavior: 'smooth' });
       setActiveSection(sectionId);
       window.history.replaceState(null, '', `#${sectionId}`);
-    }
-  };
-
-  const handleSelectProduct = (productId) => {
-    setIsSearchOpen(false);
-    setSearchQuery('');
-    navigate(`/products/${productId}`);
-  };
-
-  const handleSearchSubmit = (e) => {
-    e.preventDefault();
-    if (searchQuery.trim()) {
-      setIsSearchOpen(false);
-      navigate(`/products?search=${encodeURIComponent(searchQuery.trim())}`);
     }
   };
 
@@ -242,60 +196,8 @@ export default function Header() {
             </Link>
           </nav>
 
-          {/* Right: Search Box + Get a Quote CTA */}
+          {/* Right: Get a Quote CTA */}
           <div className="flex items-center gap-3">
-            {/* Search Input Box */}
-            <div ref={searchContainerRef} className="hidden md:block relative w-48 lg:w-56">
-              <form onSubmit={handleSearchSubmit} className="relative flex items-center">
-                <input
-                  type="text"
-                  placeholder="Search products..."
-                  value={searchQuery}
-                  onChange={(e) => setSearchQuery(e.target.value)}
-                  onFocus={() => searchQuery.trim() && setIsSearchOpen(true)}
-                  className="w-full bg-white border border-white/30 rounded-l-md py-1.5 pl-3 pr-2 text-xs text-gray-800 placeholder-gray-400 focus:outline-none focus:border-white h-9"
-                />
-                <button
-                  type="submit"
-                  className="bg-[#0B192C] hover:bg-[#06101E] text-white px-3 h-9 rounded-r-md flex items-center justify-center border border-l-0 border-[#0B192C] transition-colors"
-                  aria-label="Search"
-                >
-                  <Search className="w-3.5 h-3.5" />
-                </button>
-              </form>
-
-              {/* Search Dropdown */}
-              {isSearchOpen && (
-                <div className="absolute top-full right-0 mt-1.5 w-80 bg-white border border-gray-200 rounded-md shadow-2xl overflow-hidden z-50 max-h-80 overflow-y-auto">
-                  <div className="p-2 bg-gray-50 border-b border-gray-200 text-[11px] font-semibold text-gray-600 flex justify-between">
-                    <span>Matches ({searchResults.length})</span>
-                    <button onClick={() => setIsSearchOpen(false)} className="text-gray-400 hover:text-gray-600">
-                      <X className="w-3 h-3" />
-                    </button>
-                  </div>
-                  {searchResults.length === 0 ? (
-                    <div className="p-3 text-xs text-gray-500 text-center">No tools found matching query.</div>
-                  ) : (
-                    searchResults.map(p => (
-                      <button
-                        key={p.id}
-                        onClick={() => handleSelectProduct(p.id)}
-                        className="w-full text-left p-2.5 hover:bg-blue-50 border-b border-gray-100 flex items-center justify-between text-xs transition-colors"
-                      >
-                        <div className="truncate pr-2">
-                          <div className="font-semibold text-gray-800 truncate">{p.name}</div>
-                          <div className="text-[10px] text-gray-500">{p.categoryName}</div>
-                        </div>
-                        <span className="text-[10px] font-mono bg-gray-100 px-1 py-0.5 rounded text-gray-700 shrink-0">
-                          {p.sku}
-                        </span>
-                      </button>
-                    ))
-                  )}
-                </div>
-              )}
-            </div>
-
             {/* Crimson Red "Get a Quote →" Button (Hidden on xs screens to prevent header blowout, available in mobile drawer) */}
             <button
               onClick={() => openQuoteModal()}
@@ -321,20 +223,6 @@ export default function Header() {
       {/* 3. MOBILE MENU DRAWER */}
       {mobileMenuOpen && (
         <div className="md:hidden bg-[#0B192C] border-t border-blue-400/20 px-4 py-4 space-y-3">
-          {/* Mobile Search */}
-          <form onSubmit={handleSearchSubmit} className="flex">
-            <input
-              type="text"
-              placeholder="Search products..."
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full border border-white/20 rounded-l px-3 py-1.5 text-xs text-gray-800 bg-white"
-            />
-            <button type="submit" className="bg-[#1D4ED8] px-3 rounded-r text-white">
-              <Search className="w-4 h-4" />
-            </button>
-          </form>
-
           {/* Links */}
           <div className="divide-y divide-white/10 text-xs font-semibold text-blue-100">
             <Link
